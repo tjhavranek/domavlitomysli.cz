@@ -284,3 +284,5 @@ footer p {margin-top: 14px; font-size: 15px; color: rgb(233 223 200 / .8)}
 .osa .od {padding-block: 4px}
 .osa .host {padding-block: 4px}
 .film-telo .cteni {padding-bottom: 8px}
+.prehrat small:empty {display: none}
+.prehrat:has(small:empty) {padding-inline: 24px}
