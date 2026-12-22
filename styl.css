@@ -96,6 +96,7 @@ section {padding-block: 56px}
 /* o pořadu */
 .o-poradu .kruh {width: 120px; margin: 3px 3px 24px}
 .o-poradu p {margin-top: 14px; color: var(--text); max-width: 34em}
+.o-poradu p a {text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px}
 
 /* patička */
 footer {color: var(--pisek); padding: 36px 0 40px; font-size: 16px}
