@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stránka nenalezena | Doma v Litomyšli</title>
+  <meta name="description" content="Stránku jsme nenašli.">
+  <meta name="theme-color" content="#FFF8EC">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="robots" content="noindex">
+  <link rel="preload" href="/pisma/literata.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/pisma/dmsans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styl.css">
+  <script>
+  let cesta = location.pathname;
+  try { cesta = decodeURIComponent(cesta); } catch {}
+  const klic = cesta.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase()
+    .replace(/^[^a-z0-9]+|[^a-z0-9]+$/g, "").replace(/\.html$/, "");
+  const cil = {"zdroje": "/zdroje.html", "janecky": "/janecky/", "dejiny": "/dejiny/", "film": "/dejiny/"}[klic];
+  if (cil && cil !== location.pathname) location.replace(cil + location.hash);
+  </script>
+</head>
+<body>
+  <a class="skip" href="#obsah">Přejít na obsah</a>
+  <header class="hlavicka wrap">
+    <a class="znacka" href="/">
+      <img src="/wordmark.svg" width="1560" height="564" alt="Doma v Litomyšli">
+      <img src="/symbol.svg" width="800" height="800" alt="">
+    </a>
+    <nav aria-label="Hlavní navigace">
+      <a href="/#dily">Díly</a><a href="/#mista">Místa</a><a class="jen-sirsi" href="/#o-poradu">O&nbsp;pořadu</a>
+    </nav>
+  </header>
+  <main id="obsah">
+    
+    <article class="wrap cteni zdroje"><h1>Tahle stránka tu není</h1>
+      <p>Možná hledáte některý z&nbsp;těchto dílů:</p><ul><li><a href="/janecky/">Tomáš Janecký</a></li><li><a href="/dejiny/">Litomyšl: tisíc let jednoho města</a></li></ul>
+      <p><a href="/">Zpět na úvod</a></p></article>
+  </main>
+  <footer class="noc">
+    <div class="wrap">
+      <div><a href="/zdroje.html">Zdroje obrázků</a></div>
+      <p>Web nepoužívá cookies ani měření návštěvnosti. Přehrávač YouTube se načte, až když pustíte video.</p>
+      <p>© 2026 Doma v Litomyšli</p>
+    </div>
+  </footer>
+</body>
+</html>
