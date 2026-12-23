@@ -79,6 +79,12 @@ section {padding-block: 56px}
 .leta figure {width: 68px; text-align: center}
 .leta .kruh {width: 68px; box-shadow: 0 0 0 2px var(--papir)}
 .leta figcaption {font: 600 16px/22px var(--serif); margin-top: 8px; color: var(--pisek)}
+/* film na úvodu: obrázek, nadpis i text vedou tam, kam „Pustit film“; letopočty mají vlastní odkaz nad tím */
+.film {position: relative}
+.film .dal::after {content: ""; position: absolute; inset: 0}
+.leta a {position: relative; z-index: 1}
+.leta a:hover figcaption {text-decoration: underline; text-decoration-color: var(--mech); text-decoration-thickness: 2px; text-underline-offset: 4px}
+.film:has(.dal:hover) h2, .film:has(.dal:focus-visible) h2 {text-decoration: underline; text-decoration-color: var(--mech); text-decoration-thickness: 2px; text-underline-offset: 5px}
 
 /* místa */
 .mista {background: var(--pisek)}
@@ -285,6 +291,10 @@ footer p {margin-top: 14px; font-size: 15px; color: rgb(233 223 200 / .8)}
 @media print {.hlavicka nav, footer, .plakat, .prepis summary::after {display: none}}
 .osa .od {padding-block: 4px}
 .osa .host {padding-block: 4px}
+/* kolečko i letopočet pustí film od téhož času jako odkaz pod nimi */
+.osa .od::after {content: ""; position: absolute; inset: 0}
+.osa .host {position: relative; z-index: 1}
+.osa li:has(.od:hover) .rok {text-decoration: underline; text-decoration-color: var(--mech); text-decoration-thickness: 2px; text-underline-offset: 5px}
 .film-telo .cteni {padding-bottom: 8px}
 .prehrat small:empty {display: none}
 .prehrat:has(small:empty) {padding-inline: 24px}
