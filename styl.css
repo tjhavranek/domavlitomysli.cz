@@ -53,9 +53,6 @@ a:focus-visible, summary:focus-visible {outline: 3px solid var(--noc); outline-o
 .novy b {display: block; font: 600 21px/26px var(--serif)}
 .novy span {display: block; font-size: 15px; line-height: 21px; color: var(--pisek)}
 .novy svg {width: 28px; height: 28px; color: var(--mech)}
-.foto-popis {font-size: 14px; line-height: 20px; color: rgb(233 223 200 / .8); margin-top: 14px}
-.foto-popis a {text-decoration: underline; text-underline-offset: 3px}
-.foto-popis span {white-space: nowrap}
 
 /* díly */
 section {padding-block: 56px}
@@ -288,7 +285,6 @@ footer a {display: inline-block; padding: 8px 0; text-decoration: underline; tex
   .mini-otevrene section, .mini-otevrene h2, .mini-otevrene h3 {scroll-margin-top: 24px}}
 @media (min-width: 900px) {
   .zdroje h1 {font-size: 48px; line-height: 54px}
-  .uvod-text .foto-popis {font-size: 14px; line-height: 20px; margin-top: 24px}
   .dalsi-dily {display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin-top: 72px}
   .dil-radek {display: block; border: 0; padding: 0}
   .dil-radek img {aspect-ratio: 4/3; object-fit: cover; margin-bottom: 14px}
