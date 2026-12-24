@@ -133,6 +133,8 @@ footer p {margin-top: 14px; font-size: 15px; color: rgb(233 223 200 / .8)}
 .cteni .natoceno {font-size: 15px; margin-top: 18px}
 .dilci {padding-block: 40px}
 .kapitoly ol {list-style: none; margin-top: 16px}
+.hlava .poslech {margin-top: 10px}
+.hlava .poslech a {display: inline-block; padding: 11px 0; font-size: 17px; line-height: 24px; color: var(--pisek); text-decoration: underline; text-decoration-color: var(--mech); text-decoration-thickness: 2px; text-underline-offset: 5px}
 .kapitoly li a {display: grid; grid-template-columns: 64px 1fr; gap: 8px; padding: 11px 0; border-top: 1px solid var(--linka); font-size: 17px; line-height: 25px; color: var(--text)}
 .kapitoly li a:hover span {text-decoration: underline; text-underline-offset: 4px}
 .kapitoly li a b {color: var(--noc); font-variant-numeric: tabular-nums}
