@@ -171,6 +171,22 @@
       <video:duration>6749</video:duration>
       <video:publication_date>2026-12-28T10:00:00+01:00</video:publication_date>
     </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://domavlitomysli.cz/img/klip-1945-1920.jpg</video:thumbnail_loc>
+      <video:title>Litomyšl 1945: od zničení ji možná dělily dva dny</video:title>
+      <video:description>7. května 1945 jel maršál Schörner do Litomyšle chystat obranu proti Rudé armádě a město se mělo evakuovat.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/pOUUWPxJQUg</video:player_loc>
+      <video:duration>166</video:duration>
+      <video:publication_date>2026-12-28T11:30:00+01:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://domavlitomysli.cz/img/ukazka-ras-1080.jpg</video:thumbnail_loc>
+      <video:title>Jiří Havránek – Ras a pejsek</video:title>
+      <video:description>Jiří Havránek vzpomíná, jak v Kakasce vyběhl dětem na ulici pejsek a ras ho chytil do drátěného oka.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/TNj5jxqVPtQ</video:player_loc>
+      <video:duration>59</video:duration>
+      <video:publication_date>2026-12-28T14:52:00+01:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://domavlitomysli.cz/janecky/</loc>
