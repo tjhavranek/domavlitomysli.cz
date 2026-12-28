@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Stránka nenalezena | Doma v Litomyšli</title>
-  <meta name="description" content="Stránku jsme nenašli.">
+  <meta name="description" content="Stránku jsme nenašli. Zkuste přehled dílů pořadu Doma v Litomyšli.">
   <meta name="theme-color" content="#FFF8EC">
   <link rel="icon" href="/favicon.ico" sizes="32x32">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -17,7 +17,7 @@
   try { cesta = decodeURIComponent(cesta); } catch {}
   const klic = cesta.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase()
     .replace(/^[^a-z0-9]+|[^a-z0-9]+$/g, "").replace(/\.html$/, "");
-  const cil = {"zdroje": "/zdroje.html", "janecky": "/janecky/", "dejiny": "/dejiny/", "film": "/dejiny/"}[klic];
+  const cil = {"zdroje": "/zdroje.html", "mista": "/mista/", "havranek": "/havranek/", "janecky": "/janecky/", "dejiny": "/dejiny/", "film": "/dejiny/"}[klic];
   if (cil && cil !== location.pathname) location.replace(cil + location.hash);
   </script>
 </head>
@@ -29,13 +29,13 @@
       <img src="/symbol.svg" width="800" height="800" alt="">
     </a>
     <nav aria-label="Hlavní navigace">
-      <a href="/#dily">Díly</a><a href="/#mista">Místa</a><a class="jen-sirsi" href="/#o-poradu">O&nbsp;pořadu</a>
+      <a href="/#dily">Díly</a><a href="/mista/">Místa</a><a class="jen-sirsi" href="/#o-poradu">O&nbsp;pořadu</a>
     </nav>
   </header>
   <main id="obsah">
     
     <article class="wrap cteni zdroje"><h1>Tahle stránka tu není</h1>
-      <p>Možná hledáte některý z&nbsp;těchto dílů:</p><ul><li><a href="/janecky/">Tomáš Janecký</a></li><li><a href="/dejiny/">Litomyšl: tisíc let jednoho města</a></li></ul>
+      <p>Možná hledáte některý z&nbsp;těchto dílů:</p><ul><li><a href="/havranek/">Jiří Havránek</a></li><li><a href="/janecky/">Tomáš Janecký</a></li><li><a href="/dejiny/">Litomyšl ve 3D – tisíc let za 9 minut</a></li></ul>
       <p><a href="/">Zpět na úvod</a></p></article>
   </main>
   <footer class="noc">

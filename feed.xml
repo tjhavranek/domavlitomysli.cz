@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Doma v Litomyšli – nové díly</title>
+    <link>https://domavlitomysli.cz/</link>
+    <description>Podcast a videopořad Doma v Litomyšli: Tomáš Havránek vede doma v pracovně rozhovory s lidmi z Litomyšle. Celé díly, přepisy, místa a 3D film o dějinách města.</description>
+    <language>cs</language>
+    <item>
+      <title>Jiří Havránek – čepičáři z Vognerovy ulice a květen 1945 | Doma v Litomyšli, 2. díl</title>
+      <link>https://domavlitomysli.cz/havranek/</link>
+      <guid>https://domavlitomysli.cz/havranek/</guid>
+      <description>Jiří Havránek, soustružník z Litomyšle, vzpomíná na čepičáře z Vognerovy ulice, na rasa, který chytal toulavé psy, a na květen 1945, kdy jeho děda na Dolní ulici mluvil s maršálem Schörnerem.</description>
+      <pubDate>Mon, 28 Dec 2026 10:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Tomáš Janecký – jak se stavěla Litomyšl | Doma v Litomyšli, 1. díl</title>
+      <link>https://domavlitomysli.cz/janecky/</link>
+      <guid>https://domavlitomysli.cz/janecky/</guid>
+      <description>Stavař Tomáš Janecký vypráví, na čem stojí litomyšlská pošta, kde stávala synagoga a jak se stavěly Klášterní zahrady.</description>
+      <pubDate>Wed, 23 Dec 2026 10:45:36 +0100</pubDate>
+    </item>
+  </channel>
+</rss>

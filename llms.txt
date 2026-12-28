@@ -1,0 +1,36 @@
+# Doma v Litomyšli
+
+> Podcast a videopořad Doma v Litomyšli: Tomáš Havránek vede doma v pracovně rozhovory s lidmi z Litomyšle. Celé díly, přepisy, místa a 3D film o dějinách města.
+
+Doma v Litomyšli is a Czech-language podcast and video series. Tomáš Havránek asks people from Litomyšl about the town as they remember it.
+
+Za adresu rozhovoru nebo filmu přidejte ?t= a počet sekund od začátku. Například ?t=90 i #t=90 nastaví přehrávání na 1:30. Pokud je k dispozici jen přepis, otevře se příslušná pasáž.
+
+- [Celé přepisy, místa, dějiny a zdroje](https://domavlitomysli.cz/llms-full.txt)
+
+## Díly
+
+- [2. díl – Jiří Havránek, soustružník](https://domavlitomysli.cz/havranek/) – Jiří Havránek, soustružník z Litomyšle, vzpomíná na čepičáře z Vognerovy ulice, na rasa, který chytal toulavé psy, a na květen 1945, kdy jeho děda na Dolní ulici mluvil s maršálem Schörnerem.
+  Místa v rozhovoru – [Kde stála kaplička](https://domavlitomysli.cz/havranek/#p-137), [Smetanovo náměstí](https://domavlitomysli.cz/havranek/#p-59), [Smetanův dům](https://domavlitomysli.cz/havranek/#p-480), [Vognerova ulice](https://domavlitomysli.cz/havranek/#p-180), [Botana, továrna na boty](https://domavlitomysli.cz/havranek/#p-192), [Pošta](https://domavlitomysli.cz/havranek/#p-206), [Dolní ulice](https://domavlitomysli.cz/havranek/#p-313), [Pedagogická škola](https://domavlitomysli.cz/havranek/#p-332), [Rasovna](https://domavlitomysli.cz/havranek/#p-222).
+- [Přepis – Jiří Havránek](https://domavlitomysli.cz/havranek/prepis.md) – kapitoly, časy a jména mluvčích.
+- [Klip – Litomyšl 1945: od zničení ji možná dělily dva dny](https://domavlitomysli.cz/havranek/#ukazka-kveten-1945) (2:46, kapitola 33:28) – 7. května 1945 jel maršál Schörner do Litomyšle chystat obranu proti Rudé armádě a město se mělo evakuovat.
+- [1. díl – Tomáš Janecký, stavař](https://domavlitomysli.cz/janecky/) – Stavař Tomáš Janecký vypráví, na čem stojí litomyšlská pošta, kde stávala synagoga a jak se stavěly Klášterní zahrady.
+  Místa v rozhovoru – [Pošta](https://domavlitomysli.cz/janecky/#p-117), [Stadion Černá hora](https://domavlitomysli.cz/janecky/#p-117), [Kde stála synagoga](https://domavlitomysli.cz/janecky/#p-123), [Sídliště na Komenského náměstí](https://domavlitomysli.cz/janecky/#p-142), [Klášterní zahrady](https://domavlitomysli.cz/janecky/#p-188), [Smetanovo náměstí](https://domavlitomysli.cz/janecky/#p-222).
+- [Přepis – Tomáš Janecký](https://domavlitomysli.cz/janecky/prepis.md) – kapitoly, časy a jména mluvčích.
+- [Související text – Tomáš Janecký](https://meta-analysis.cz/komentare/doma-v-litomysli-tomas-janecky/)
+
+## Místa a dějiny
+
+- [Místa](https://domavlitomysli.cz/mista/) – citáty s odkazy na příslušnou část rozhovoru.
+- [Litomyšl ve 3D – tisíc let za 9 minut](https://domavlitomysli.cz/dejiny/) – 3D film Daniela Havránka.
+
+## Zdroje
+
+- [Zdroje obrázků, filmu, hudby a písem](https://domavlitomysli.cz/zdroje.html)
+
+## Autor pořadu
+
+- [Tomáš Havránek](https://www.tomashavranek.cz/cs/) – profesor ekonomie na Univerzitě Karlově, osobní web.
+- [Komentáře, sloupky a rozhovory](https://meta-analysis.cz/komentare/) – jeho texty o ekonomice, umělé inteligenci a Litomyšli.
+- [Rejstřík komentářů v llms.txt](https://meta-analysis.cz/komentare/llms.txt)
+- [Doma v Litomyšli](https://domavlitomysli.cz/) – přehled pořadu.

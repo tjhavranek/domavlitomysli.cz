@@ -1,0 +1,2060 @@
+# Doma v Litomyšli
+
+> Podcast a videopořad Doma v Litomyšli: Tomáš Havránek vede doma v pracovně rozhovory s lidmi z Litomyšle. Celé díly, přepisy, místa a 3D film o dějinách města.
+
+Doma v Litomyšli is a Czech-language podcast and video series. Tomáš Havránek asks people from Litomyšl about the town as they remember it.
+
+Za adresu rozhovoru nebo filmu přidejte ?t= a počet sekund od začátku. Například ?t=90 i #t=90 nastaví přehrávání na 1:30. Pokud je k dispozici jen přepis, otevře se příslušná pasáž.
+
+- [Celé přepisy, místa, dějiny a zdroje](https://domavlitomysli.cz/llms-full.txt)
+
+## Díly
+
+- [2. díl – Jiří Havránek, soustružník](https://domavlitomysli.cz/havranek/) – Jiří Havránek, soustružník z Litomyšle, vzpomíná na čepičáře z Vognerovy ulice, na rasa, který chytal toulavé psy, a na květen 1945, kdy jeho děda na Dolní ulici mluvil s maršálem Schörnerem.
+  Místa v rozhovoru – [Kde stála kaplička](https://domavlitomysli.cz/havranek/#p-137), [Smetanovo náměstí](https://domavlitomysli.cz/havranek/#p-59), [Smetanův dům](https://domavlitomysli.cz/havranek/#p-480), [Vognerova ulice](https://domavlitomysli.cz/havranek/#p-180), [Botana, továrna na boty](https://domavlitomysli.cz/havranek/#p-192), [Pošta](https://domavlitomysli.cz/havranek/#p-206), [Dolní ulice](https://domavlitomysli.cz/havranek/#p-313), [Pedagogická škola](https://domavlitomysli.cz/havranek/#p-332), [Rasovna](https://domavlitomysli.cz/havranek/#p-222).
+- [Přepis – Jiří Havránek](https://domavlitomysli.cz/havranek/prepis.md) – kapitoly, časy a jména mluvčích.
+- [Klip – Litomyšl 1945: od zničení ji možná dělily dva dny](https://domavlitomysli.cz/havranek/#ukazka-kveten-1945) (2:46, kapitola 33:28) – 7. května 1945 jel maršál Schörner do Litomyšle chystat obranu proti Rudé armádě a město se mělo evakuovat.
+- [1. díl – Tomáš Janecký, stavař](https://domavlitomysli.cz/janecky/) – Stavař Tomáš Janecký vypráví, na čem stojí litomyšlská pošta, kde stávala synagoga a jak se stavěly Klášterní zahrady.
+  Místa v rozhovoru – [Pošta](https://domavlitomysli.cz/janecky/#p-117), [Stadion Černá hora](https://domavlitomysli.cz/janecky/#p-117), [Kde stála synagoga](https://domavlitomysli.cz/janecky/#p-123), [Sídliště na Komenského náměstí](https://domavlitomysli.cz/janecky/#p-142), [Klášterní zahrady](https://domavlitomysli.cz/janecky/#p-188), [Smetanovo náměstí](https://domavlitomysli.cz/janecky/#p-222).
+- [Přepis – Tomáš Janecký](https://domavlitomysli.cz/janecky/prepis.md) – kapitoly, časy a jména mluvčích.
+- [Související text – Tomáš Janecký](https://meta-analysis.cz/komentare/doma-v-litomysli-tomas-janecky/)
+
+## Místa a dějiny
+
+- [Místa](https://domavlitomysli.cz/mista/) – citáty s odkazy na příslušnou část rozhovoru.
+- [Litomyšl ve 3D – tisíc let za 9 minut](https://domavlitomysli.cz/dejiny/) – 3D film Daniela Havránka.
+
+## Zdroje
+
+- [Zdroje obrázků, filmu, hudby a písem](https://domavlitomysli.cz/zdroje.html)
+
+## Autor pořadu
+
+- [Tomáš Havránek](https://www.tomashavranek.cz/cs/) – profesor ekonomie na Univerzitě Karlově, osobní web.
+- [Komentáře, sloupky a rozhovory](https://meta-analysis.cz/komentare/) – jeho texty o ekonomice, umělé inteligenci a Litomyšli.
+- [Rejstřík komentářů v llms.txt](https://meta-analysis.cz/komentare/llms.txt)
+- [Doma v Litomyšli](https://domavlitomysli.cz/) – přehled pořadu.
+
+# Doma v Litomyšli — 2. díl — Jiří Havránek
+
+[Stránka rozhovoru](https://domavlitomysli.cz/havranek/)
+
+Ptá se Tomáš Havránek, odpovídá Jiří Havránek. Pro čtení jsme rozhovor lehce upravili a zkrátili. Časy vedou na totéž místo ve videu.
+
+## Kapitoly
+
+- [0:00](https://domavlitomysli.cz/havranek/#prepis) Táta mně vypravoval
+- [0:40](https://domavlitomysli.cz/havranek/#k-40) Boží hod a nápis v kostelní lavici
+- [2:46](https://domavlitomysli.cz/havranek/#k-166) Děda Karel: pokoj dole a rádio Vídeň
+- [6:03](https://domavlitomysli.cz/havranek/#k-363) Z Brtnice přes Vídeň do Litomyšle
+- [9:43](https://domavlitomysli.cz/havranek/#k-583) Dům, dílna a Církev československá
+- [13:07](https://domavlitomysli.cz/havranek/#k-787) Čepice na motorce Standard
+- [18:20](https://domavlitomysli.cz/havranek/#k-1100) Dědova poslední jízda a tátův řidičák
+- [21:07](https://domavlitomysli.cz/havranek/#k-1267) Na hokej na Štvanici, v zimě na motorce
+- [23:57](https://domavlitomysli.cz/havranek/#k-1437) Strýc Karel, srpen 1935
+- [31:13](https://domavlitomysli.cz/havranek/#k-1873) Kopaná mezi závorami, 1939
+- [33:28](https://domavlitomysli.cz/havranek/#k-2008) Děda mluvil s maršálem Schörnerem
+- [38:07](https://domavlitomysli.cz/havranek/#k-2287) Květen 1945 v Litomyšli
+- [43:36](https://domavlitomysli.cz/havranek/#k-2616) Táta Richard: čepice na míru a Botana
+- [49:07](https://domavlitomysli.cz/havranek/#k-2947) Maminka na poště a u Bati
+- [52:20](https://domavlitomysli.cz/havranek/#k-3140) Ras a pejsek z Kakasky
+- [57:33](https://domavlitomysli.cz/havranek/#k-3453) A teď o tobě: tři bratři
+- [1:01:02](https://domavlitomysli.cz/havranek/#k-3662) Krávy, záhumenka a Zetor 15
+- [1:07:21](https://domavlitomysli.cz/havranek/#k-4041) Sedlák, který nevstoupil do JZD
+- [1:14:20](https://domavlitomysli.cz/havranek/#k-4460) Do školky na zapřenou
+- [1:17:02](https://domavlitomysli.cz/havranek/#k-4622) Soustružníkem v Jurankách
+- [1:21:10](https://domavlitomysli.cz/havranek/#k-4870) Podzim 1982
+- [1:23:54](https://domavlitomysli.cz/havranek/#k-5034) První dva kroky
+- [1:29:59](https://domavlitomysli.cz/havranek/#k-5399) V pětatřiceti znovu do školy, maturita z ruštiny
+- [1:35:39](https://domavlitomysli.cz/havranek/#k-5739) Vlakem družby: rifle v Kyjevě
+- [1:41:07](https://domavlitomysli.cz/havranek/#k-6067) Rektor Stříteský
+- [1:48:39](https://domavlitomysli.cz/havranek/#k-6519) Poděkování
+
+## Místa
+
+- [Kde stála kaplička](https://domavlitomysli.cz/havranek/#p-137) (36:03)
+- [Smetanovo náměstí](https://domavlitomysli.cz/havranek/#p-59) (15:17)
+- [Smetanův dům](https://domavlitomysli.cz/havranek/#p-480) (1:47:05)
+- [Vognerova ulice](https://domavlitomysli.cz/havranek/#p-180) (45:12)
+- [Botana, továrna na boty](https://domavlitomysli.cz/havranek/#p-192) (46:52)
+- [Pošta](https://domavlitomysli.cz/havranek/#p-206) (49:30)
+- [Dolní ulice](https://domavlitomysli.cz/havranek/#p-313) (1:12:11)
+- [Pedagogická škola](https://domavlitomysli.cz/havranek/#p-332) (1:16:25)
+- [Rasovna](https://domavlitomysli.cz/havranek/#p-222) (52:58)
+
+## Přepis rozhovoru
+
+## 0:40 — Boží hod a nápis v kostelní lavici
+
+0:40 **Tomáš Havránek** — Ahoj, tati, díky moc, že jsi přišel. Natáčíme dneska, na Boží hod vánoční. Včera byl Štědrý den a byli jsme všichni v kostele.
+
+0:53 **Tomáš Havránek** — Vždycky, když tam jdeme, si říkám, jak je zajímavé, že do toho velkého kostela v Litomyšli, kam chodíme každý rok na večerní mši, chodili pravděpodobně každé Vánoce i naši předkové. Vlastně každý rok od doby, co bylo město založeno, nebo co ten kostel postavili.
+
+1:17 **Tomáš Havránek** — A v tom druhém kostele, v klášterním, jsou do dřevěných lavic vyryté různé nápisy. Někde ve třetí lavici od dveří je vyryté jméno Havránek. Všiml sis toho někdy?
+
+1:36 **Jiří Havránek** — Ne.
+
+1:38 **Tomáš Havránek** — Ten nápis je bez čárky, jenom Havranek, a je v patkovém písmu. To znamená, že bude hodně starý. Vždycky jsem si říkal, že to třeba byl nějaký náš předek. Kluci se tehdy v kostele nudili podobně, jako se nudí moji kluci, neměli co dělat, a tak ryli do lavice.
+
+2:02 **Tomáš Havránek** — Jenže náš předek to asi být nemohl. Tvůj dědeček Karel Havránek, o kterém si dneska budeme hodně povídat, přišel do Litomyšle až tak před sto, sto deseti lety. Pamatuju si to správně?
+
+2:22 **Jiří Havránek** — Ano.
+
+2:25 **Tomáš Havránek** — Povídat si dneska budeme jednak proto, abychom si udělali osobní archiv. A taky doufám, že některé věci budou zajímat ostatní lidi v Litomyšli. Pamatuješ si spoustu věcí o tom, jak to tady dřív vypadalo, jaká Litomyšl byla a jak se tu žilo. Slyšel jsi to od táty, od dědečka, od babičky.
+
+## 2:46 — Děda Karel: pokoj dole a rádio Vídeň
+
+2:47 **Tomáš Havránek** — Co si pamatuješ o svém dědovi Karlu Havránkovi, mém pradědečkovi? Jaké na něj máš vzpomínky z dětství?
+
+2:58 **Jiří Havránek** — Já si ho pamatuju až zhruba od doby, kdy mi bylo tak deset let. To ještě pamatuju, že byl u nás nahoře. Dole jsme měli dílnu, protože se dělaly čepice. Děda se údajně vyučil kožešníkem.
+
+3:33 **Jiří Havránek** — Když mi bylo těch deset, bydlel nahoře s náma. Měli jsme tři pokoje: kuchyň, jeden pokoj a druhý pokoj. V tom jednom byl děda. Matně si ještě pamatuju, že byl nahoře a že s náma byl pospolu.
+
+3:57 **Jiří Havránek** — Ale potom se přestěhoval dolů. Nevím proč, byl jsem malý, bylo to někdy v roce 1964 nebo 1963. Dole byly taky dvě místnosti. Čepice už se nedělaly, to mu komunisti sebrali v roce 1948, zakázali mu to. A tak do té jedné místnosti šel děda.
+
+4:52 **Jiří Havránek** — To si pamatuju, jako dnes to vidím. Měl tam postel a vedle postele umyvadlo se studenou vodou. Na jedné straně měl kamna, kde si v zimě topil, a na druhé straně, uprostřed u zdi, stála ta postel.
+
+5:21 **Jiří Havránek** — Měl tam skříně. A pamatuju si, že tam byla urna babičky, ale určitě to nevím.
+
+5:37 **Jiří Havránek** — A hlavně tam měl takové větší červené rádio a to pořád poslouchal. Kdykoli jsem tam přišel, poslouchal jenom Rakušáky, Vídeň. České rádio nepouštěl, jenom rakouskou Vídeň.
+
+## 6:03 — Z Brtnice přes Vídeň do Litomyšle
+
+6:03 **Tomáš Havránek** — Poslouchal Vídeň. On uměl výborně německy, protože část života strávil ve Vídni. Kde se vlastně narodil?
+
+6:12 **Jiří Havránek** — Narodil se v Brtnici.
+
+6:15 **Tomáš Havránek** — To je někde mezi Třebíčí a Třeští, tak nějak?
+
+6:21 **Jiří Havránek** — Spíš u Jihlavy, tam se asi narodil. Vím, že se tenkrát chodilo na vandr, na zkušenou, to bylo ještě za císaře pána, on se narodil 1885. Dopátrali jsme se, že se vyučil kožešníkem. Ale jak se dal dohromady s mojí babičkou, to nevím.
+
+7:08 **Tomáš Havránek** — Babička byla z Litomyšle, viď? Františka Kopecká.
+
+7:09 **Jiří Havránek** — Z Litomyšle, Kopecká Františka. A on šel do té Vídně na zkušenou.
+
+7:26 **Tomáš Havránek** — Svatbu měli v Litomyšli, toho jsme se dopátrali dneska ráno. Bylo to v roce 1910 a byla to ještě katolická svatba, k Církvi československé husitské se dal až později. Museli kvůli ní přijet z Vídně do Litomyšle, protože svatba bývala ve farnosti nevěsty.
+
+7:52 **Jiří Havránek** — To je možné, takže 1910. Zajímavé, naši se brali 1940, moji rodiče.
+
+8:12 **Jiří Havránek** — V roce 1911 se narodil můj strejda Karel a v roce 1912 můj táta Richard. A jak jsme se dopátrali, v té Vídni byli až do roku 1920.
+
+8:38 **Tomáš Havránek** — Neví se to přesně? 1920, 1921, tak nějak?
+
+8:42 **Jiří Havránek** — To znamená, že klukům bylo devět, osm let. A je nám záhadou jedna věc. Museli tam chodit do školy, ale myslím si, že ani můj strejda Karel, ani táta nemluvili německy.
+
+9:04 **Tomáš Havránek** — To je zvláštní, do školy tam pravděpodobně chodili.
+
+9:08 **Jiří Havránek** — To nevím. Nikdy jsme se na to neptali a nedopátrali jsme se toho.
+
+9:15 **Tomáš Havránek** — Asi to nějak zapomněli.
+
+9:16 **Jiří Havránek** — Není to dopátrané. Potom ve dvacátých letech, 1920, se vrátili sem, k rodičům babičky. Tady byl ten barák, tenkrát ještě vypadal starý.
+
+## 9:43 — Dům, dílna a Církev československá
+
+9:44 **Tomáš Havránek** — Tati, ten dům, o kterém teď mluvíš a ve kterém jsi vyrůstal, stojí v dnešní Vognerově ulici?
+
+9:51 **Jiří Havránek** — Ve Vognerově ulici.
+
+9:52 **Tomáš Havránek** — Možná najdeme nějakou dobovou fotku, jak to tehdy vypadalo. A ten dům byl tedy původně z rodiny Kopeckých, pravděpodobně od Františky Kopecké?
+
+10:04 **Jiří Havránek** — Nebo jestli ho děda koupil, to taky nevím. Nebo jestli byl od rodičů babičky, to taky nevíme. Ale on to přestavěl. Najal si firmu, která mu to zvenku dala do dnešní podoby.
+
+10:25 **Jiří Havránek** — Je na tom pořádná omítka, dala se tam okna a tam oni začali bydlet. Jestli už tenkrát děda dole začínal s kožešnictvím, nebo s čepicema…
+
+10:52 **Tomáš Havránek** — Odjakživa jsi mi říkal, že tvůj tatínek i tvůj děda dělali vždycky čepice.
+
+10:57 **Jiří Havránek** — Šili čepice.
+
+11:01 **Tomáš Havránek** — Takže přišli do Litomyšle. Já myslím, že tvůj děda byl hrozně zajímavá osobnost. Bohužel jsem ho už nezažil, ani zdaleka ne, ale několik věcí bychom říct měli. Zajímavé je třeba jeho zapojení v Církvi československé husitské. Víš o tom něco?
+
+11:20 **Jiří Havránek** — Nevím, proč přestoupil, když měli asi katolickou svatbu.
+
+11:24 **Tomáš Havránek** — Měli. V archivu jsme viděli, že byl pokřtěný jako katolík a že mu farář potom připsal, že přestoupil k „sektě československé“. To bylo v roce 1921, kdy přešel k té nové církvi, Církvi československé husitské. Proč, to nevíme. Ty to nevíš?
+
+11:47 **Jiří Havránek** — Ne, to nevím.
+
+11:47 **Tomáš Havránek** — Ale byl tam hodně aktivní, byl pokladník.
+
+11:50 **Jiří Havránek** — Byl pokladníkem, to jsme taky vypátrali. Původně jsme si mysleli, že byl kostelníkem, potom jsme se dopátrali, že vedl finance.
+
+12:02 **Tomáš Havránek** — Možná byl oboje, kostelník i pokladník. A říkal jsi, že trval na tom, aby byl tvůj starší bratr, jeho vnuk, pokřtěn…
+
+12:21 **Jiří Havránek** — Vnuk byl pokřtěn v československé husitské.
+
+12:27 **Tomáš Havránek** — Kdežto tvoje maminka byla katolička, takže ty už jsi byl pokřtěn jako katolík.
+
+12:30 **Jiří Havránek** — A brácha Richard taky. Richard a já jsme byli pokřtění v katolickém, to si máma vymohla. Děda by býval asi chtěl, abychom byli všichni tři v československé husitské, ale máma řekla, že ne. Že tedy Karel, ale my dva už budeme v katolickém.
+
+12:57 **Tomáš Havránek** — Našli jsme spoustu záznamů o tom, jak byl tvůj děda v té církvi opravdu aktivní.
+
+13:03 **Tomáš Havránek** — Dělal sbírky pro chudší lidi a dokonce psal do novin, k tomu se ještě dostaneme.
+
+## 13:07 — Čepice na motorce Standard
+
+13:15 **Tomáš Havránek** — Ale napřed mi řekni něco jiného. Jednou jsi mi vyprávěl takovou příhodu s kolem a s motorkou. Mohl bys mi připomenout, jak to bylo?
+
+13:23 **Jiří Havránek** — To bylo někdy ve třicátých letech, tak 1932, 1933, možná začátkem třicátých let. Čepic se dělalo hodně, jezdilo se do Poličky, do Mejta, různě po okolních vesnicích a městech.
+
+13:57 **Jiří Havránek** — Nějaké koruny se vydělaly a děda zvažoval, že si na rozvážení čepic pořídí nějaký motocykl. On sám neuměl jezdit ani na kole. Ale měl kluky, syny Karla a Richarda, mého strejdu a mého tátu, a říkal, že kluci to budou rozvážet.
+
+14:37 **Jiří Havránek** — No a jednoho dne se vypravil do města. Za první republiky nebyly žádné Mototechny, nic takového, že bys šel do autosalonu a koupil si motorku nebo auto, dneska už nejspíš auto. Jezdili obchodní zástupci. Byly to bavoráky, zündappy, americké indiány, harleje, x značek, na co by sis vzpomněl.
+
+15:16 **Jiří Havránek** — Tak byl v tom městě. Tam stál u podloubí, tam stál motocykl, byl to motocykl německý, jmenoval se Standard. A děda to šel obejít a koukal na to.
+
+15:31 **Jiří Havránek** — Ale hned u něj byl chlap, ten obchodní zástupce. Vyšel z podloubí, koukal do výlohy, a když viděl, jak to děda obchází, hned se ho zmocnil: „Ano, ano, vy byste měl zájem. Cenu, tu si musíme domluvit.“ A už ho nepustil.
+
+16:03 **Jiří Havránek** — Děda říkal, že ještě neví, že si to musí rozmyslet. A on: „Řekněte mně, kde bydlíte, já k vám zítra přijedu. Jestli se rozhodnete, domluvíme se na ceně a motocykl bude váš. Je to dobrý motocykl.“ Byl to půllitr, na tehdejší dobu silný výkon.
+
+16:35 **Jiří Havránek** — Slovo dalo slovo, chlap otravoval a otravoval a nedal dědovi pokoj, až děda řekl: „Tak dobře, já si ten motocykl koupím.“
+
+16:46 **Jiří Havránek** — Tenkrát to byly jednosedadlové motocykly. To mně vypravoval táta: aby mohli jezdit ve dvou, smotali na zadní blatník deku. Na té dece seděl spolujezdec. Jezdili tak ve dvou taky.
+
+17:19 **Jiří Havránek** — A když potřebovali zavézt čepice třeba do té Poličky, ta srolovaná deka se oddělala. Já ještě pamatuju bednu, která byla doma v kůlně a štípala se do ní polínka pod kotel. Když se pralo, muselo se naštípat dřevo a házelo se do ní.
+
+17:52 **Jiří Havránek** — Ta bedna byla původně z toho standarda. Kluci si ji tam namontovali, dávaly se do ní čepice a oni to takhle po vesnicích rozváželi. Tak to byla ta příhoda se standardem.
+
+18:10 **Tomáš Havránek** — Takže to byla živnost?
+
+18:12 **Jiří Havránek** — To byla živnost.
+
+18:13 **Tomáš Havránek** — Tvůj děda dělal čepice, kluci pomáhali a rozváželi je po okolí.
+
+## 18:20 — Dědova poslední jízda a tátův řidičák
+
+18:20 **Tomáš Havránek** — A děda sám na motorce jezdit neuměl?
+
+18:25 **Jiří Havránek** — Děda neuměl ani na kole, on neudržel rovnováhu. My jsme, co se pamatuju, v dětství začínali na koloběžce, tam už se taky trošku držela rovnováha. Potom přišlo nějaké menší kolo, nebo jsme jezdili na velkých kolech, prostě jsme se to naučili. Ale on se to nenaučil nikdy.
+
+18:55 **Jiří Havránek** — Táta mně vypravoval příhodu a myslím si, že se stala u nás. Vjíždělo se tam do takové síně, která končila zdí, a byly tam schody nahoru do místností.
+
+19:13 **Jiří Havránek** — A myslím si, že tam děda při své odvážné jízdě vjel. Kloudně ten motocykl ovládat neuměl a v těch třicátých letech už byl přece jenom starší. Na kole neuměl, natož na motorce.
+
+19:49 **Jiří Havránek** — No a vjel do té síně, neuměl to zastavit a údajně tam nějaké paní zlomil nohu. Byla zraněná, víc o tom nevím.
+
+20:08 **Tomáš Havránek** — Tak tím asi dojezdil.
+
+20:10 **Jiří Havránek** — Dojezdil.
+
+20:10 **Tomáš Havránek** — Poslední jízda.
+
+20:12 **Jiří Havránek** — Táta dělal tenkrát řidičák tak, že se šlo na četníky někde do města a tam mu ukázali na papíře jednu značku. Tu věděl, a tak: „Dobrý, máš to.“ Ten tátův řidičák mám doma schovaný. Vydali mu ho za znalost té jedné značky a táta mohl oficiálně jezdit.
+
+20:56 **Tomáš Havránek** — Žádné jízdy se nedělaly?
+
+21:00 **Jiří Havránek** — Na tu četnickou stanici přijeli na motocyklu.
+
+## 21:07 — Na hokej na Štvanici, v zimě na motorce
+
+21:10 **Jiří Havránek** — A taky jezdili do Prahy, v zimě na hokej na Štvanici. To byl známý zimní stadion, myslím si, že se jmenoval Štvanice.
+
+21:22 **Tomáš Havránek** — To už byli tvůj táta a tvůj strejda?
+
+21:27 **Jiří Havránek** — Můj táta a strejda Karel, někdy začátkem třicátých let. Jezdili do Prahy a tenkrát byly zimy a sníh. Táta kolikrát vypravoval, jak se o ně babička, jejich máma, v takovém počasí strachovala. A oni jeli z té Štvanice ještě v noci, strašně promrzlí.
+
+21:54 **Tomáš Havránek** — Až do Litomyšle? Z hokeje na tom standardu?
+
+21:55 **Jiří Havránek** — Z Prahy do Litomyšle, na motocyklu, na tom standardu. Pod kalhoty si dávali noviny jako ochranu proti chladu. Asi věděli, proč si je tam dávají.
+
+22:19 **Jiří Havránek** — Jejich máma kolikrát nemohla spát a čekala na ně třeba až do půlnoci, do jedné, než přijeli. To by dneska dělala každá máma taky.
+
+22:38 **Jiří Havránek** — Potom táta říkal: „Kolikrát jsme byli tak zmrzlí, že jsme nemohli z motocyklu ani slézt.“
+
+22:48 **Jiří Havránek** — A druhý den čurali krev, jak byli nastydlí.
+
+22:51 **Jiří Havránek** — Ale nikdo je v ježdění nezviklal, propadli prostě motocyklu. U nás ten motocykl vlastně byl od těch třicátých let, kdy ho děda koupil do firmy, do čepičářství.
+
+23:15 **Jiří Havránek** — Jestli toho standarda prodali, nevím, ale asi ano. Potom už tu byl zase můj brácha Karel, ten si koupil čízu, ČZ 175, na které jezdil do práce. V roce 1963 nebo 1964 si koupil anglický motocykl Matchless a ten potom také prodal.
+
+23:45 **Jiří Havránek** — V roce 1975 jsem si koupil motocykl já. Tak se to u nás s těmi motocykly tradovalo.
+
+## 23:57 — Strýc Karel, srpen 1935
+
+23:57 **Tomáš Havránek** — Možná řekni i tu trochu horší historii, která je s motorkami spojená. Vyprávěl jsi, jak tvůj strejda Karel jezdil s tvým tátou do Prahy na hokej. Na těch cestách se jim sice nic nestalo, kromě toho, že prochladli, ale potom se Karlovi stala ta nehoda.
+
+24:20 **Jiří Havránek** — Ta nehoda se nestala na standardu. Byl to motocykl Metyšových. Myslím si, že ten obchod byl tam, co je dneska Kniha.
+
+24:54 **Jiří Havránek** — Táta se vyučil u Metyšů.
+
+24:59 **Jiří Havránek** — Ti půjčili motorku Karlovi, mému strejdovi. Potřeboval si pro něco zajet na Pohodlí, ke známým. K těm jsme potom ještě dlouho jezdili, když jsem byl malý, to už bylo za kolik let, někdy v šedesátých letech. Co tam potřeboval, nevím.
+
+25:26 **Jiří Havránek** — Půjčil si od nich motorku a jel. A když jel z toho Pohodlí zpátky, tam, jak se sjíždí ten kopec dolů k nemocnici, ten sešup do Litomyšle…
+
+25:47 **Tomáš Havránek** — Tam, kde je teď radar.
+
+25:49 **Jiří Havránek** — Byli to kluci, byli mladí, tak dělali frajery. Myslím si, že nedával pozor, takhle si to vysvětluju. Chtěl elegantně předjet vůz, aby to bylo i pro oči, nevím, proč to udělal, a o ten vůz zachytil a zlomil si nohu.
+
+26:20 **Jiří Havránek** — Jenže to byla otevřená zlomenina. Stalo se to 31. srpna 1935.
+
+26:33 **Tomáš Havránek** — Ty si pamatuješ i datum?
+
+26:35 **Jiří Havránek** — To mám ověřený z archivu. Našli mně to tam v nějaké knize, že to bylo 31. srpna 1935.
+
+26:49 **Jiří Havránek** — Hned ho vzali na nosítka a do nemocnice.
+
+27:03 **Jiří Havránek** — Tenkrát žádná antibiotika nebyla, penicilin nebyl, a on do toho dostal otravu krve.
+
+27:12 **Jiří Havránek** — A jelikož to byl mladý člověk, bylo mu čtyřiadvacet let, šla ta otrava podle táty strašně pomalu a trpěl strašnýma bolestma. Táta mně říkal, že už se potom i jeho matka modlila, aby zemřel.
+
+27:40 **Tomáš Havránek** — Aby to bylo rychlé, aby netrpěl.
+
+27:41 **Jiří Havránek** — Aby to bylo rychlé. Začátkem září potom v nemocnici skonal. A to víš, co to bylo pro jeho matku, když ve čtyřiadvaceti letech takhle doplatil na havárku.
+
+28:03 **Jiří Havránek** — A mám taky takovou historku, tu mně vypravoval táta. Chodila k nám jedna stará paní. Moje babička se jmenovala Františka, nejdřív byla Kopecká, potom Havránková. A když ty dvě šly kolem motocyklu…
+
+28:29 **Jiří Havránek** — Táta totiž toho standarda furt měl. Když se to Karlovi stalo, byl táta na vojně. Jejich máma pohřbívala jednoho syna a druhý syn jí přijel z vojny na bráchův pohřeb na motocyklu. Co to pro ni muselo být? A jak dlouho ten motocykl potom měl, to nevím.
+
+29:15 **Jiří Havránek** — O té staré paní jsem to nedopověděl. Kdykoliv šly s babičkou po síni kolem toho motocyklu, štouchla do ní a řekla: „Viď, Francko?“ A u motocyklu si uplivla, protože věděla, co ty motocykly způsobují. Takhle to vypravoval táta.
+
+29:58 **Jiří Havránek** — No a potom už se táta v roce 1940 bral s mojí mámou, měli svatbu.
+
+30:08 **Tomáš Havránek** — Tati, ještě jednu věc. Tvoje maminka o tom nikdy nechtěla moc mluvit, ale my víme, že předtím chodila s Karlem, s tím, který se zabil. A pak si vzala Richarda, tvého tatínka.
+
+30:18 **Jiří Havránek** — To já jsem se taky dozvěděl. Ona chodila s Karlem.
+
+## 31:13 — Kopaná mezi závorami, 1939
+
+31:13 **Tomáš Havránek** — A teď ještě k tvému dědečkovi. Přečtu ti něco, co napsal po Mnichovu. Jak jsem říkal, byl v té církvi hodně aktivní a má dva články z let 1939 a 1940, které psal pro církevní noviny. Mimochodem, našli jsme je až dneska s umělou inteligencí, neznali jsme je.
+
+31:33 **Tomáš Havránek** — V tom prvním píše, jak se po Mnichovu procházel po Litomyšli a šel do Benátek. Za Benátkami byla celnice, tam začínala říše.
+
+31:46 **Jiří Havránek** — Sudety.
+
+31:47 **Tomáš Havránek** — Tehdy už včleněné do německé říše. Byla tam závora, on se díval a bylo mu z toho smutno. Píše: „Závora naše, několik metrů dál německá. Mezi závorami hrají hoši kopanou, pranic jich nedbajíce.“ To bylo těsně za Benátkami, Čistá už byla v říši.
+
+32:12 **Jiří Havránek** — Už to bylo německé.
+
+32:14 **Tomáš Havránek** — A o celnících píše: „Ostatně nechte si vše vysvětlit od našich celníků, kterým je zde jistě dlouhá chvíle a kteří vám budou jistě povděčni za trochu zábavy.“ Celníci se tam nudí a leží na trávě.
+
+32:32 **Tomáš Havránek** — Představ si, že Litomyšl byla vlastně pohraniční město. Ten jeho článek je o tom, že kdo do Litomyšle přijede, může se podívat na zámek, ale taky na hranice, které tady jsou. Jaké to tehdy asi bylo? Mluvil o tom děda někdy?
+
+32:54 **Jiří Havránek** — Ne, nic jsem neslyšel.
+
+32:56 **Tomáš Havránek** — My jsme ani nevěděli, že byl takhle veřejně aktivní. Nikdy nemluvil o tom, že měl na starosti kasu té církve, že byl pokladník.
+
+33:11 **Jiří Havránek** — To jsem taky nevěděl.
+
+33:14 **Tomáš Havránek** — Tohle všechno mi přijde velmi zajímavé. Psal potom i o Růžovém paloučku a o tradicích českých bratří tady v Litomyšli a v okolí, které jsou s ním silně spojené.
+
+## 33:28 — Děda mluvil s maršálem Schörnerem
+
+33:29 **Tomáš Havránek** — A potom je tu věc, kterou jsi mi vždycky vyprávěl v dětství a která je podle mě na tvém dědečkovi nejzajímavější: jak v Litomyšli potkal maršála Schörnera. Ověřili jsme si, že toho dne tudy maršál Schörner opravdu projížděl. Kdo ti o tom povídal, dědeček, nebo tatínek?
+
+33:55 **Jiří Havránek** — Táta.
+
+33:56 **Tomáš Havránek** — Takže táta. Dědeček sám o tom nemluvil, i když jsi ho zažil mnoho let. A jak ti to táta o maršálu Schörnerovi říkal?
+
+34:05 **Jiří Havránek** — No, táta mně vypravoval. My jsme s tátou chodili na procházky, protože brácha si koupil psa. Chodili jsme s ním vždycky tady na rasovnu, kolem kravína a kolem na starou plovárnu, a on mně při tom vypravoval.
+
+34:29 **Jiří Havránek** — A jednou mně říkal, že v roce 1945 se od Svitav valili Němci a utíkali před Rudou armádou, před Sovětama. Děda se vypravil do města a tam někde, kde je dneska lékárna Dr. Max…
+
+34:58 **Tomáš Havránek** — Co tam bylo dřív? Jenom plácek, ne?
+
+35:02 **Jiří Havránek** — Tam stála kaplička. To se musíme ještě dopátrat, jestli bychom náhodou nezjistili, kdy ji zbourali. Bylo to někdy taky v těch letech, kdy se bourala Dolní ulice.
+
+35:16 **Tomáš Havránek** — Zkusíme najít fotku té kapličky.
+
+35:20 **Jiří Havránek** — Tak tam u té kapličky se vycházelo z naší ulice, dnešní Vognerovy. Děda tam vyšel, šel do města a kousek odtamtud, asi padesát metrů nebo ani ne, vidí auto. A vidí vojáka, který šel do nějakého baráku s kbelíkem, který si půjčil, protože potřeboval dolít vodu do chladiče.
+
+35:57 **Jiří Havránek** — A v autě seděl maršál Ferdinand Schörner. No a děda, jelikož uměl dobře německy, tak se s ním dal do hovoru. Schörner mu říkal, že mají ze Sovětů strach a že se potřebuje dostat na západ, do americké zóny. Hlavně aby se dostali do americké zóny.
+
+36:30 **Jiří Havránek** — Byl květen, a kdo měl doma někde za trámem schovanou flintu, ten ji vytáhl a střílelo se po Němcích. Po tom Schörnerovi si taky asi někdo prásknul. A tak on říkal: „Vyřiďte lidem, ať neblbnou. My se teď chceme akorát dostat k Američanům.“
+
+37:07 **Tomáš Havránek** — Mimochodem, myslím, že dva dny předtím se v Litomyšli opravdu střílelo, byli tam zranění. A ještě v jedné vesnici, v Cerekvici.
+
+37:21 **Jiří Havránek** — V Cerekvici byli dokonce mrtví, člověče.
+
+37:52 **Jiří Havránek** — Vím, že v Cerekvici se to stalo.
+
+37:54 **Jiří Havránek** — Tak tohle byla ta historka o Schörnerovi. Potom jsme se dopátrali, že odletěl z lázní Velichovek.
+
+## 38:07 — Květen 1945 v Litomyšli
+
+38:08 **Tomáš Havránek** — Ono je to strašně zajímavé, protože Litomyšl měla hrozné štěstí, že německá kapitulace přišla, když přišla.
+
+38:20 **Tomáš Havránek** — Schörner totiž ráno 7. května vyjel z Velichovek do Litomyšle, aby tady na obranné linii organizoval obranu proti Rudé armádě.
+
+38:33 **Tomáš Havránek** — Dokonce se tady stavělo nějaké opevnění. Museli to dělat litomyšlští chlapi a němečtí vojáci si dělali legraci: „My už to stavíme jako u Stalingradu.“ Tolikrát už ty obranné linie stavěli, že si z toho dělali legraci. A opravdu nechybělo mnoho.
+
+38:51 **Tomáš Havránek** — Ještě 2. května dával Schörner rozkazy, že se bude bojovat a bránit a že se má jakákoli známka odporu od Čechů nemilosrdně trestat. Ještě toho sedmého ráno sem jel organizovat obranu. Až potom, když se blížila kapitulace, začal naopak organizovat urychlení ústupu, vlastně úprk před Rudou armádou. V době, kdy mluvil s pradědečkem, někdy po obědě toho 7. května, to muselo být úplně čerstvé.
+
+39:31 **Tomáš Havránek** — Kdyby kapitulace přišla o dva dny později, v Litomyšli by se pravděpodobně bojovalo a město mohlo být do velké míry zničené. Byla by tady jedna z linií obrany, kde by se bojovalo. To jsem třeba nevěděl, jaké jsme měli štěstí.
+
+39:48 **Jiří Havránek** — To já jsem taky nevěděl.
+
+39:50 **Tomáš Havránek** — Přišlo to pro nás přesně v pravou chvíli. Konec války.
+
+39:55 **Tomáš Havránek** — A devátého května tady už byly první sovětské jednotky.
+
+39:58 **Tomáš Havránek** — Opravdu chyběl jen kousíček a město dost možná uniklo velké zkáze.
+
+40:07 **Tomáš Havránek** — A Schörner, jak jsi říkal, potom z Velichovek uletěl do Rakouska, myslím, že do rakouských Alp. Tam ho chytili Američani a předali ho Sovětům.
+
+40:23 **Tomáš Havránek** — Ty víš, co to bylo zač. V době, kdy mluvil s tvým dědečkem, byl de iure vrchním velitelem německé armády. Hitler ho totiž v závěti ustanovil vrchním velitelem pozemních jednotek wehrmachtu. Tehdy už se to sice všechno rozpadalo, ale vrchním velitelem německé armády vlastně byl.
+
+40:52 **Jiří Havránek** — To jsem taky nevěděl. Já jsem si totiž myslel, že utíkal z východu.
+
+40:57 **Tomáš Havránek** — On sem jenom jel na inspekční cestu z Velichovek. Kde vlastně jsou Velichovky?
+
+41:02 **Jiří Havránek** — U Jaroměře.
+
+41:03 **Tomáš Havránek** — Takže směrem na Krkonoše, až někde za Hradcem.
+
+41:09 **Tomáš Havránek** — Paradoxní je, že potom sám utekl v civilu, uletěl z Velichovek. Přitom předtím nechával dezertéry z wehrmachtu zastřelit. Nebo prostě chlapy, kteří nechtěli bojovat, nechal zabít.
+
+41:32 **Tomáš Havránek** — Nakonec ho zavřeli západní Němci, právě za tu brutalitu. Brutální byl i k zajatcům a k Čechům, ale v západoněmeckém vězení byl za brutalitu vůči vlastním vojákům.
+
+41:50 **Tomáš Havránek** — Takže nechal střílet vlastní vojáky, kteří nechtěli bojovat, a potom sám své vojáky opustil a utekl. To ti o tom člověku něco řekne.
+
+42:05 **Tomáš Havránek** — A přijde mi hrozně zajímavé, že s ním tvůj dědeček mluvil v Litomyšli.
+
+42:09 **Jiří Havránek** — Tak se k tomu děda takhle přimotal a německy uměl perfektně. Zajímavé je, že děda uměl a táta neuměl německy ani slovo.
+
+42:20 **Tomáš Havránek** — Přitom tam vyrůstal, rané dětství prožil ve Vídni. Člověk zapomene. Nebo tam možná bylo tolik Čechů, že němčinu ani nepotřeboval. Říká se, že na začátku dvacátého století bylo Chicago třetím největším českým městem po Praze a Vídni.
+
+42:43 **Tomáš Havránek** — Ve Vídni i v Chicagu bylo tolik českých přistěhovalců, ve Vídni statisíce, že jako kluk možná německy mluvit ani nepotřeboval. Já nevím. Je to zvláštní.
+
+43:05 **Tomáš Havránek** — Tu scénu se Schörnerem máme i ve filmu o historii Litomyšle. Tys ho možná viděl, ne?
+
+43:13 **Jiří Havránek** — Viděl, viděl.
+
+43:13 **Tomáš Havránek** — Tam je to na náměstí.
+
+43:15 **Tomáš Havránek** — A to setkání se Schörnerem, jak říkáš, nebylo na náměstí, bylo to kousek dál.
+
+43:18 **Jiří Havránek** — Na Dolní ulici.
+
+43:19 **Tomáš Havránek** — Na Dolní ulici, tam, kde je dneska lékárna Dr. Max.
+
+43:23 **Jiří Havránek** — Blíž k městu.
+
+43:24 **Tomáš Havránek** — A auto se neporouchalo, jenom tam řidič…
+
+43:27 **Jiří Havránek** — Řidič doléval vodu do chladiče. Dolil vodu a odjeli.
+
+43:33 **Tomáš Havránek** — Ale měli čas si popovídat. Skvělé.
+
+## 43:36 — Táta Richard: čepice na míru a Botana
+
+43:36 **Tomáš Havránek** — A teď o tvém tátovi. Byl to druhý syn tvého dědy, bratři byli věkově blízko sebe. A zdědil po něm řemeslo, viď? Byl taky čepičář.
+
+43:53 **Jiří Havránek** — Naučil se to. Byl šikovný, vyučil se něčím jiným, ale šít se to naučil. Když byla válka, byla vlastně bída, a ty knížky, kdopak si je mohl dovolit. Tak se to naučil, naučila se to i moje máma a ve válce šili čepice.
+
+44:20 **Jiří Havránek** — Babička nevím, ale děda určitě, moje máma a táta šili čepice. A táta to šil i potom. Staří lidi, co si naši firmu pamatovali, znali dědu a znali tátu.
+
+44:43 **Jiří Havránek** — Já si pamatuju, že ještě někdy v roce 1975, až do roku 1980, 1981, než se mně stala ta havárka, než jsem se oženil, k nám chodili určití lidi a říkali: „Pane Havránku, potřebovali bychom ušít čepici.“ Nechtěli ty kupované, socialistické. „My chceme tu vaši čepici, my kolik let to nosíme, neušil byste nám čepici?“
+
+45:21 **Jiří Havránek** — No a táta měl stroj, speciální šicí mašinu, a měl na to vercajk, nic se ještě nezlikvidovalo. Vždycky říkal: „Doneste si látku. Já žádnou nemám, ale když si nějaký kus látky donesete, tak já vám z toho tu čepici ušiju. Beze všeho.“
+
+45:50 **Jiří Havránek** — A vím, že táta toho člověka vždycky změřil metrem, takovým tím svinovacím: „Velikost ta a ta. Dobře, za týden si můžete přijít,“ nebo tak nějak. To bylo někdy až do osmdesátých let, potom už nevím.
+
+46:14 **Tomáš Havránek** — Takže dělal čepice na míru?
+
+46:16 **Jiří Havránek** — Dělal čepice na míru.
+
+46:17 **Tomáš Havránek** — To dneska asi vůbec neexistuje, aby ti někdo dělal čepici na míru.
+
+46:20 **Jiří Havránek** — To už dneska neexistuje. Dneska máš suché zipy nebo takové ty přezky a nastavíš si to.
+
+46:29 **Tomáš Havránek** — A dělal to samozřejmě jako melouch, protože živnost už mu v té době komunisti sebrali.
+
+46:34 **Jiří Havránek** — To měl jako melouch.
+
+46:36 **Tomáš Havránek** — Protože vykořisťoval sám sebe, nebo jak to bylo.
+
+46:38 **Jiří Havránek** — A dělal v Botaně.
+
+46:42 **Tomáš Havránek** — A znárodnili jim to v roce 1948? Tvému dědovi i tvému tátovi?
+
+46:52 **Jiří Havránek** — No proto táta musel nastoupit do té Botany. Živit se museli, když mu to sebrali.
+
+46:59 **Jiří Havránek** — Kolik bylo dědovi v roce 1948, nevím, to se dá spočítat. Asi už byl taky v důchodě.
+
+47:09 **Tomáš Havránek** — Bylo mu nejspíš kolem šedesáti.
+
+47:13 **Jiří Havránek** — Tak ten už byl potom doma a táta musel jít do práce. Už měli Karla, mého bráchu, a musel živit rodinu. Máma byla s Karlem doma a potom taky nastoupila do práce. Z něčeho žít museli.
+
+47:42 **Jiří Havránek** — A z té firmy tam ještě nedávno byly špalky, speciální špalky na čepice. Byly ze dřeva, daly se rozebrat a čepice se na ten špalek natáhla.
+
+48:00 **Jiří Havránek** — Když už táta ani máma nebyli, když zemřeli, tak se to likvidovalo a ty špalky se pálily. Na půdě jich byl plný regál.
+
+48:21 **Tomáš Havránek** — Takže měli živnost a komunisti jim ji sebrali. A říkal jsi mi, že tvůj táta měl potom někde v kádrovém posudku „syn živnostníka“. To byla taková černá tečka. Nevím, jestli to bylo zaznamenané v nějakých papírech.
+
+48:38 **Jiří Havránek** — Měl to. Dostal se k tomu nějak v Botaně. A myslím, že říkal, že to měl v občance.
+
+48:47 **Tomáš Havránek** — To mi přijde dost zvláštní.
+
+48:49 **Jiří Havránek** — Syn živnostníka. Že táta vykořisťoval syna.
+
+48:53 **Tomáš Havránek** — Nebo sám sebe, nebo se vykořisťovali oba navzájem.
+
+48:58 **Tomáš Havránek** — Máš dva bratry a jsi z nich nejmladší. K tvému životu se samozřejmě ještě dostaneme, to bude taky velmi zajímavé.
+
+## 49:07 — Maminka na poště a u Bati
+
+49:07 **Tomáš Havránek** — Ale abychom probrali historii, řekni ještě něco o své mamince. Pracovala na poště a já jsem ještě před časem potkával lidi, kteří si ji odtamtud pamatovali.
+
+49:24 **Jiří Havránek** — Ještě tam jsou lidi, kteří si ji na poště pamatují. Tady dost je lidí, kteří už jsou dneska v důchodě, ale vždycky mně řeknou: „My si pamatujeme maminku.“ Že ji na poště měli strašně rádi. Nebylo na poště člověka, který by mámu neměl opravdu rád.
+
+49:48 **Tomáš Havránek** — Pomáhala těm mladším. Když tam někdo nastoupil jako mladý, zaučovala ho a dělala to ráda. A vyprávěla ti něco?
+
+49:58 **Jiří Havránek** — Ona ale začala prodávat boty u Baťů, když jí bylo nějakých patnáct. Jestli byla něčemu vyučená, to nevím.
+
+50:15 **Jiří Havránek** — Jak se nahoře jde ke kinu, ta ulice se dřív jmenovala Kakaska a tam se máma narodila. A v tom velikém baráku směrem do města byl Baťa, obchod s obuví.
+
+50:36 **Tomáš Havránek** — Tam, kde začíná podloubí?
+
+50:38 **Jiří Havránek** — Naproti tomu podloubí byl ten veliký barák a tam bylo u Baťů. To pamatuju ještě já. To už mu to taky sebrali, ale obchod tam byl pořád, a když jsem byl malý, chodili jsme si tam kupovat boty.
+
+50:57 **Jiří Havránek** — Jiný obchod v Litomyšli nebyl. Říkalo se: „Běž k Baťům a kup si boty.“ Tak se šlo tam.
+
+51:03 **Jiří Havránek** — Máma tam prodávala a jednou vypravovala o svém šéfovi. Přišla tam paní, boty si nevybrala a odešla s nepořízenou.
+
+51:28 **Jiří Havránek** — Máma ji obsluhovala, paní si nic nekoupila, a šéf hned na mámu: „Jarko, proč? Měla jsi nabídnout, měla jsi toho snést víc, aby nám tady udělala outratu, aby si tady u nás něco vybrala.“ Ona se jmenovala Jarmila. Takže dostala vyhubováno, proč tu paní pustila z krámu s nepořízenou.
+
+52:10 **Tomáš Havránek** — To bylo ještě za první republiky?
+
+52:11 **Jiří Havránek** — To bylo za první republiky.
+
+52:12 **Tomáš Havránek** — Za komunismu by takovou věc asi nechali být.
+
+52:16 **Jiří Havránek** — Takhle to chodilo u Baťů.
+
+## 52:20 — Ras a pejsek z Kakasky
+
+52:20 **Tomáš Havránek** — A vyprávěl jsi taky příhodu o psovi.
+
+52:24 **Jiří Havránek** — To byla máma se sourozenci ještě malinká. Narodili se v té Kakasce, kousek od kina. Kino je na jedné straně a na druhé straně, v takové vilce, se narodila máma.
+
+52:45 **Jiří Havránek** — Tam bydleli a měli malého pejska. A po Litomyšli chodil ras. Bydlel u rasovny, jak se tomu říká, to víš, kde je, pod tím kopcem.
+
+53:05 **Jiří Havránek** — Teď je tam ta velká rozhledna z kontejnerů. Lidi jdou třeba na procházku a vylezou na ni. A dole v baráku bydlel ten ras. Ten barák pamatuju, teď je hodně zrenovovaný, přestavěný úplně jinak, než býval.
+
+53:34 **Jiří Havránek** — No a najednou se ten ras objevil v Kakasce. Dneska je to Nerudova, ale dřív to byla Kakaska.
+
+53:47 **Jiří Havránek** — Chodil a měl asi na nějaké tyčce to voko drátěný. Do toho chytal toulavé psy a toulavé kočky. Na zádech měl nějaký batoh a do toho dával ty kočky. To vypravovala máma.
+
+54:17 **Jiří Havránek** — Litomyšláci toho rasa znali. Jak se jmenoval, nevím, ale ras to byl. Když ho viděli, tak pejska rychle lifrovali domů. Jenže když byl ras u baráku, pes jim proběhl přímo na ulici, jako fascinovaný, a ras jim ho prostě chytnul.
+
+54:50 **Jiří Havránek** — Byli čtyři sourozenci. Hned vyběhli a strašně ho prosili, jestli by jim pejska nedal, že jim jenom vyběhl. Prosili ho, klečeli před ním, ale psa jim nedal. Sbalil ho a odnesl.
+
+55:19 **Jiří Havránek** — A měli po pejskovi. Děti to tenkrát prý strašně obrečely. Tak taková je to historka. Ras psa prostě nedal, chytnul ho a už.
+
+55:31 **Tomáš Havránek** — Mně to přijde jako z pohádky o krysaři. Ten člověk evidentně uměl zvíře nějak zhypnotizovat.
+
+55:38 **Jiří Havránek** — On to uměl.
+
+55:40 **Tomáš Havránek** — Musel to být člověk zvláštního ražení.
+
+55:43 **Jiří Havránek** — Měl v sobě nějaké takové fluidum, nebo jak to říct. Ne že by mu ten pes do toho voka sám skočil, ale byl z něj úplně jako fascinovaný.
+
+56:01 **Tomáš Havránek** — A pak jim ho nedal.
+
+56:03 **Jiří Havránek** — No, nedal jim ho. A byly to malé děti.
+
+56:04 **Tomáš Havránek** — Vždyť věděl, že není placený za to, aby zabíjel psy, kteří opravdu někomu patří.
+
+56:11 **Jiří Havránek** — Malé děti to byly.
+
+56:12 **Tomáš Havránek** — Ale když pes běhal volně, bez vodítka, taková asi byla vyhláška?
+
+56:16 **Jiří Havránek** — Blbě, oni ho měli zavřít. Jenže ho měli někde v chodbě a mysleli si, že tam pes zatím bude, než ras projde. Ale on jim přece vylítl a ras ho hned měl.
+
+56:32 **Tomáš Havránek** — Vidíš, rasovna. Člověk to místo zná, chodí kolem, ale neuvědomí si, co ten člověk vlastně dělal.
+
+56:37 **Jiří Havránek** — No a tam potom nad tou rasovnou je takovej lesík. Tam jsou ta zvířata všechna zakopaná.
+
+56:48 **Tomáš Havránek** — Odtamtud je hrozně hezký výhled a blízko je ta rozhledna, jak jsi říkal.
+
+56:52 **Jiří Havránek** — Kousek od té rozhledny, takový lesík v poli. Za ty roky už hodně vyrostl. Tam on to zakopával, mrtvá zvířata.
+
+57:14 **Tomáš Havránek** — No tati, takže babička, která nejdřív chodila s Karlem, si vzala Richarda, mého dědečka a tvého tatínka. A to si pamatuju ještě já, jak jsem za ní jako malý kluk chodíval a hrál tam kuličky, na zahradě ve Vognerově ulici.
+
+## 57:33 — A teď o tobě: tři bratři
+
+57:33 **Tomáš Havránek** — A teď o tobě. Probrali jsme tvého dědu, tvého tátu a aspoň trošku tvoji maminku. Možná začni tím, jaké to bylo u vás doma. Už jsi o tom maličko mluvil: měli jste tři světnice, byl tam s vámi tvůj děda, potom byl dole.
+
+57:58 **Tomáš Havránek** — Měl jsi bratra Karla, ten byl o hodně starší, a potom Richarda, Ríšu, kterého známe, jezdí k nám často. Když k nám Ríša přijel a já byl malý kluk, hrozně rád jsem ho poslouchal. Byly to právě takové historky, jako teď povídáš ty, ze starých časů i ze světa, protože měl velkou funkci v Kralupech.
+
+58:23 **Jiří Havránek** — V Kaučuku.
+
+58:23 **Tomáš Havránek** — V Kaučuku, takže věděl, co se ve světě děje. To všechno je hrozně zajímavé.
+
+58:28 **Tomáš Havránek** — A podobně to bylo, když přijel Zbyněk, můj bratranec a tvůj synovec, Karlův syn, ať už z Prahy, nebo z Londýna. Pracoval v Greenpeace, byl jejich tiskový mluvčí.
+
+58:45 **Jiří Havránek** — Dělal na britském velvyslanectví.
+
+58:48 **Tomáš Havránek** — Jasně, byl na britské ambasádě. Byl taky její tiskový mluvčí. Tohle všechno znal a jeho vyprávění bylo pro mě hrozně zajímavé.
+
+58:57 **Jiří Havránek** — A provázel dnešního krále Karla. Když tady Charles byl, Zbyněk mu byl k ruce.
+
+59:18 **Tomáš Havránek** — To jsem ani nevěděl.
+
+59:22 **Jiří Havránek** — Byli i na Moravě, myslím, že s ním byl na nějakém zámku. Ten Charles dělal do ekologie, strašně se zajímal o všechno ekologické. Aby se na poli nepráškovalo a tak, pro tohle je strašně zapálený. Byl odmlada a je i teď.
+
+59:54 **Tomáš Havránek** — A Zbyněk pracoval v Greenpeace, takže si asi měli hezky o čem povídat. To je taky velmi zajímavé.
+
+59:59 **Jiří Havránek** — On toho Charlese provázel, to vím stoprocentně.
+
+1:00:03 **Tomáš Havránek** — A teď, když jsi byl kluk ty: jaké to bylo v tom domě, kde jsi žil? Naproti tehdy samozřejmě nebyly paneláky, ty se postavily až někdy v sedmdesátých letech. Co tam bylo, když ses díval z okna?
+
+1:00:18 **Jiří Havránek** — My jsme tam viděli na střechu. Naproti stál barák, ten, který potom taky zbourali. Teď je tam vidět na paneláky, ale my jsme tam koukali do střechy.
+
+1:00:33 **Tomáš Havránek** — A když jsi potom sešel dolů, byla tam ještě synagoga?
+
+1:00:39 **Jiří Havránek** — To byla.
+
+1:00:40 **Tomáš Havránek** — A jak to tam vypadalo?
+
+1:00:44 **Jiří Havránek** — Normálně ulice, ale my jsme tam tak moc nechodili, my jsme spíš tíhli nahoru. Tam bylo vlastně za humnama pole, tam jsme tíhli jako děcka.
+
+## 1:01:02 — Krávy, záhumenka a Zetor 15
+
+1:01:03 **Tomáš Havránek** — A tam jste právě chodili k jednomu ze sousedů, který byl zemědělec, ale do JZD nevstoupil, prostě tam vstoupit nechtěl.
+
+1:01:12 **Jiří Havránek** — My jsme jim říkali strejdo a teto.
+
+1:01:24 **Jiří Havránek** — Měli krávy, měli prase, měli telata, dvě kozy. Když se narodilo telátko, to jsme jako malí ještě ani nechodili do školy, a už jsem to viděl. Najednou strejda: „Honem, rychle, telí se kráva,“ jak se říkalo.
+
+1:01:55 **Jiří Havránek** — Vyhrnul si rukáv, do krávy se muselo šáhnout holou rukou a nahmatat nohy, aby šlo tele dobře ven. Říkám, byl jsem malinký a tohle všechno jsem viděl.
+
+1:02:13 **Tomáš Havránek** — Dneska je tam zástavba, je to skoro centrum města. Přijde mi zajímavé, že tam byl hned takovýhle statek.
+
+1:02:20 **Jiří Havránek** — Vedle byl taky statek a vedle taky. To byli všecko ti, kteří měli záhumenku.
+
+1:02:41 **Tomáš Havránek** — Co to byla záhumenka?
+
+1:02:43 **Jiří Havránek** — To vstoupili do JZD, dělali v JZD, ale za těma humnama bylo pole. A tam měli kus políčka, kde si mohli něco vypěstovat pro nějakou tu slepici nebo pro prase. Tak vypěstovali třeba nějaký brambor, nějaké obilí pro slepice.
+
+1:03:18 **Jiří Havránek** — To byla záhumenka, jak se říkalo, kousek pole, který dostali od jezeďáků. Nevím, kolik toho bylo, na rozlohu toho nebylo moc, kousíček, ale jim to stačilo. Ráno dělali v JZD a odpoledne si dělali na té záhumence.
+
+1:03:38 **Tomáš Havránek** — Jací byli? Asi jsi tam trávil hodně času.
+
+1:03:42 **Jiří Havránek** — I Ríša tam byl hodně, potom už jsme jim pomáhali. Oni všechno tahali kravama. Dojit krávu se jako první naučil Ríša. Nejdřív jsme se naučili dojit na kozách a potom, jak si vzpomínám, jsme přešli na krávy.
+
+1:04:13 **Jiří Havránek** — Dojil hlavně strejda. Teta moc ne, i když taky dojila. A když potom strejda jednou nemohl, chodil jsem tam dojit já s Ríšou. Ráno se to nějak podojilo, ale večer jsme dojili hlavně my.
+
+1:04:45 **Tomáš Havránek** — Tohle jsem o tobě nevěděl, že jsi jako kluk dojil krávy. To jsi mi nikdy neřekl, to je hrozně zajímavé.
+
+1:04:53 **Jiří Havránek** — Já jsem byl menší, ale Ríša byl třeba schopen hodit na krávu chomout, když ležela. Tak jsme krávu ustrojili, vyvedli ven, dali do vozu, zapřáhli. To všechno jsme potom už uměli.
+
+1:05:17 **Tomáš Havránek** — A traktor neměli?
+
+1:05:18 **Jiří Havránek** — Traktor? Oni mu nic neprodali, komunisti. Když nebyl v JZD, tak mu neprodali nic.
+
+1:05:29 **Jiří Havránek** — Ale on se tenkrát nějak dozvěděl, že se někde prodává patnáctka Zetor. Měl motorku, tak se tam na ten traktor jel podívat, myslím, že s mým tátou. No a tu patnáctku Zetora si koupil.
+
+1:05:53 **Jiří Havránek** — Přivezli to, a to už bylo něco pro nás. On neměl nikoho, kdo by mu ten traktor uřídil, když potřeboval vorat, vláčet, sekat sekačkou.
+
+1:06:24 **Jiří Havránek** — Tenkrát žádné kombajny nebyly. Za nás začínal samovaz, ale ani ten ne, nic si nemohl koupit. Ani ten malý traktůrek mu neprodali, takový, s jakým teďka hodně jezdí zahradníci. On by na to peníze měl, ale prostě mu to neprodali.
+
+1:06:52 **Jiří Havránek** — V noci si to musel hlídat, vstávat a hlídat. V noci mu chtěli zvorat pole, jezeďáci nebo komunisti.
+
+1:07:06 **Tomáš Havránek** — Jak to myslíš? Zvorat pole, když měl zaseto?
+
+1:07:09 **Jiří Havránek** — No, když měl třeba zaseto, komunistům prostě prdlo v kouli a chtěli mu to zvorat. Tak on to vlastně bránil svým tělem.
+
+## 1:07:21 — Sedlák, který nevstoupil do JZD
+
+1:07:21 **Tomáš Havránek** — Není zvláštní, že mu dělali takovéhle naschvály, ale zároveň ho to nechali dělat?
+
+1:07:33 **Tomáš Havránek** — Ten režim, který nemáme rádi a o kterém bychom mohli mluvit dlouho, měl v sobě takovéhle protiklady. Na jednu stranu toho sedláka a jeho rodinu hrozně týral, ale přitom ho mohl zničit úplně.
+
+1:07:54 **Jiří Havránek** — Nevím.
+
+1:07:55 **Tomáš Havránek** — Mohli mu všechno sebrat, mohli ho zavřít. Byla v tom režimu určitá míra, ne všichni lidé byli zlí, ani všichni komunisté.
+
+1:08:07 **Jiří Havránek** — Nějakým způsobem ho tolerovali.
+
+1:08:10 **Tomáš Havránek** — Musel tam být někdo, kdo ho trošku bránil, ne? Jinak by to nešlo.
+
+1:08:14 **Jiří Havránek** — Na národním výboře.
+
+1:08:19 **Jiří Havránek** — Vím, že strejda o něm říkal, že je to největší prevít na tom výboře.
+
+1:08:32 **Jiří Havránek** — Dávali mu pole až tamhle.
+
+1:08:36 **Tomáš Havránek** — Aby to měl těžké?
+
+1:08:38 **Jiří Havránek** — U Starky měl pole a jedno ještě jinde, to byla pro něj s kravama strašná dálka. Já to pole pamatuju. Dojet tam s kravama, to byla pro ty krávy štreka. A louku měl až u Řídkého, seno se sušilo až u Řídkého.
+
+1:09:10 **Tomáš Havránek** — Takže mu dělali naschvály, ale přece jenom ho úplně nezničili.
+
+1:09:15 **Jiří Havránek** — Ale on měl vysoké dávky, vysoké odvody mlíka.
+
+1:09:23 **Tomáš Havránek** — Takže byl mnohem výkonnější než jezeďáci.
+
+1:09:27 **Jiří Havránek** — To na sto procent.
+
+1:09:28 **Tomáš Havránek** — A pomáhalo jim to třeba plnit nějaké normy?
+
+1:09:31 **Jiří Havránek** — To se jim hodilo.
+
+1:09:32 **Tomáš Havránek** — Takže v tom možná bylo i tohle: místnímu národnímu výboru nebo JZD se to ekonomicky hodilo, pomáhalo jim to plnit normy, a proto ho třeba tolerovali.
+
+1:09:44 **Jiří Havránek** — Třeba taky. Měl vysoké dávky mlíka, které musel každý den odvézt a odevzdat. Dostal to zaplaceno, ne že by jim to dával zadarmo, nějaké peníze za to dostal.
+
+1:10:01 **Jiří Havránek** — Ale měl to vysoké na litry. Měl pět krav, já nevím, kolik odváděl. A musel odevzdat vysoké metráky obilí.
+
+1:10:16 **Tomáš Havránek** — Ale platili mu za to?
+
+1:10:18 **Jiří Havránek** — Platili.
+
+1:10:19 **Tomáš Havránek** — A nechali ho to dělat. Takže tam, myslím, musela být i určitá míra lidské slušnosti, i u těch funkcionářů, když tohle tolerovali. Přijde mi hrozně zajímavé, že žádná věc není úplně černobílá.
+
+1:11:31 **Jiří Havránek** — Vím, že se to obilí odváželo do výkupu nahoru nad vlakové nádraží. Tam byl výkup a tam se muselo odevzdat určité množství.
+
+1:11:44 **Tomáš Havránek** — A tam to nakládali rovnou na vlak?
+
+1:11:47 **Jiří Havránek** — Oni to nějak vyčistili, šla tam sušička a čistička. Nějak to vysušili, vyčistili a šlo to. Vím, že za to dostával peníze a část mu dali jako lístky na chleba, za ty si pak kupoval.
+
+1:12:09 **Jiří Havránek** — Chodil na Dolní ulici. Byla pekárna, viď, tam na Dolní ulici, a tam jsme běhali pro chleba. Velký třikilový bochník, strašně dobrý chleba to byl.
+
+1:12:17 **Jiří Havránek** — Cukrovku musel taky nějakou vodevzdat, řepu. Na to si zas musel objednat nákladňák z ČSAD, který mu to odvezl, protože do Cerekvice by krávy ani nedošly, to bylo daleko. Tam byl tenkrát cukrovar, než ho zrušili a dali do Hrochova Týnce. Teď ho zrušili i v Hrochově Týnci.
+
+1:12:56 **Jiří Havránek** — Takovéhle dávky měl nařízené a musel je splnit, jinak by ho třeba trošku klepli přes prsty. Ale on se jim v tomhle smál. Měl opravdu dobré mléko, obilí, všechno.
+
+1:13:12 **Tomáš Havránek** — Dělal to na sebe, takže to dělal poctivě.
+
+1:13:17 **Jiří Havránek** — Těm dávkám se smál. Odevzdal jim mléko a ještě měl pro sebe. A ještě si k němu lidi z ulice chodili pro mléko. My jsme tam chodili, všichni sousedi tam chodili, z blízkého okolí si tam lidi chodili pro mlíko, protože ho měl dobré.
+
+1:13:37 **Jiří Havránek** — To byla vrstva smetany, když se šlo s konvičkou od nich. Teďka když koupíš mlíko, tak je odstředěné. To není mlíko, to je odstředěná voda, oni z toho vytáhnou všechnu smetanu.
+
+1:13:56 **Jiří Havránek** — Tohle bylo opravdu, vzpomínám, to byl škraloup. Když jsme doma svářeli mlíko, to byl škraloup.
+
+1:14:05 **Tomáš Havránek** — Já mám taky rád mléko od farmářů. Roky jsem ho bral a vždycky mi chutnalo mnohem víc než mléko, které si můžu koupit.
+
+1:14:14 **Jiří Havránek** — To bylo výborné mlíko.
+
+## 1:14:20 — Do školky na zapřenou
+
+1:14:20 **Tomáš Havránek** — A řekni mi, ty jsi nastoupil do školky, když jsi byl hrozně malý. Jak se to vlastně stalo? Šel jsi tam, když ti byly dva roky, což se tehdy nedělalo.
+
+1:14:30 **Jiří Havránek** — Dva a půl. Máma potřebovala nastoupit na poštu.
+
+1:14:38 **Jiří Havránek** — Máma měla sestru Máňu a ta byla v Americe. Emigrovala v roce 1945, nejdřív do Rakouska, potom šli do Států. A myslím si, že přes tu tetu Máňu se máma znala s vedoucí školky.
+
+1:15:12 **Jiří Havránek** — Slovo dalo slovo. A že mě máma držela, že jsem se nepočural do kalhot, na tohle mě už vycepovala, tak mě vedoucí na tu školku vzala dřív.
+
+1:15:33 **Jiří Havránek** — Kdyby na to někdo přišel, mohl z toho být malér.
+
+1:15:36 **Jiří Havránek** — Oni, myslím, mohli tenkrát brát až od tří let. Nevím, jak je to dnes, ale myslím, že je to stejné.
+
+1:15:43 **Tomáš Havránek** — Nedávno se to změnilo, ale vždycky to bylo od tří let.
+
+1:15:46 **Jiří Havránek** — Od tří let? Tak to jsem tam byl nějaký půlrok, dobře půlrok, na zapřenou.
+
+1:15:51 **Tomáš Havránek** — A na jakou školu jsi chodil potom? Tehdy samozřejmě ještě nestály ty nové.
+
+1:16:09 **Jiří Havránek** — Tam, jak je dneska pajdák. Dole, první dvě patra, byla základní škola, myslím, že je to třípatrové. První patro bylo jedna až pět, druhý patro bylo šest až devět a nahoře byl pajdák. Teď už je to celé pajdáku. Tam jsem chodil s Ríšou do školy.
+
+1:16:38 **Jiří Havránek** — Měli jsme to kousek z domu. Vstávali jsme vždycky až o půl osmé, na osmou, a to jsme si ještě kupovali rohlík.
+
+1:16:51 **Tomáš Havránek** — V té pekárně dole na Dolní ulici, po cestě.
+
+1:16:52 **Jiří Havránek** — Na Dolní ulici.
+
+1:16:54 **Tomáš Havránek** — Takže ta pekárna byla někde blízko místa, kde tvůj děda mluvil s polním maršálem?
+
+1:16:58 **Jiří Havránek** — No, tam to bylo.
+
+## 1:17:02 — Soustružníkem v Jurankách
+
+1:17:02 **Jiří Havránek** — Když jsem vychodil školu, devítku, šel jsem na učňák. Neměl jsem prospěch, a tak se chodilo na učňák. Shodou okolností brácha Karel, ten starší, nastupoval někdy v roce 1967 nebo 1968 do Juranek.
+
+1:17:29 **Tomáš Havránek** — Juranky, to byly Juranovy závody? Nějaký strojírenský závod?
+
+1:17:32 **Jiří Havránek** — Juranovy závody, strojírenský závod. Podnik byl v Brně.
+
+1:17:42 **Tomáš Havránek** — V Brně byla centrála a v Litomyšli nějaká pobočka.
+
+1:17:44 **Jiří Havránek** — Pobočka.
+
+1:17:46 **Tomáš Havránek** — A stálo to tam, kde je teď Penny Market?
+
+1:17:48 **Jiří Havránek** — Penny Market. Kousek toho tam ještě je. Když se jede z města ven, stojí tam ještě taková budova.
+
+1:18:05 **Tomáš Havránek** — Tak to byly dřív Juranky, Juranovy závody. A pracoval tam tedy Karel a potom i ty?
+
+1:18:12 **Jiří Havránek** — Tam byl Karel, no a tak: „Pojď se učit do Juranek,“ protože tam bylo učňovské středisko. Tak jsem se šel do Juranek učit soustružníkem.
+
+1:18:22 **Tomáš Havránek** — Řekneš třeba pro naše děti, kdyby se na to jednou dívaly, co to znamená, práce soustružníka? Bylo to se dřevem, nebo s kovem?
+
+1:18:30 **Jiří Havránek** — S kovem, jedině s kovem, vobrábět. Byly na to takové speciální kudly a dostal jsi kus oceli nebo litinu, různě. Mosaz se soustružila, hliník se soustružil, litina, ocel, co bylo potřeba.
+
+1:18:57 **Jiří Havránek** — Museli jsme si to seřídit, nastavit, nebo tam byli kluci, chlapi, kteří ti s tím nastavením pomohli. A potom se dělalo různě, třeba stokusové série nebo pětitisícové série, co bylo prostě potřeba udělat.
+
+1:19:24 **Tomáš Havránek** — A co jste třeba vyráběli? K čemu to bylo?
+
+1:19:26 **Jiří Havránek** — Když jsem tam nastoupil, byla tenkrát strašně laciná nafta a dělaly se naftové hořáky, které se montovaly i do baráků.
+
+1:19:50 **Jiří Havránek** — Pálila se nafta, ale ta stála osmdesát halířů nebo tak nějak, když to začínalo. Proto se ty hořáky začaly dělat a byl o to dost zájem. Jenže potom šla nafta nahoru, tak bylo po hořákách.
+
+1:20:09 **Jiří Havránek** — Potom se tam dělalo hlavně vagónové topení, parní. Voda se tam vohřívala v takovém velikém válci, asi dva metry vysokém, tam se tvořila pára a šlo to do vagónu.
+
+1:20:39 **Jiří Havránek** — Dělaly se i topné soupravy, které byly ve vagónech, aby tam lidi v zimě nezmrzli. Topilo se tímhle Pegasem a dělalo se to tam léta letoucí. Vagónové topení se tomu říkalo.
+
+1:20:57 **Tomáš Havránek** — A pracoval jsi tam deset let?
+
+1:20:59 **Jiří Havránek** — Deset let, do havárky. Od roku 1972 do roku 1982, kdy se nám to stalo.
+
+## 1:21:10 — Podzim 1982
+
+1:21:11 **Tomáš Havránek** — Vím, že o té havárce asi nechceš moc mluvit, a nechci tě tím trápit. Ale člověku se v mžiku změní život, viď? Ve vteřině, a nebyla to tvoje chyba. Někdo vás předjížděl a vytlačil vás ze silnice.
+
+1:21:24 **Jiří Havránek** — Nebyla. Byla mlha jako mlíko. On neviděl, začal nás předjíždět a proti jelo auto, tak on to boufnul do nás.
+
+1:21:44 **Tomáš Havránek** — A kam vás vytlačil?
+
+1:21:45 **Jiří Havránek** — Na elektrický sloup.
+
+1:21:50 **Tomáš Havránek** — A kde se to stalo? Byl jsi navštívit bráchu? V Kralupech?
+
+1:21:52 **Jiří Havránek** — Z Kralup do Prahy, někde u Černého Vola. Tam se nám to stalo. A mamka vylítla oknem, to bylo její štěstí.
+
+1:22:08 **Jiří Havránek** — Naštěstí za náma jel hned pán a ten věděl, co má konat. Paní se starala o mě a pán o mamku. To byla klika, měl čerstvě udělaný kurz první pomoci a mamce zachránil život.
+
+*Manželům Hluškovým, kteří na podzim 1982 zastavili a zachránili Jiřího a Evu, s vděčností rodina Havránkova.*
+
+1:23:14 **Tomáš Havránek** — To bylo předtím, než jsme se narodili. To jste ještě neměli děti.
+
+1:23:18 **Jiří Havránek** — No, v roce 1982.
+
+1:23:20 **Tomáš Havránek** — Teď jsi na vozíku. Jak dlouho, pět let, šest?
+
+1:23:28 **Jiří Havránek** — Šestý rok.
+
+1:23:30 **Tomáš Havránek** — Ale do té doby jsi chodil, dokonce jsi jezdil na kole, když jsi ještě jezdil pracovat. Od havárky jsi samozřejmě v invalidním důchodu, ale většinu života jsi pracoval, opravdu až do důchodu. Vždycky jsi dělal něco užitečného, i když soustružníka jsi už dělat nemohl.
+
+1:23:45 **Jiří Havránek** — Do pětašedesáti jsem dělal.
+
+1:23:49 **Tomáš Havránek** — Ale pomáhal jsi v tiskárně a tak.
+
+## 1:23:54 — První dva kroky
+
+1:23:54 **Tomáš Havránek** — Řekni, jak to bylo s nohama. Chtěli ti je amputovat, viď?
+
+1:24:00 **Jiří Havránek** — Měl jsem pět zlomenin na nohách.
+
+1:24:10 **Jiří Havránek** — Černý Vůl je kousek od Kralup a kousek od Prahy, tak v půli cesty. Říkal jsem té paní, že mám bratra v Kralupech, v Kaučuku, ať se tam pokouší volat. Že se jmenuje Richard Havránek, ať mu dají vědět, že se nám tohle stalo, a ať přijede. A že nás asi povezou do nemocnice.
+
+1:24:47 **Jiří Havránek** — Naštěstí nás vzali do Prahy, v tom jsme měli ještě takovou kliku. Bylo to na hranicích dvou okresů a ty dvě záchranky se mezi sebou domlouvaly, která k nám pojede. Naštěstí přijela Praha, takže jsem skončil v Klimentské.
+
+1:25:27 **Jiří Havránek** — Ta je vlastně kousek od Vltavy. Kluci koukali z okna na Vltavu. Já jsem nekoukal, já jsem ležel.
+
+1:25:38 **Jiří Havránek** — Když tam Ríša přijel, už nás záchranka odvezla. Dozvěděl se, že do Prahy, tak jel potom do Prahy. Doktor mu řekl, že jsem v bezvědomí a že budou čekat do druhého dne, jestli vůbec přežiju, a pak se budou rozhodovat. A že to vypadá, že asi přijdu o nohy.
+
+1:26:14 **Jiří Havránek** — Naštěstí tam byl takový mladý doktor, mezi třiceti a pětatřiceti, do čtyřiceti, víc mu nebylo. A ten řekl: „Pokusím se mu ty nohy dát dohromady.“
+
+1:26:31 **Jiří Havránek** — Tak mně to opravdu skládal. Měl jsem kolik operací. Potom už mně ani narkózu nechtěli dávat, tak mně umrtvili spodek. Operovali mně třeba bérec a já byl při vědomí, jenom tu půlku jsem měl umrtvenou.
+
+1:26:55 **Jiří Havránek** — No a já jsem potom začal chodit. Měl jsem to zatuhlé, tak jsem ty nohy nejdřív musel vohnout, a to jsem taky zkusil bolesti. Ohýbat nohy a začít chodit.
+
+1:27:16 **Jiří Havránek** — Brácha Karel jezdil vždycky v neděli na návštěvu. Návštěvy byly ve středu a v neděli, ne jako dneska, to tenkrát nebylo.
+
+1:27:29 **Jiří Havránek** — A Karel vždycky říkal: „Tak příště, aby ses postavil a udělal aspoň dva kroky.“ Zas měl takové cíle. No, až jsem se rozchodil.
+
+1:27:52 **Jiří Havránek** — Já jsem bral hrstě prášků, protože mě strašně bolela ruka, šílené bolesti. Nohy ani tak ne, na ty mně nějaký čas dávali morfium, ale ta ruka nepřestává, bolí mě doteďka.
+
+1:28:19 **Tomáš Havránek** — Na tu ruku jsi ochrnul, takže to byl ten hlavní důvod, proč jsi nemohl pracovat.
+
+1:28:23 **Jiří Havránek** — To bylo od začátku. Já jsem si myslel, že mám ruku jenom vyhozenou z kloubu, ale ono se to vytrhlo z páteře. Doktor v Klimentské mně potom říkal, že ruka je nezajímala, je zajímaly nohy.
+
+1:28:43 **Jiří Havránek** — Ta ruka, to chtělo operovat hned ten den, nejpozději druhý den po havárce. Byl nějaký profesor, vyhlášený neurochirurg v Praze ve vojenské nemocnici, a ten doktor mně říká: „Kdybysme tě tam mohli převézt, kdybys neměl ty nohy rozmašírované…“ Ale potom stejně zjistili, že se to operovat nedalo.
+
+1:29:17 **Tomáš Havránek** — Měli bychom říct, že v té době v autech běžně nebyly pásy.
+
+1:29:21 **Jiří Havránek** — My jsme byli bez pásů.
+
+1:29:22 **Tomáš Havránek** — Kdyby tam pásy byly, v dnešním autě bys z toho vylezl.
+
+1:29:30 **Jiří Havránek** — A máma by nemusela vylítnout oknem.
+
+1:29:32 **Tomáš Havránek** — Ale zaplaťpánbůh, že to dopadlo takhle, že za vámi někdo jel a že vás odvezli do Prahy. Ruku ti nezachránili, ale aspoň nohy.
+
+1:29:47 **Tomáš Havránek** — Fotbal sis pak už nikdy moc nezahrál. To jsme spolu nehráli, když jsem byl kluk, protože jsi nemohl běhat.
+
+1:29:52 **Jiří Havránek** — Protože jsem nemohl. Chodil jsem, ale běhat jsem nemohl.
+
+## 1:29:59 — V pětatřiceti znovu do školy, maturita z ruštiny
+
+1:30:00 **Tomáš Havránek** — A potom sis dodělal maturitu.
+
+1:30:04 **Jiří Havránek** — Myslím, že v říjnu se nám to stalo, a někdy v červnu mě propustili ze špitálu. Z Prahy mě předali sem na rehabilitaci. Tam jsem chodil asi rok.
+
+1:30:30 **Jiří Havránek** — Jednou mně potom primář povídal: „Hele, chodíš, to buď rád, ale s tou rukou my nic nenaděláme.“ I když jsem rok chodil na rehabilitaci opravdu poctivě a zkoušel všechno možné, všechny vodoléčby, elektriku, masírovali mně to a všechno.
+
+1:30:57 **Jiří Havránek** — A on říkal: „Už se s tím musíš smířit. Běž a udělej si ve Třebové maturitu.“ Já na to, že to ne. „Poslechni mě.“ No, dneska jsem mu za to vděčen.
+
+1:31:21 **Jiří Havránek** — Přišel jsem s tím domů a Karel mně říká: „Má pravdu, běž a začni dělat průmyslovku.“ Jenže mně řekli, že strojárnu dělat nemůžu. Měl jsem ke strojárně blízko, ale nabídli mně účetnictví, takže jsem dělal ekonomku.
+
+1:31:51 **Jiří Havránek** — Osvobodili mě, tenkrát se ještě psalo těsnopisem a na stroji, to ještě žádné počítače nebyly. Předtím jsem ještě rok, od roku 1988, chodil do Třebové na doučování. Učil jsem se vyjmenovaná slova, trojčlenku a takovéhle základní věci, protože jsem nevěděl, kde je kolik, všechno jsem zapomněl.
+
+1:32:30 **Jiří Havránek** — A potom jsem v září 1989 nastupoval na tu ekonomku. Jezdil jsem autobusem, sedl jsem na něj odpoledne ve dvě hodiny a jel do školy.
+
+1:33:02 **Tomáš Havránek** — Já si ještě vzpomínám, jak jsi chodil do školy. Bylo mi pět šest let, když jsi to dělal, možná i sedm, když jsi to dodělával.
+
+1:33:13 **Tomáš Havránek** — Dělal jsi maturitu z ruštiny, ale to už bylo po revoluci, kdy to nikoho moc nezajímalo. A rusky neumíš, viď? Jak jsi tu maturitu udělal?
+
+1:33:24 **Jiří Havránek** — Když se psala nějaká písemka, to byl malér. Ten papír byl víc červený než modrý, vždycky jsem to měl za pět.
+
+1:33:46 **Jiří Havránek** — Rusky neumím, ale psát jsem taky neuměl. Nějaké měkké znaky, a ještě azbukou. Těžko jsem psal česky, natož jejich hieroglyfy.
+
+1:34:00 **Jiří Havránek** — Když se blížila maturita, měli jsme takového ruštináře. Dali nám, já nevím, jestli patnáct nebo dvacet otázek, které jsme se měli naučit, o Sovětském svazu a o těch tématech, jak se to u maturit dělá teď.
+
+1:34:26 **Jiří Havránek** — Každý jsme si jednu vytáhli a já jsem si naštěstí vytáhl volný čas, že se mám bavit o tom, co děláme ve volném čase a tak. Byli jsme dva kluci a jinak to byly samé holky. Tak něco rusky, něco slovensky.
+
+1:34:57 **Jiří Havránek** — A komisi se dalo kafe. Koupily se chlebíčky a zákusky a komisi se vařilo kafe. No a když komise seděla u kafe a u zákusků, tak jsme takhle odmaturovali.
+
+1:35:26 **Tomáš Havránek** — To se mi líbí, žes udělal maturitu z ruštiny vlastně slovensky, simulovanou ruštinou.
+
+1:35:30 **Jiří Havránek** — Slovensky, no slovensky. Nějaké slovíčko, „ja kaňkáju na kaňkách“ nebo tak, a ploščaď.
+
+## 1:35:39 — Vlakem družby: rifle v Kyjevě
+
+1:35:39 **Tomáš Havránek** — A ty jsi byl i v Rusku, ne? A ve straně jsi nikdy nebyl.
+
+1:35:42 **Jiří Havránek** — No, no.
+
+1:35:43 **Tomáš Havránek** — A byl jsi tam na výletě, ve Stalingradě nebo někde v Moskvě?
+
+1:35:48 **Jiří Havránek** — To byl vlak družby, jak se tenkrát dělal, jestli jsi o tom neslyšel. Fabrika nám řekla, že mají místa do vlaku družby.
+
+1:36:01 **Tomáš Havránek** — To bylo někdy v sedmdesátých letech?
+
+1:36:02 **Jiří Havránek** — V sedmdesátých letech. Ale že musíme vstoupit do organizace česko-sovětského přátelství. Tak nás tam naštimovali, měli jsme průkazky.
+
+1:36:20 **Tomáš Havránek** — Ty ses přihlásil?
+
+1:36:22 **Jiří Havránek** — Ne, oni nás tam přihlásili sami a přinesli nám průkazky. No a byli jsme v česko-sovětském přátelství.
+
+1:36:30 **Jiří Havránek** — A potom, že tedy pojedeme vlakem družby. Jel z Třebové a jeli jsme na noc. Byla to lehátka, každý jsme tam měli postel, čtyři jsme byli v kupé. Byl jsem tam ještě s jedním kamarádem z Juranek.
+
+1:36:59 **Jiří Havránek** — Jeli jsme tím vlakem družby do Čopu, tam se přehodily podvozky.
+
+1:37:06 **Tomáš Havránek** — Čop je na západní Ukrajině, u hranice se Slovenskem.
+
+1:37:08 **Jiří Havránek** — Oni tam mají jinou rozteč kolejí. Proto zvedli vagóny, naše podvozky odjely a najely jejich, abychom mohli jet po jejich dráze.
+
+1:37:24 **Jiří Havránek** — Nejdřív jsme jeli do Kyjeva, to byla první zastávka. Tam mě málem svlíkli z riflí.
+
+1:37:33 **Tomáš Havránek** — A proč?
+
+1:37:35 **Jiří Havránek** — Protože oni strašně chtěli rifle.
+
+1:37:39 **Tomáš Havránek** — A odkud jsi měl rifle? Z Tuzexu?
+
+1:37:42 **Jiří Havránek** — Americká teta mně poslala bony.
+
+1:37:47 **Tomáš Havránek** — Takže jsi měl rifle, které byly tehdy v komunistickém bloku těžko k dostání. A oni je od tebe chtěli koupit?
+
+1:38:00 **Jiří Havránek** — Oni se k tomu vůbec nedostali. To pro ně bylo prostě nepřístupné.
+
+1:38:04 **Tomáš Havránek** — A proč sis ty rifle bral? Abys machroval, že máš rifle?
+
+1:38:08 **Jiří Havránek** — Ne, byl jsem prostě oblečený do riflí. Asi jsem nějaké měl i v kufru, ale tenkrát jsem měl rifle na sobě a z těch mě chtěli svlíknout.
+
+1:38:20 **Tomáš Havránek** — To byly levisky, takové ty americké džíny.
+
+1:38:22 **Jiří Havránek** — Levisky, z Tuzexu, to bylo tenkrát za bony. Teta mně poslala nějaké doláry, přišly mně bony a já jsem sednul na autobus a jel si je do Tuzexu koupit.
+
+1:38:41 **Tomáš Havránek** — Tuzex byl někde v Praze?
+
+1:38:44 **Jiří Havránek** — Jestli byl i v Hradci, nevím, možná byl, ale vím, že tenkrát jsem si je byl kupovat v Praze. Vyzkoušel jsem si je, ale když jsem tátovi řekl, kolik to stálo, táta se začal kácet.
+
+1:38:55 **Tomáš Havránek** — Ale chtěl jsi mít džíny, tomu rozumím. A dojeli jste až do Moskvy?
+
+1:39:01 **Jiří Havránek** — Z Kyjeva do Moskvy a z Moskvy ještě do Leningradu. Ten Leningrad, dnešní Petrohrad, byl nejkrásnější.
+
+1:39:16 **Jiří Havránek** — A byli jsme v prvotřídních hotelech, prvotřídní jídlo, i v tom vlaku. Prvotřídní čaj, tak strašně dobrý čaj jsem už nepil.
+
+1:39:32 **Jiří Havránek** — V tom vlaku byla jedna, která se o nás vždycky starala, říkali jí děžurná, já nevím proč. Když jsme potřebovali, uvařila nám tak strašně výborný čaj. Myslím, že na to měli ty jejich samovary.
+
+1:39:53 **Tomáš Havránek** — Mně vždycky dělá čaj v samovaru kamarád z Ázerbájdžánu.
+
+1:40:00 **Jiří Havránek** — A bydleli jsme v prvotřídním krásném hotelu, v Leningradě i v Moskvě. Prvotřídní ubytování, teda opravdu. Byly to fungl nové hotely, tak dva tři roky staré, možná ani ne. Stavěli to prý Švédové a myslím i Finové.
+
+1:40:29 **Tomáš Havránek** — A kdo ten výlet platil? Z čeho se to financovalo?
+
+1:40:33 **Jiří Havránek** — Něco jsme platili my ze svého a něco přispívala fabrika. A když jsme byli v tom česko-sovětském přátelství, tak nevím, jestli něco jsme dávali my a něco oni.
+
+1:40:56 **Tomáš Havránek** — To je docela pěkná zkušenost.
+
+1:40:59 **Jiří Havránek** — Tam se mně líbilo, v tom Leningradě.
+
+1:41:04 **Tomáš Havránek** — Tam už se asi nikdy nepodíváme.
+
+## 1:41:07 — Rektor Stříteský
+
+1:41:08 **Tomáš Havránek** — Tati, a teď se ještě malinko vrátím. Oddával vás rektor Stříteský. Proč jsi měl svatbu v Proseči, a ne v Litomyšli?
+
+1:41:22 **Jiří Havránek** — Protože jsme chtěli rektora Stříteského. Když byl pan rektor zavřený a potom ho propustili, dostal tu nejhorší práci v těch školkách. A tam se ho ujal tchán, tatínek mamky, František Lorenc.
+
+1:41:48 **Jiří Havránek** — No a slovo dalo slovo. Říkal, že pan rektor uměl sedm jazyků.
+
+1:41:56 **Tomáš Havránek** — Babička, která už bohužel nežije, povídala, že děda František tam byl mistr a měl pod sebou lidi, a jedním z nich byl právě rektor Stříteský. Když ho pustili z vězení, poslali ho tam dělat dělnickou práci.
+
+1:42:14 **Jiří Havránek** — Dělal vlastně s krumpáčem.
+
+1:42:17 **Tomáš Havránek** — A děda František mu dal odměny, protože pracoval dobře. Vedení se hrozně zlobilo, proč dává odměny tomuhle kontrarevolucionáři, trestanci. A babička vždycky říkala, že děda na to řekl: „Já nedám odměny podle toho, jaký má kdo kádrový posudek, ale podle toho, jak pracuje.“
+
+1:42:38 **Tomáš Havránek** — Naše rodina nikdy nebyla nějak disidentská. Ale tohle byl takový malý akt laskavosti, řekl bych i statečnosti, ze strany dědečka Lorence. A babička pak říkala, že od té doby byl rektor Stříteský každou sobotu na obědě, tehdy ještě u Lorenců v činžáku.
+
+1:43:07 **Tomáš Havránek** — Sám si pamatuju, jak jsme s rektorem Stříteským jezdili do Proseče, jak vyprávěl a jak jsem tam ty dva slyšel si povídat, profesora Tošovského a rektora Stříteského. Bylo mi tehdy maximálně pět let, ale dodneška si pamatuju, jak hrozně zajímavé to bylo.
+
+1:43:27 **Jiří Havránek** — Čtyři ti byly.
+
+1:43:29 **Tomáš Havránek** — Skoro pět asi, takže si z toho pamatuju velmi málo.
+
+1:43:33 **Tomáš Havránek** — A ty jsi ho tedy znal taky a chtěl jsi, aby vás oddával. On v Litomyšli nepůsobil, byl nějak v Proseči? Nebo jak to bylo?
+
+1:43:40 **Jiří Havránek** — Ne.
+
+1:43:50 **Jiří Havránek** — Domluvil se s prosečským, tam byl takový dobrý farář. Tak jsme jeli do Proseče a oddával nás tam.
+
+1:44:22 **Jiří Havránek** — Pan rektor potom chodil i k nám na zahradu opíkat na vohníčku.
+
+1:44:33 **Tomáš Havránek** — To bylo ještě, když žil děda Lorenc.
+
+1:44:35 **Jiří Havránek** — To se ještě opíkalo, to pamatuju, taky chodil. A jezdilo se s panem rektorem do Proseče za panem profesorem Tošovským. Ti si vždycky měli co povídat, protože byli stejný ročník. Pan profesor byl dvanáctý ročník a rektor Stříteský taky.
+
+1:44:59 **Jiří Havránek** — Ale pan rektor toho z věznění moc říct nechtěl, protože byl zavřený dost tvrdě. Musel celou noc chodit.
+
+1:45:16 **Tomáš Havránek** — Nenechali ho spát?
+
+1:45:17 **Jiří Havránek** — Nenechali ho spát. Jak si lehnul na ten beton, hned na něj vlítli. Musel prostě celou noc chodit.
+
+1:45:28 **Jiří Havránek** — Tohle byly jejich metody, fašisticko-komunistické. Komunisti v tomhle předčili fašisty.
+
+1:45:38 **Jiří Havránek** — Pamatuju, jak pan rektor říkal: „Nikdy nezapomenu na ten strašlivý nářek, jak to bylo slyšet, když je tloukli.“ Ty vězně, ty politické, a pana rektora asi taky tak.
+
+1:46:02 **Jiří Havránek** — Když z někoho potřebovali dostat nějaké přiznání, strašně je mlátili. A ten strašný srdceryvný nářek, jak ti lidi bolestí křičeli, na to že už do smrti nezapomene.
+
+1:46:20 **Tomáš Havránek** — Tak buďme rádi, že tohle všechno je pryč.
+
+1:46:22 **Jiří Havránek** — Že to je za náma.
+
+1:46:24 **Tomáš Havránek** — Když si představíš, co všechno si i tohle město za posledních sto let zažilo.
+
+1:46:36 **Tomáš Havránek** — A pan rektor málem dostal trest smrti?
+
+1:46:39 **Jiří Havránek** — Byl v tom nevinně.
+
+1:46:42 **Jiří Havránek** — V tom procesu byli přece ještě kluci, tenkrát patnáct, šestnáct let. Lidi tam řvali: „Pověste je!“ A někdo tam vystoupil a říkal: „Lidi, mějte rozum, copak můžeme věšet děti?“
+
+1:47:04 **Jiří Havránek** — Zfanatizovaný lidi. To byli z fabrik navežený lidi, víš, do toho Smetáku. No a tam křičeli: „Pověste je!“
+
+1:47:08 **Tomáš Havránek** — Do Smetáku, kde byl ten monstrproces.
+
+1:47:17 **Jiří Havránek** — Kluci patnáct nebo šestnáct let, takové děti vlastně v tom procesu byly. To je nepochopitelné, co se tenkrát v těch padesátých letech dělo.
+
+1:47:33 **Tomáš Havránek** — Rektor Stříteský nakonec naštěstí oprátku nedostal a z vězení ho pustili o něco dřív.
+
+1:47:40 **Tomáš Havránek** — Pan rektor si toho zažil hodně, ale zemřel těsně po převratu, takže ještě zažil, jak se celý ten komunistický svět rozpadl.
+
+1:47:46 **Jiří Havránek** — To se stalo 17. listopadu a pan rektor zemřel někdy v prosinci. Bydlel naproti domovu důchodců, jak je teďka, v jednom tom domku.
+
+1:48:16 **Jiří Havránek** — Babička za ním chodila, on už byl nemocný. A potom jednou přišla a říkala: „Pan rektor zemřel.“ A že se dožil převratu, sametové revoluce.
+
+1:48:30 **Tomáš Havránek** — Že to všechno viděl, že už je tomuhle konec.
+
+## 1:48:39 — Poděkování
+
+1:48:39 **Tomáš Havránek** — Tati, mluvíme hodně dlouho, zdržel jsem tě a už budeš unavený. Ale ještě bychom tady možná měli poděkovat, když se na to někdo bude dívat nebo to náhodou poslouchat, těm z Charity v Litomyšli, co ti často pomáhají.
+
+1:48:55 **Jiří Havránek** — Pomáhají mně dost, dvakrát týdně.
+
+1:48:59 **Tomáš Havránek** — Jezdí s tebou na výlety. Já myslím, že je to fakt skvělé a že bychom tady měli zmínit, jak je tahle služba užitečná. Protože já s tebou občas rád někam jedu, ale člověk prostě nemůže. I mamka, která se o tebe stará pořád, si chce někdy odpočinout. Tahle věc je hrozně potřebná.
+
+1:49:17 **Jiří Havránek** — Potřebná. A bude teprve potřebná, protože budeme stárnout čím dál víc. Ta naše generace bude stárnout. Už to vidím na sobě, že nás, těchto lidí, bude přibývat, těch nemohoucích. A snad se o ně někdo bude moct starat, snad budou lidi na to, aby se o nás mohli starat.
+
+1:49:44 **Tomáš Havránek** — Já myslím, že Charita to dělá opravdu skvěle. To poznáš, že ti lidi to nedělají jenom proto, že musí. Chovají se k vám moc hezky a dělají nad rámec povinností věci, které by dělat nemuseli. Přijde mi to jako jedna z nejlepších věcí, co jsem tady v tom městě zažil, ta Charita a práce těchhle lidí.
+
+1:50:03 **Tomáš Havránek** — A já ti chci poděkovat za všechno. Samozřejmě za celý život s tebou, ale je to i to povídání, nejenom dneska, ale všechno to, co jsi mi odmalička četl, co jsi mi vyprávěl. Díky tobě jsem se začal zajímat o historii, o tu vojenskou historii, a zjišťovat si, jak věci byly. Je to pro mě strašně důležité, taková ta touha po vzdělání, kterou díky tobě mám.
+
+1:50:33 **Jiří Havránek** — Myslíš?
+
+1:50:34 **Tomáš Havránek** — Já jsem o tom přesvědčený, tak to je. Chtěl jsem za to poděkovat. A vím, jak těžký pro tebe ten život po havárce byl, i ta bolest, ve které jsi byl skoro pořád.
+
+1:50:46 **Jiří Havránek** — Permanentně.
+
+1:50:47 **Tomáš Havránek** — Je to vidět. Tvůj život byl mnohem těžší než život velké většiny lidí, a stejně jsi pořád veselý. Nebo pořád ne, ale velmi často. Lidi to o tobě říkají a já to vidím doma. Je to skvělé, a tak doufám, že jsi na sebe pyšný, co všechno jsi v životě dokázal.
+
+1:51:10 **Jiří Havránek** — Nejsem na sebe pyšnej, nejsem.
+
+1:51:12 **Tomáš Havránek** — No, tak člověk dělá občas taky blbosti, ale je…
+
+1:51:15 **Jiří Havránek** — Já nic nemůžu udělat už, viď.
+
+1:51:18 **Tomáš Havránek** — No, je to těžký, ale přesto. Jenom tohle, co jsme si povídali o tvém životě, co všechno jsi zažil, co všechno takhle můžeme dát dohromady, to je podle mě úžasné. A je skvělé, že si to děti třeba budou moci jednou pustit a budou si to pamatovat.
+
+1:51:35 **Tomáš Havránek** — Dobře, tak děkuju ti moc a jdeme domů.
+
+# Doma v Litomyšli — 1. díl — Tomáš Janecký
+
+[Stránka rozhovoru](https://domavlitomysli.cz/janecky/)
+
+Ptá se Tomáš Havránek, odpovídá Tomáš Janecký. Pro čtení jsme rozhovor lehce upravili a zkrátili. Časy vedou na totéž místo ve videu.
+
+## Kapitoly
+
+- [0:00](https://domavlitomysli.cz/janecky/#k-0) Úvod
+- [1:19](https://domavlitomysli.cz/janecky/#k-79) Z Pardubiček: Telegrafia a domek za 26 tisíc
+- [3:15](https://domavlitomysli.cz/janecky/#k-195) Škola a první stavby: voda pro Pardubice
+- [6:20](https://domavlitomysli.cz/janecky/#k-380) Pozemní stavby: od mistra po náměstka
+- [8:06](https://domavlitomysli.cz/janecky/#k-486) Paneláky a byt za 82 tisíc
+- [10:26](https://domavlitomysli.cz/janecky/#k-626) Na nadjezdu nad dálnicí
+- [11:53](https://domavlitomysli.cz/janecky/#k-713) Kariéra bez stranické knížky
+- [14:52](https://domavlitomysli.cz/janecky/#k-892) Jak se stal ředitelem v Litomyšli
+- [21:10](https://domavlitomysli.cz/janecky/#k-1270) Co postavil v Litomyšli
+- [23:17](https://domavlitomysli.cz/janecky/#k-1397) Synagoga a sídliště na Komenského náměstí
+- [27:44](https://domavlitomysli.cz/janecky/#k-1664) Kolik stála stavba bytu a za kolik se jeden prodal
+- [28:41](https://domavlitomysli.cz/janecky/#k-1721) Kdo bude stavět: řemeslo a učni
+- [32:26](https://domavlitomysli.cz/janecky/#k-1946) Jak začínal Profistav
+- [36:07](https://domavlitomysli.cz/janecky/#k-2167) Klášterní zahrady
+- [42:25](https://domavlitomysli.cz/janecky/#k-2545) Čekání na platbu před odvodem DPH
+- [45:32](https://domavlitomysli.cz/janecky/#k-2732) Pěší zóna a garáže pod náměstím
+- [49:54](https://domavlitomysli.cz/janecky/#k-2994) Proč je Litomyšl nejlepší
+- [51:58](https://domavlitomysli.cz/janecky/#k-3118) Dům, který si postavil sám
+- [53:14](https://domavlitomysli.cz/janecky/#k-3194) Rodina a děti
+- [56:40](https://domavlitomysli.cz/janecky/#k-3400) Veřejný zájem a poděkování
+- [58:10](https://domavlitomysli.cz/janecky/#k-3490) Rozloučení
+
+## Místa
+
+- [Pošta](https://domavlitomysli.cz/janecky/#p-117) (22:28)
+- [Stadion Černá hora](https://domavlitomysli.cz/janecky/#p-117) (22:44)
+- [Kde stála synagoga](https://domavlitomysli.cz/janecky/#p-123) (23:33)
+- [Sídliště na Komenského náměstí](https://domavlitomysli.cz/janecky/#p-142) (27:46)
+- [Klášterní zahrady](https://domavlitomysli.cz/janecky/#p-188) (36:46)
+- [Smetanovo náměstí](https://domavlitomysli.cz/janecky/#p-222) (45:42)
+
+## Přepis rozhovoru
+
+## 0:00 — Úvod
+
+0:40 **Tomáš Havránek** — Moc ti děkuju, že jsi přišel. Za těch deset let, co se známe, jsme spolu seděli na kafi možná stokrát.
+
+0:45 **Tomáš Janecký** — Hodně, hodněkrát.
+
+0:47 **Tomáš Havránek** — Možná je to ještě víc než deset let. Vždycky mi přijde strašně zajímavé, co mi říkáš, a proto jsem chtěl, abychom si to zaznamenali. Ať už pro tvoje prapravnoučata, nebo pro mě a pro moje děti, abych jim ukázal, co všechno z toho, kolem čeho v Litomyšli chodí, jsi postavil ty.
+
+1:05 **Tomáš Havránek** — Budu se tě ptát, ale hlavně tě chci poslouchat. Dostaneme se k tomu, co jsi kdy stavěl s Pozemními stavbami a s Profistavem. Ale začněme tím, odkud pocházíš. Nejsi z Litomyšle, že?
+
+## 1:19 — Z Pardubiček: Telegrafia a domek za 26 tisíc
+
+1:20 **Tomáš Janecký** — Ne, já jsem z Pardubic, respektive z Pardubiček. To je čtvrť, kde je nemocnice, bývalá osada rodinných domků.
+
+1:33 **Tomáš Janecký** — Kdysi jsme se s manželkou bavili o bytovém družstvu a dozvěděl jsem se, že bytová družstva byla už v roce 1926. Koukal jsem jako pulec. Můj táta dělal mistra, dílovedoucího, ve firmě Telegrafia. Měl na starosti asi 300 ženských. Vyráběli telefony, tenkrát ještě na kličku, pro armádu, a proto neměli krizi.
+
+2:02 **Tomáš Janecký** — Bytové družstvo firmy Telegrafia postavilo jenom v Pardubičkách asi 200 rodinných domků. Samozřejmě měly suché záchody a tak dále, ale byly to takové hezké vilky. Pro jednu rodinu se dvěma dětmi ideální.
+
+2:18 **Tomáš Janecký** — Tenkrát ten domeček stál 26 tisíc včetně oplocení, dvorku a tak dále. Táta jako dílovedoucí vydělával dvanáct set a máti tenkrát dělala na lince za šest stovek. Takže z osmnácti set si podle mě na těch 26 tisíc vydělali.
+
+2:40 **Tomáš Janecký** — Takový rodinný domek si lidé za první republiky dokázali postavit ze svých platů. Proti dnešku je to katastrofální rozdíl, to je bez debat.
+
+2:57 **Tomáš Janecký** — Sestra se narodila v roce 1934 a já jsem mladší asi o šest a půl roku. Do té doby jsem myslel, že bytové družstevnictví je výmysl soudruhů. Ale bytová družstva samozřejmě existovala už dávno.
+
+2:57 **Tomáš Janecký** — Takže pocházím z Pardubiček. A studoval jsem mýtskou školu, tenkrát speciální vodohospodářskou.
+
+## 3:15 — Škola a první stavby: voda pro Pardubice
+
+3:22 **Tomáš Havránek** — Ve Vysokém Mýtě, to je něco jako hydrologie, že? Takže se vyznáš třeba ve zvodních. My jsme tady vrtali studnu.
+
+3:28 **Tomáš Janecký** — Přesně. Měli jsme vodní hospodářství, vodovody, kanalizace, čištění odpadních vod, geodézii a tak dále, to, co patří k výstavbě. Samozřejmě jsme měli i pozemní stavitelství, ale nematurovali jsme z něj, takže jsme byli zkrátka specialisti vodohospodáři.
+
+3:48 **Tomáš Janecký** — Všichni ze školy si snadno našli práci ve vodárnách, v kanalizacích nebo ve stavebních firmách. Já jsem po maturitě nastoupil do Průmstavu na Opatovickou elektrárnu. Byl jsem vyvalený kluk a rozhlížel jsem se, co bude.
+
+4:09 **Tomáš Janecký** — Moje první samostatná stavba byla úpravna pitné vody v Hrobicích, naproti Opatovické elektrárně. Už tenkrát se tam táhla voda z písníku eternitovou třístovkou. Tam se upravovala, a když byla čistá, tlačila se litinovou pětistovkou do nového vodojemu na Kuňce. Ten vodojem má pět tisíc kubíků pro Pardubice a Hradec, je to propojené. A pak jsem šel na vojnu.
+
+4:43 **Tomáš Havránek** — Čili to tam je dodneška?
+
+4:44 **Tomáš Janecký** — To funguje.
+
+4:48 **Tomáš Havránek** — To ale byla pořád voda. Jak ses dostal k tomu stavění, které potom charakterizuje celý tvůj život?
+
+4:57 **Tomáš Janecký** — Nastoupil jsem k Vodohospodářským stavbám Hradec Králové a dělal jsem různé vodovody. Zároveň jsem přišel do Cerekvice, odkud je manželka, a v roce 1961 jsem tam dělal vodovod.
+
+5:12 **Tomáš Janecký** — Ta firma dělala vodovody a kanalizace v celém kraji. Tenkrát, v roce 1961, nebyl vodovod v žádné vesnici. Lidé si neuvědomují, že rozvod vody a kanalizace vůbec nebyly.
+
+5:29 **Tomáš Havránek** — Mimochodem, třeba v Americe to tak pořád je. V menších městečkách mají všichni vlastní septik. Potřebují k tomu velký pozemek, aby to mohlo fungovat, protože se to postupně rozpouští na celé té ploše.
+
+5:34 **Tomáš Janecký** — Hodně. Ono je to i v Evropě. Ale i tak se ta voda musí čistit.
+
+5:42 **Tomáš Janecký** — Když jsem přišel z vojny, narodila se mi dcera a potřeboval jsem se dostat domů. Na Opatovickou elektrárnu jsem se už nevrátil a jel jsem do Cerekvice. Sháněl jsem práci někde blízko, a tak jsem šel k Vodohospodářským stavbám Hradec Králové.
+
+6:07 **Tomáš Janecký** — Začal jsem dělat mistra, pak stavbyvedoucího. Dělal jsem tady inženýrské sítě, hlavně čistírny odpadních vod, třeba pro Hedvu v Moravské Třebové nebo pro Vysoké Mýto. Vodohospodářských staveb byly mraky.
+
+## 6:20 — Pozemní stavby: od mistra po náměstka
+
+6:22 **Tomáš Janecký** — Potom došlo ke spojení vodohospodářů s Pozemními stavbami a dostali jsme se k závodu tři. Pozemní stavby měly 8 tisíc zaměstnanců. Byla to velká firma, která stavěla všechny byty a další pozemní stavby v kraji i v Praze. V Praze jsme měli asi 2 až 3 tisíce lidí.
+
+6:47 **Tomáš Janecký** — Začal jsem samozřejmě jako mistránek a pomalinku jsem postupoval. Byl jsem stavbyvedoucí, hlavní stavbyvedoucí, vedoucí provozu na závodě, až jsem se stal vedoucím výroby a výrobním náměstkem podniku. Prošel jsem všemi funkcemi a nebylo to jednoduché. Bylo mi teprve třicet pět let a pro mě to byla velká funkce.
+
+7:13 **Tomáš Havránek** — A to už jsi byl v Litomyšli, nebo ne?
+
+7:16 **Tomáš Janecký** — Byl jsem na podniku v Pardubicích, na závodě jsem ještě nebyl. Pozemní stavby Pardubice měly závod v Litomyšli.
+
+7:25 **Tomáš Havránek** — Takže to byla taková pobočka toho velkého.
+
+7:28 **Tomáš Janecký** — Podnik Pozemní stavby Pardubice měl osm závodů.
+
+7:30 **Tomáš Havránek** — Aby tomu rozuměly i moje děti, když si to třeba pustí: Pozemní stavby byly státní podnik, který stavěl vlastně všechno.
+
+7:40 **Tomáš Janecký** — Téměř všechno. Menší stavby dělaly stavební podniky, třeba ten ve Svitavách. To byly malé firmičky od 200 lidí a dělaly pro nás různé malé školky, nějaký obchod a tak dále.
+
+7:53 **Tomáš Janecký** — Pozemní stavby jako takové měly svoji panelárnu, Prefa taky. Odtamtud jsme dostávali panely a v rámci Pozemních staveb Pardubice jsme stavěli ročně 2,5 až 3 tisíce bytů.
+
+## 8:06 — Paneláky a byt za 82 tisíc
+
+8:06 **Tomáš Havránek** — Takže jste stavěli hlavně paneláky?
+
+8:09 **Tomáš Janecký** — Ano, všechny paneláky jsme dělali my, v Litomyšli všechny. K tomu se dostaneme.
+
+8:17 **Tomáš Janecký** — Měl jsem na starosti veškerou výstavbu v rámci Pardubického kraje, od Havlíčkova Brodu až do Orlických hor, všude. Proto jsme měli ve Vysokém Mýtě panelárnu, která ročně vyráběla panely pro nějakých 500 až 600 bytů. Byl to příčně nosný systém T06B, který se tady dělal. To jsou ty baráky, které tady lidé znají.
+
+8:44 **Tomáš Janecký** — Dneska jsou po renovaci a po zateplení, mají nová bytová jádra, nová okna a plní službu dál. My jsme tady stavěli byt o 90 metrech čtverečních za 82 tisíc korun. I kdybych to kvůli dnešním nákladům násobil dvaceti, je to pořád milion šest set, a ne pět, šest milionů, za které se dneska starý byt prodává.
+
+9:09 **Tomáš Havránek** — A ty ses tedy postupně vypracoval na šéfa Pozemních staveb v celém tomhle velkém regionu.
+
+9:16 **Tomáš Janecký** — Ano.
+
+9:17 **Tomáš Havránek** — Má dneska někdo podobnou pozici? Asi ne, co? Třeba Radek Mátl má na starosti dálnice, ale ty jste vy nedělali.
+
+9:25 **Tomáš Janecký** — Radek Mátl je ale investor, to není výrobní firma. Dřív bylo v kraji investorem takzvané KIÚ. To dostávalo státní peníze a z nich se stavěly byty. Anebo byly družstevní byty. Do těch lidé vložili peníze, vypůjčili si a postavili si je.
+
+9:50 **Tomáš Janecký** — Některé domy byly družstevní, některé státní. Státní byly pro doktory, učitele, úředníky a tak dále, pro lidi ve státní činnosti. Takový to byl systém.
+
+10:02 **Tomáš Havránek** — Takže dneska asi není nic, co by se tomu nějak blížilo.
+
+10:05 **Tomáš Janecký** — Ne, takovéhle firmy vůbec nejsou. Dneska je třeba Metrostav.
+
+10:09 **Tomáš Havránek** — Ale ten je pořád mnohem menší, než jste byli vy.
+
+10:12 **Tomáš Janecký** — No jistě, ti mají pět tisíc, my jsme měli osm.
+
+10:14 **Tomáš Havránek** — Takže jako kdybych dal dohromady třeba Metrostav, Skansku a další velké firmy?
+
+10:17 **Tomáš Janecký** — V podstatě byly jako my, možná malinko menší, ale to není podstatné. Srovnával bych je hlavně podle produktivity, vybavení a strojů.
+
+## 10:26 — Na nadjezdu nad dálnicí
+
+10:27 **Tomáš Havránek** — Taková odbočka. Když teď jedeš kolem dálnice a vidíš, jak to tam při stavbě valí, nemáš chuť jim tam něco vysvětlit?
+
+10:36 **Tomáš Janecký** — Ty mi čteš myšlenky, ne? Já jsem tak úchylný, že sem tam, jednou za čtrnáct dní, zastavím na nadjezdu nad dálnicí a dívám se, jak jim to jde. Protože to je nemoc. Když stavíš celý život, tak se díváš, jak jim to funguje.
+
+10:36 **Tomáš Janecký** — A ten Budimex dělal kdysi dávno i pro nás, pro Pozemní stavby. Stavěl nám halu pro TESLU Lanškroun, protože jsme na to už neměli kapacitu. Štrougal byl tenkrát na návštěvě v Japonsku a zjistil, že se blíží výroba mikroelektroniky.
+
+11:11 **Tomáš Havránek** — A to bylo kdy, prosím tě?
+
+11:13 **Tomáš Janecký** — To bylo tak někdy kolem osmdesátého.
+
+11:21 **Tomáš Havránek** — Počkej, a to už Budimex existoval?
+
+11:23 **Tomáš Janecký** — Ano, přijel sem z Polska a stavěl pro nás. Třeba to byl nějaký jiný, ale byl to Budimex.
+
+11:30 **Tomáš Havránek** — To je zajímavé, že ta firma má takovouhle kontinuitu, nebo minimálně to jméno.
+
+11:42 **Tomáš Havránek** — Zítra se ta dálnice snad otevře. Sice ještě ne obchvat, ale…
+
+11:46 **Tomáš Janecký** — Obchvat bohužel ne. Teď bude katastrofální zácpa, to bude kruté.
+
+11:49 **Tomáš Havránek** — Ještě půl roku to musíme vydržet.
+
+## 11:53 — Kariéra bez stranické knížky
+
+11:54 **Tomáš Havránek** — Tome, vyprávěl jsi mi to mnohokrát, ale ještě by mě zajímalo, jaké to bylo v Pozemních stavbách, v té obrovské firmě. Ty ses tam dostal z jedné z nejspodnějších pozic až úplně nahoru.
+
+12:06 **Tomáš Janecký** — Z úplně nejspodnější. Byl jsem mistr na stavbě.
+
+12:10 **Tomáš Havránek** — O tom bys mohl mluvit hodiny a na to teď nemáme čas. Ale jak se ti to povedlo, v té době a v tom systému?
+
+12:17 **Tomáš Janecký** — Já nevím, nebyl jsem straník.
+
+12:17 **Tomáš Havránek** — Ty jsi nikdy nebyl v KSČ?
+
+12:19 **Tomáš Janecký** — Nikdy jsem nebyl straník. Od 11. července 89 jsem byl kandidátem strany. Naštěstí to nepřijali, zaplať pámbu.
+
+12:26 **Tomáš Havránek** — Naštěstí jsi to nestihl.
+
+12:39 **Tomáš Janecký** — Dostal jsem se do rodiny, která byla pravicová, ne levicová, a tam jsem se rychle leccos naučil. Když jsem se před babičkou zmínil o Žižkovi, odpověděla: „Tomáši, vždyť to byl vrah a zloděj.“ Koukal jsem na to jako puk. Něco pravdy na tom bylo. Ten pohled je historicky vždycky malinko různý, ale tak to nějak bylo.
+
+12:39 **Tomáš Janecký** — Jak se mi to povedlo, nevím. Neříkám, že jsem byl dobrý, to v žádném případě. Byl jsem normální stavař, ale šlo mi to. Bohužel jsem nedodělal vysokou školu.
+
+13:07 **Tomáš Janecký** — Ještě nad podniky byla takzvaná VHJ, výrobní hospodářská jednotka. Byla v rámci České republiky a patřilo do ní 11 podniků. Byly tam Montované stavby Praha, které v Praze byty jenom montovaly, a Pozemní stavby Praha. Pozemní stavby byly ve všech krajích: Hradec, Pardubice, Liberec, Ústí, Karlovy Vary, Budějovice, Jihlava, potom třeba i na Moravě.
+
+13:35 **Tomáš Janecký** — Praha šla přes Montované stavby. Dělali jsme tam ty dva tisíce bytů ročně, celou Lhotku, Libuš, celý Barrandov. To všechno jsou naše práce, včetně škol, školek a tak dále. To je můj život. Musel bych mluvit tři, čtyři, pět hodin, než bych to všechno globálně řekl.
+
+13:55 **Tomáš Havránek** — To bys měl. Vždycky se snažím říct Michalovi, tvému vnukovi a mému kamarádovi, že by tě měl nahrávat ne hodinu, ale deset hodin, třeba deset dní.
+
+14:05 **Tomáš Janecký** — Skutečně bych toho měl hodně.
+
+14:07 **Tomáš Havránek** — Mirek Brýdl má krásnou knížku, svoje paměti, a dneska se to dá udělat snadno. Nahraješ se a pustíš na to nějakého AI agenta.
+
+14:16 **Tomáš Janecký** — Vždycky jsem taky strašně sportoval, to je pravda. O tom jsem ani nemluvil. V Dukle v Terezíně jsem závodil na kánoi, v C1, a to byla nejhezčí část mladého života. Moc sportu, mladí kluci, zábava.
+
+14:39 **Tomáš Janecký** — Ale pak jsem měl hned holku a tak dále, to už byl potom život a tohle jsem musel nechat být. Sportoval jsem ale dál, hrál jsem tenis až do 85 let. Mám všechny rekordy, porazil jsem i doktora.
+
+## 14:52 — Jak se stal ředitelem v Litomyšli
+
+14:52 **Tomáš Janecký** — Ještě musím doříct to o té straně, tomu se vždycky směju. Před revolucí, v roce 88, odcházel ředitel litomyšlského závodu do důchodu. A já říkám: „Já půjdu na tvoje místo.“ Manželce vadilo, že jsem pořád ve světě a ona je doma sama. Ráno jsem jel do práce a domů jsem se vracel nejdřív v šest nebo v sedm večer, ale spíš mezi osmou a desátou. Děti mi rostly, dcera už byla na vysoké a syn byl taky velký.
+
+15:27 **Tomáš Janecký** — Chtěl jsem zpátky do Litomyšle, blíž k domovu, protože jsme bydleli v Cerekvici. Tak jsme to dali dohromady, a když ředitel odešel do důchodu, přešel jsem v září 88 sem. Dělal jsem tady rok a něco ředitele, pak byla revoluce a Pozemní stavby se rozpadly.
+
+15:55 **Tomáš Janecký** — Když jsem byl ředitelem závodu, zavolal si mě vedoucí tajemník strany ze Svitav. Sekretářka říkala: „Soudruhu řediteli, máte jít okamžitě k vedoucímu tajemníkovi.“ Když se tam jezdilo, byl to vždycky nějaký malér. Říkám si: Školu jsme tady předali, byty taky, co mi může udělat? Tak nic, no.
+
+16:19 **Tomáš Janecký** — Přijel jsem tam a on říká: „Řediteli, jak to, že ještě nejsi v naší straně?“ Říkám si: A je zle. Kličkoval jsem celý život, ani na tom podniku jsem nebyl ve straně.
+
+16:35 **Tomáš Janecký** — Tak jsem poděkoval a řekl jsem, že jsem sportoval, že pracuju na obecním úřadě v komisi pro tělovýchovu a tak dále. A on: „Ale nech si ty kecy, pojď do strany.“ Takže jsem 11. července 89 dostal přihlášku.
+
+16:55 **Tomáš Janecký** — Ale zaplať pámbu, kolo dějin se otočilo.
+
+17:15 **Tomáš Janecký** — Protože jsem neměl dodělanou vysokou školu, jezdil jsem i k ministrovi na ministerstvo stavebnictví. Dneska to ministerstvo strašně chybí. Ministr se jmenoval Polák.
+
+17:32 **Tomáš Janecký** — Když jsem tam přijel, říkal: „Co tu potřebuješ? Máte zpoždění na Národním divadle,“ a takové ty řeči. A já na to: „No, jedu si zase pro výjimku.“
+
+17:44 **Tomáš Havránek** — To byla výjimka kvůli té vysoké škole.
+
+17:46 **Tomáš Janecký** — Ano, neměl jsem ji. Když jsme měli poradu, bylo tam patnáct inženýrů a každý měl deset titulů, obrazně řečeno. Tři čtyři tituly, to bylo normální.
+
+17:55 **Tomáš Havránek** — A taky byli všichni ve straně, že?
+
+17:57 **Tomáš Janecký** — Všichni, jenom já ne. Fakt nevím, jak to bylo možné.
+
+18:02 **Tomáš Janecký** — Jeden z partajníků, můj kamarád, mi to pak vysvětlil. Byl jsem s VTS, to byla vědeckotechnická společnost, v Polsku na nějakém veletrhu a měli tam americké odznáčky. Mně se líbila americká vlajka, nevím proč. Koupil jsem si americkou vlaječku s hvězdičkami a píchl jsem si ji do portmonky.
+
+18:27 **Tomáš Janecký** — Měl jsem ji tam pořád. A on mi řekl: „Ty vole, víš, proč tě nechtějí vzít?“ Já říkal: „No nevím.“ A on: „Šel jsi na oběd v závodní jídelně na podniku, otevřel jsi portmonku, bral jsi lístky a měl jsi tam vlaječku. Takže jsi amerikofil a nemůžeš být v partaji.“ Výsledky přitom byly dobré, brali jsme prémie. Řídil jsem výrobu celého podniku. Dělali jsme tři tisíce bytů ročně, víš, co to je? Takový počet bytů si dneska nedovedu představit. A právě to dneska chybí. Podnikový ředitel mi vždycky říkal: „Co jsi udělal, že tě nechtějí do strany?“ A já jsem si říkal hlavně zaplať pámbu.
+
+19:10 **Tomáš Havránek** — Ale nakonec to pro tebe bylo vlastně hrozně dobré. Mohl jsi dělat práci, která tě baví, stavět věci. A ještě chci zdůraznit, že spousta schopných lidí chce nějakým způsobem vydělat peníze.
+
+19:22 **Tomáš Janecký** — No každý. Všichni pracují pro peníze, ne?
+
+19:26 **Tomáš Havránek** — No, všichni ne. Ale ty máš schopnosti a nadání dělat věci. Evidentně jsi byl mimořádně schopný i v tom společenském dění, když ses dokázal v Pozemních stavbách tak prosadit.
+
+19:41 **Tomáš Havránek** — Dá se to využít k tomu, aby si člověk vydělal peníze. Spousta lidí to dělá, když mají to štěstí a schopnosti. Ale ty celý život něco stavíš a buduješ. Vím, že v řadě situací v životě bys mohl vydělat mnohem víc, možná se k tomu ještě dostaneme. Ale ty radši něco stavíš a děláš věci pořádně.
+
+19:41 **Tomáš Havránek** — Ty jsi nám stavěl dům. Když jsme si poprvé telefonovali…
+
+20:10 **Tomáš Janecký** — To už jsem byl důchodce.
+
+20:11 **Tomáš Havránek** — No dobře, přesně tak. Já jsem po tobě původně chtěl jenom stavební dozor a ty ses mě do telefonu rovnou zeptal: „A chceš to postavit?“ Byl jsem mladý kluk a říkal jsem si: Jo, to je ještě lepší. To už jsi dávno měl Profistav, o kterém budeme mluvit. A viděl jsem, jak tě to baví, být s tím telefonem na té stavbě.
+
+20:33 **Tomáš Janecký** — A my jsme věděli, jak se to dělá. To se neučíš.
+
+20:35 **Tomáš Havránek** — Věděl jsi to a znal jsi ty lidi. Ale když tě ta práce nebaví, můžeš být chytrý a zkušený, a stejně poznáš, že to není ono. Tebe to stavění baví, baví tě vytvářet fyzické věci, které po tobě zůstanou.
+
+20:48 **Tomáš Janecký** — Dodneška.
+
+20:51 **Tomáš Havránek** — To hrozně obdivuju. Každý člověk je jiný a každý má rád něco jiného, ale postavit něco, co po tobě zbude, to se mi hrozně líbí. A v Litomyšli, kde žijeme, vlastně není ulice, kde bys něco neudělal. Samozřejmě i s Pozemními stavbami, ještě než jsi tady začal bydlet.
+
+21:10 **Tomáš Janecký** — Ano, určitě.
+
+## 21:10 — Co postavil v Litomyšli
+
+21:11 **Tomáš Havránek** — A co všechno jsi v rámci Pozemních staveb v Litomyšli postavil?
+
+21:18 **Tomáš Janecký** — Byl jsem tady 6 až 7 roků stavbyvedoucí. Ve Vysokém Mýtě bylo středisko, to byly Vodohospodářské stavby, a dělali jsme tady všude. I potom v závodě 3, kde nás spojili s Pozemními stavbami, jsme dělali přípravu pro výstavbu bytů. Nemohli jsme stavět paneláky, když třeba nebyl dostatek vody.
+
+21:44 **Tomáš Janecký** — Takže jsme tady nahoře u kravína postavili vodojem, tři tisíce kubíků.
+
+21:51 **Tomáš Havránek** — Ten tam pořád je?
+
+21:52 **Tomáš Janecký** — Ano, bez něj to nejde. Teče z něj voda do města.
+
+21:53 **Tomáš Janecký** — Podle plánů jsem dělal celou kanalizaci, stopadesátku, až dolů k čistírně naproti Vertexu. Čistírnu jsem dělal taky, tenkrát stála 35 milionů, takové věci si pamatuju. Dělal jsem čistírnu i pro Vertex. Ta je průmyslová, má samozřejmě jiný systém čištění než městská čistírna.
+
+22:26 **Tomáš Janecký** — Když se podívám na ulice v Litomyšli, třeba kolem pošty jsem dělal vodovod a kanalizaci. Tam jsem viděl, jak je pošta založená na dřevěných pilotách, dubových, starých, dneska už sto let určitě, furt ten barák tam stojí. Takových zajímavostí by se našly mraky. Nakonec jsem tady dělal i na stadionu ty stany, plastové, na tribuně. Dělal jsem i samotnou tribunu.
+
+22:51 **Tomáš Havránek** — To až potom s Profistavem, k tomu se dostaneme.
+
+22:52 **Tomáš Janecký** — Ano. Můžu říct, že v Litomyšli a v přilehlém okolí, v celém okrese, od Svitav až po Červenou Vodu, jsme všude dělali stavby.
+
+23:05 **Tomáš Janecký** — Dělalo se i ve Svitavách. U silnice na Moravskou Třebovou je nalevo nahoře velikánský vodojem. Ten jsme museli udělat, aby tam lidé mohli bydlet. Bez vody nejde nic.
+
+## 23:17 — Synagoga a sídliště na Komenského náměstí
+
+23:18 **Tomáš Havránek** — Onehdy jsi mi vyprávěl, jak se bourala synagoga a že jsi byl u toho. Byl to samozřejmě plán a příkaz. Můžeš o tom něco říct? Vyprávěl jsi, jak pukla ta klenba, a já si představuju, jak to asi vypadalo.
+
+23:33 **Tomáš Janecký** — Tam, co dneska stojí prodejna zahrádkářská, neboli, jak se jmenuje, Mountfield, tak tam stála synagoga. Začínalo se stavět to dolní sídliště, dneska je to Komenského náměstí.
+
+23:53 **Tomáš Janecký** — Náš závod, to jsme byli ještě u té trojky, tady dělal přípravu pro panelovou výstavbu. Udělali jsme kanalizaci, vodovody, základy baráků, komunikace, samozřejmě kabely a tak dále. Bylo to všechno vymyšlené geniálně. Dneska to vůbec není takové. Dneska staví různí developeři a výstavba probíhá divoce. Taky proto je tak drahá.
+
+24:30 **Tomáš Janecký** — Tenkrát byl nějaký plán. Bylo tu ministerstvo stavebnictví a stát podle plánu dal na bytovou výstavbu, já nevím, třeba dvě miliardy. Podniky a závody pak dostaly úkoly: tam nepostavíš, tamhle je firma, tamhle je škola a tak dále. To plánování k něčemu bylo. Klaus měl ty řeči, že si to všechno vyrovná trh, ale v tomhle to není úplná pravda. To mi nikdo nevyvrátí.
+
+24:58 **Tomáš Havránek** — Má to svoje světlé a stinné stránky.
+
+25:01 **Tomáš Janecký** — Ano, plus a minus.
+
+25:02 **Tomáš Havránek** — Myslím, že v Litomyšli je to krásně vidět na tom, co popisuješ, na bourání synagogy a potom na stavbě průtahu.
+
+25:10 **Tomáš Janecký** — U silnice tam bylo asi 15, 20 baráků, už si to nepamatuju přesně. Byly to staré zemědělské baráky, dneska bych řekl už chatrče. Na druhé straně byly parní lázně. A to všechno se zbouralo.
+
+25:33 **Tomáš Janecký** — Mezi nimi, právě tam, co je Mountfield, byla synagoga. Firma dostala bagr s tím, že se to musí bourat. Bagr přijel, otevřeli jsme dveře a tam byla nádherná modrá kopule, obložená bledě modrými kachlíčky.
+
+25:56 **Tomáš Janecký** — A jak do toho ten bagr bouchl, kopule se prolomila. Suť se odvezla k té druhé silnici kolem kravína, kde byl velikánský úvoz. To všechno je tam, kde dneska stojí rodinné domky, když jedeš zadem na Němčice.
+
+26:20 **Tomáš Havránek** — Když jedeš po Zahájské ven, nebyla tam po levé straně taky skládka Vertexu? Teď je tam nová výstavba.
+
+26:22 **Tomáš Janecký** — Ano, rovně nahoru, taky tam byla. Byly tam mraky skla a dneska tam stojí baráky. Bylo to hluboké tak 7 až 8 metrů, nahoře 10 metrů, a všechno se to zaplnilo. Pršelo, Tatry vozily bláto a jezdily jak na sáňkách až dolů k Monofilu.
+
+26:42 **Tomáš Havránek** — Počkej, takže suť ze synagogy je na tom místě vedle Zahájské?
+
+26:47 **Tomáš Janecký** — Ano. Vozila se tam suť ze synagogy i z ostatních zbouraných baráků.
+
+26:50 **Tomáš Havránek** — I ta modrá klenba?
+
+26:53 **Tomáš Janecký** — Ano, všechno. V podstatě se tam navezla suť ze všech těch zbouraných baráků, možná ne úplně všechna.
+
+26:59 **Tomáš Janecký** — Část se navozila ještě jinam, kde je taky ohromná halda odpadů. Když přijedeš tady nahoru na kopeček, kde je Správa silnic, tak na levé straně byla cihelna a jíloviště nebo hliniště. Tam se taky vozila velká část, i vlákno, i stavební suť.
+
+27:19 **Tomáš Havránek** — No vidíš. A to sídliště Komenského jste potom stavěli taky vy? Kolik tam je paneláků? Čtyři, pět, nebo víc?
+
+27:29 **Tomáš Janecký** — Pět, myslím. Už si ty počty nepamatuju.
+
+## 27:44 — Kolik stála stavba bytu a za kolik se jeden prodal
+
+27:40 **Tomáš Janecký** — Ještě k těm plusům a minusům: mně spíš vadí tohle. Tenkrát jsme ten byt tady dole na Komenského náměstí dělali řekněme za 82 až 88 tisíc korun. Osmdesátimetrový byt tři plus jedna, a bylo na to 570 normohodin. To jsou vlastně dva chlapi měsíc. Za tu dobu se postavil celý byt.
+
+28:11 **Tomáš Janecký** — Jeden takový byt měl vnuk, takže vím, že se stejný byt naproti teď prodával za 4,8 milionu. To je úchylné, to není normální. Byty zkrátka nejsou, ale takhle enormní ceny, to je podle mě úplná blbost.
+
+28:28 **Tomáš Havránek** — V Litomyšli jsou dražší domy než třeba krásné domy na pobřeží na Novém Zélandu.
+
+28:34 **Tomáš Janecký** — Já to vím, tady je šíleně draho.
+
+28:35 **Tomáš Havránek** — To je fakt. Ale to my nevyřešíme.
+
+## 28:41 — Kdo bude stavět: řemeslo a učni
+
+28:37 **Tomáš Havránek** — Nechybí ti to stavění domů?
+
+28:44 **Tomáš Janecký** — Nechybí. Bohužel stárnu. Můžu si fandit, jak chci, ale je mi 86 a příští rok mi bude 87. To už je věk. Skoro všichni jsou mladší než já, takže si říkáš, co můžeš plánovat. Fyzicky i duševně bych mohl zítra někomu postavit vilu, hned, lehce, ale bohužel nemáš s kým. U nás lidé nejsou. Až odejdou Ukrajinci, tak tady stavění zkrátka skončí.
+
+28:58 **Tomáš Janecký** — To je zase historie, já o ní mluvím strašně dlouho. Jeden čas jsem dělal předsedu Hospodářské komory Pardubického kraje. Dělal jsem to vedle své práce, schůze byly jednou za měsíc. Měli jsme setkání v Praze ve Slovanském domě a vystoupila tam tehdejší ministryně školství.
+
+29:47 **Tomáš Janecký** — Řekla nám, že jejich idea je, že všichni mladí lidé budou mít maturitu. Tak jsem tam vystoupil a říkám: „Paní ministryně, co to říkáte za hloupost?“ Jak můžou maturovat lidé, kteří nevědí, kolik je pět a pět? Jaká bude úroveň maturit?
+
+30:07 **Tomáš Janecký** — A kdo bude dělat manuální práci? Pozemní stavby měly učiliště v Rybitví a tam bylo řádově 1400 až 1500 učňů všech směrů: pokrývači, tesaři, truhláři, zedníci, obkladači, klempíři, vodaři, elektrikáři. Zkrátka všechna řemesla, která při stavbě domu potřebuješ.
+
+30:35 **Tomáš Janecký** — A ti dneska nejsou. I učni z posledního ročníku, než se to rozpadlo, už jsou v důchodu. Žádní noví nejsou. Nebýt Ukrajinců, tak tady dneska zkrátka nemá kdo dělat.
+
+30:52 **Tomáš Havránek** — Lidem se to nechce dělat. Přitom dobrý řemeslník si vydělá podstatně víc než třeba profesor na univerzitě.
+
+30:58 **Tomáš Janecký** — To v každém případě, to je fakt.
+
+31:01 **Tomáš Havránek** — A stejně na něj čekáš strašně dlouho.
+
+31:02 **Tomáš Janecký** — Dobrý řemeslník si dneska řekne klidně o pět set korun za hodinu. On taky každý dobrý není.
+
+31:10 **Tomáš Havránek** — Jenom krátká odbočka, co mi třeba vadí. Ve stavebnictví jsem se nesetkal s tím, že mi někdo slíbí termín a pak ho dodrží. Vždycky ti slíbí, že přijdou, a nepřijdou, je to později. Já nevím, co to je za nemoc. Přitom když je na tebe aspoň trochu spoleh…
+
+31:12 **Tomáš Janecký** — Ano, tak máš práci. Každý chce mít práci a bojí se, aby mu ten kšeft neutekl. Tak řekne „ano, já to udělám“, ale nemá to v hlavě srovnané, protože každý jsme jiný. Zedník je dobrý, pracovitý, ale jedna práce je na pět dní, druhá na čtrnáct, pak se mu měsíc splete dohromady a na toho posledního už mu třeba nezbude čas.
+
+31:27 **Tomáš Janecký** — Od toho má být vždycky někdo, kdo to rozvrhne. Jsou hlava a ruce, to je ve všem. Hlava to musí řídit a ruce dělat. Nemůže to být obráceně, že bude padesát hlav a jen dvě ruce.
+
+31:59 **Tomáš Havránek** — To říkáš dobře. Já bych zaplatil víc, kdybych se mohl spolehnout na to, že co ten člověk řekne, to tak opravdu bude. Mně je třeba jedno, když mi řekne, že přijde za tři měsíce.
+
+32:06 **Tomáš Janecký** — To je pravda. To dneska bohužel nefunguje.
+
+32:15 **Tomáš Havránek** — Takže jsi stavěl sídliště Komenského a spoustu dalších věcí, i infrastrukturu.
+
+32:19 **Tomáš Janecký** — Dělali jsme všechna sídliště. Česká Třebová, Ústí nad Orlicí, Svitavy, Polička a tak dále. Všude, kam se podíváš.
+
+## 32:26 — Jak začínal Profistav
+
+32:26 **Tomáš Havránek** — Pak přišla revoluce. Jak tě napadlo založit Profistav?
+
+32:34 **Tomáš Janecký** — To nebyl hned Profistav. Tenkrát jsme se dvěma stavbyvedoucími vymýšleli, že až skončí Pozemní stavby, uděláme si firmu. A potom poznáš, že lidé jsou různí, křiví a rovní, jak se říká.
+
+33:01 **Tomáš Janecký** — Oni tu firmu udělali a já jsem jim to umožnil. Tak začali dělat. Já jsem pak odešel z Pozemních staveb s tím, že půjdu pracovat k nim.
+
+33:30 **Tomáš Janecký** — Za rok se to trošku utišilo a oni mi řekli, že už mě nechtějí, že už jich je dost. Tak jsem koukal a říkám si, co teď. Pak se vrátili můj kluk a Karel Javůrek, kteří byli v Německu. Dělali jsme nějaké byty u Stuttgartu, měl jsem tam známého, to je jiná věc. A kluk mi říkal: „Tak si uděláme firmu.“ Tak vznikl Profistav. S názvem jsme se inspirovali v Německu, je tam firma Bauprofi, která dodává stavební materiál.
+
+34:00 **Tomáš Janecký** — Zeťák vymyslel značku Profistavu s věžičkou litomyšlské knihovny. Začali jsme my tři a jako první jsme dělali vodovod z Javorníka do Kukle.
+
+34:22 **Tomáš Janecký** — Kamarádi z té první firmy všichni jezdili v Tatrách 613 a smáli se, jak tam ředitel v bahně temuje vodovod. Ale nám to šlo. Něco jsme vydělali, koupili jsme si pick-up a už jsme začali. Měl jsem svého Favorita a vozík, nic jiného. Měli jsme krumpáč a lopatu.
+
+34:51 **Tomáš Havránek** — Čili ty jsi na té stavbě opravdu fyzicky pracoval?
+
+34:54 **Tomáš Janecký** — Ano, normálně jsem pracoval ve výkopu.
+
+34:56 **Tomáš Janecký** — Když přemýšlíš a pracuješ, tak se dají vydělat peníze a všechno funguje. Tak to zkrátka je.
+
+35:10 **Tomáš Janecký** — Nakonec jsem tu první firmu vzal pod sebe a zaplatil jsem za ni dluhy. Tomáš, můj mladý, mi vytýkal, že jsem ty dluhy zaplatil. To už je taková věc.
+
+35:31 **Tomáš Havránek** — Takže to byl vlastně i nápad tvého syna Tomáše, že Profistav založíte takhle spolu.
+
+35:38 **Tomáš Janecký** — Ano. Říkal: „Tati, o co ti jde? Tak uděláme firmu my, ne? Veškeré papíry máš, ty zkoušky a tak dále.“
+
+35:47 **Tomáš Havránek** — Kulaté razítko?
+
+35:49 **Tomáš Janecký** — Mám tři, ještě dodneška. Dopravní stavby, vodohospodářské stavby a pozemní stavby. To tady v rámci okresu nemá nikdo.
+
+35:58 **Tomáš Janecký** — Chodím na schůze autorizovaných techniků a inženýrů. Teď máme 14. výroční konferenci v Pardubicích.
+
+36:06 **Tomáš Havránek** — Pořád tam chodíš?
+
+36:07 **Tomáš Janecký** — Samozřejmě.
+
+## 36:07 — Klášterní zahrady
+
+36:07 **Tomáš Havránek** — To je skvělé. Tome, teď jsme řešili, co jste v Litomyšli postavili s Pozemními stavbami. A co s Profistavem? Já třeba vím o Klášterních zahradách, ty mi řekneš mnohem víc. Klášterky jsou pro mě opravdu moc krásné, unikátní místo. Kohokoliv sem vezmu, ten to strašně chválí. A já mu vždycky říkám: „Vidíš, tohle stavěl Tomáš Janecký, a ten pak stavěl i můj dům.“ I když to už nebyl Profistav.
+
+36:34 **Tomáš Havránek** — A podobně je to se zahradami. Klášterky s tebou dělal Honza Vavřín a zahradu nám dělal taky on. Takže vždycky říkám: „Podívej, ty Klášterky jsou jako náš dům a naše zahrada.“
+
+36:44 **Tomáš Janecký** — Využíval jsem samozřejmě místní firmy.
+
+36:46 **Tomáš Havránek** — Mirek Brýdl ty Klášterky prosadil.
+
+36:46 **Tomáš Janecký** — Mirkův nápad, to byl jeho nápad.
+
+36:49 **Tomáš Havránek** — On toho pro Litomyšl udělal hodně a tohle je za mě jedna z těch věcí. Řekl bych, že v moderní historii města jsou dva lidé, kteří se nejvíc podepsali pod to, jak vypadá. To jsi ty a Mirek Brýdl. Nikdo se vám dvěma ani neblíží. A jste podobně staří.
+
+37:05 **Tomáš Janecký** — Ano, on je o dva roky mladší.
+
+37:15 **Tomáš Janecký** — Dělali jsme tady od devadesátého roku až do letoška. Do sedmdesáti let jsem Profistav aktivně řídil a jelo se furt na plné pecky. Stadion jsme dělali vždycky.
+
+37:34 **Tomáš Havránek** — Stadion jste dělali. A dělali jste nějakou školu nebo sportovní halu?
+
+37:37 **Tomáš Janecký** — Musím teď vzpomínat. Musíš si uvědomit, že jsme začínali z nuly. První práci jsme dostávali od města. Třeba jsme na kraji města stavěli reklamní cedule „Litomyšl, město historie“, nebo jsme dělali desky na studny.
+
+38:01 **Tomáš Janecký** — Dělali jsme maličkosti. Byli jsme tři lidé a na začátku jsme dělali manuálně. Pak jsem se já pomalinku stal vedoucím a ti dva kluci jezdili a dělali. Můj Tomáš jezdil s náklaďákem a Javůrek dělal parťáka. A takhle jsme pomalinku přijali prvního člověka, druhého, a nakonec jsme skončili na 450 lidech.
+
+38:25 **Tomáš Havránek** — Tohle je naprosto úžasné. Známe se deset let a já jsem nevěděl, že jsi tu firmu takhle začínal. Vždycky jsem si myslel, že jsi vzal 100 lidí z Pozemních staveb a udělal jsi Profistav.
+
+38:36 **Tomáš Janecký** — Ne, ne, ne. Začal jsem dělat z úplné nuly, z absolutní nuly.
+
+38:36 **Tomáš Havránek** — Že jsi na začátku sám pracoval s lopatou ve výkopu, to je pro mě úplně nové. To jsem si nikdy neuvědomil, to je skvělé.
+
+38:45 **Tomáš Janecký** — Koupili jsme si první pick-up, abychom měli čím přivézt materiál. Naložil jsem na něj litinu a bylo po legraci. Tak jsme si museli koupit nějakou dodávku.
+
+39:00 **Tomáš Janecký** — Jako firma jsme si říkali, že všechno jsou známosti. Když nemáš známé, nemáš nic. Já říkám, že líp se říká „ty vole“ než „vy vole“, to je bez debat.
+
+39:17 **Tomáš Janecký** — A přišla za mnou paní z Cerekvice, kde jsme s manželkou 20 let bydleli. Říká: „Pane Janecký, já vás znám. Nám vrátili cihelnu, nechtěl byste ji koupit?“ A já říkám: „Paní, co bych dělal s cihelnou?“ Ale pak se mi rozsvítilo, že je tam vytěžený zemník a že by to bylo na skládku. Jenže na účtu jsme neměli žádné peníze. Za totáče jsme neměli žádné úvěry, nic. Čekali jsme, až nám zaplatí, i to bylo. Vydělávali jsme tenkrát rukama 5 až 6 tisíc měsíčně.
+
+40:03 **Tomáš Janecký** — Tak říkám: „Víte co, já to od vás koupím, projednám si úvěr.“ Bylo to 26 hektarů pozemku a písník.
+
+40:20 **Tomáš Havránek** — A to bylo kdy?
+
+40:22 **Tomáš Janecký** — Tak tři, čtyři roky po začátku, přesně si to už nepamatuju. A říkal jsem si, že se tam teď dá navážet stavební suť a tak dále.
+
+40:43 **Tomáš Janecký** — V České Třebové byla firma, která vyráběla radiátory. Teď je to Korado, tenkrát se jmenovala jinak, už si to nepamatuju. Kdysi dávno jsem se jako pozemák dobře znal s jejich vedoucím inženýrem a pak jsme pro ně dělali. Tři chlapi se dali dohromady a udělali Korado.
+
+41:12 **Tomáš Janecký** — Oni začali dělat novou fabriku, která dneska v České Třebové stojí. Řekli mi: „Dobře, dostaneš něco vybagrovat, nějakou kanalizaci, opěrnou zeď.“ Měli jsme tam nějaké stavby.
+
+41:28 **Tomáš Janecký** — Říkám: „Máte tady sto tisíc tun zeminy. Mohli byste ji uložit u nás, kdybyste chtěli.“ Byla různá jednání. Víc než polovinu té zeminy jsme už vozili kamiony, i když ne takovými jako dneska. Liazka s vlekem jela do kopce na Kohouťáku, v Cerekvici nám to vysypala a ten zemník jsme celý zavezli.
+
+41:49 **Tomáš Janecký** — Na tom jsme vydělali 10 milionů korun a díky tomu jsme poprvé mohli investovat do bagru a náklaďáku. Začali jsme budovat firmu.
+
+42:02 **Tomáš Janecký** — V cihelně jsme postavili budovu na šatny, nějakou dílnu a tak dále. To byl koloběh. V Tisové jsme koupili statek a udělali jsme tam výrobu plastových oken. Zkrátka jsme to budovali, jak se říká, od prvního kamene. Skončili jsme na miliardě obratu a asi 450 lidech.
+
+## 42:25 — Čekání na platbu před odvodem DPH
+
+42:25 **Tomáš Havránek** — Jednou jsi mi vyprávěl příběh, jak jste dělali velkou věc pro pana Šimáně. Čekal jsi na platbu, abys mohl zaplatit svým lidem, a bylo to velmi, velmi těsné. Jak to tehdy bylo?
+
+42:31 **Tomáš Janecký** — Ano, bagrovali jsme. Dostal jsem se k tomu úplně náhodou na nějakém kontrolním dni. Jak jsem ho potkal, to už nevím. A on říká: „Hele, nechceš udělat jámu pro obchoďák v Pardubicích?“ Co bych neudělal? Já rád, bagry už jsem měl.
+
+43:06 **Tomáš Janecký** — Tak jsme to dostali, tenkrát to bylo za čtyřicet, padesát milionů. Byl to písek, nádherný písek, to je Polabí, a vozili jsme ho do Opatovic na tu velikou kruhovou křižovatku. Jezdilo tam asi 50 souprav a to je měsíční faktura asi 30 milionů. A my jsme platili DPH, 21 %. Z třiceti milionů to bylo třeba 6 milionů.
+
+43:46 **Tomáš Havránek** — A to DPH jsi musel zaplatit ty.
+
+43:47 **Tomáš Janecký** — To musíš zaplatit, i když peníze nemáš, to tenkrát nikoho nezajímalo. Ekonomka říká: „Co s tím uděláme? Dvacátého šestého je to splatné a peníze ještě nejsou.“ Já jsem měl jen objednávku, žádnou smlouvu o dvou stech bodech. „Objednáváme u vás vytěžení jámy,“ nic víc.
+
+43:47 **Tomáš Janecký** — Tak jsem jel za panem doktorem Šimáněm. Kancelář má na Václaváku u koně, je to jeho barák.
+
+44:17 **Tomáš Janecký** — Říkám: „Pane doktore, je to vážná věc. Když mi nezaplatíte přesně, nebo aspoň den předtím, tak firma skončí. Já ty peníze nemám.“ A on: „Nestarej se, peníze tam budou.“ Přijel jsem ráno do práce a ekonomka říkala: „Je to tam.“ Tím to bylo zachráněné. Ty peníze nám poslal přesně a my jsme mohli splnit svoje závazky vůči státu. To byl takový příběh, za podnikání jich najdeš víc.
+
+44:45 **Tomáš Janecký** — Ale nic tak krutého nás jinak nepotkalo. Samozřejmě bylo moře lidí, známých, hlavně kamarádů, kteří říkali: „Už jsem to poslal.“ A neposlal nic. Nebo: „To jsem se musel splést.“ Takhle to bohužel bylo, divoká 90. léta, a to bylo to nejhorší.
+
+44:59 **Tomáš Havránek** — A ta odpovědnost za lidi. Máš jich stovky a potřebuješ je zaplatit, nejsou to jenom tvoje peníze.
+
+45:06 **Tomáš Janecký** — Nikdy se nám nestalo, že bychom neměli na výplaty. Výplata byla šestnáctého a tehdy na ni bylo potřeba asi 12 milionů. Do toho šestnáctého tam musely být, jinak by je ekonomka nemohla poslat. To byl největší tlak na hlavu, aby tam ty prachy zkrátka byly.
+
+## 45:32 — Pěší zóna a garáže pod náměstím
+
+45:33 **Tomáš Havránek** — Co se ještě v Litomyšli s Profistavem stavělo? Ono toho bylo asi hrozně moc. Dělali jste něco na Šantově náměstí, třeba ty jezdecké schody?
+
+45:46 **Tomáš Janecký** — Dělali jsme pěší zónu na náměstí. Ten hrb, jak tam je, jak každý nadává, ale je tam dobrý.
+
+45:46 **Tomáš Janecký** — V České Třebové jsme dělali velkou práci, podzemní garáže před nádražím. Já nejsem génius, ale napadlo mě, že bychom tu samou bednu udělali taky v Litomyšli.
+
+45:48 **Tomáš Havránek** — Ten hrb je docela funkční. A ty jsi tedy chtěl podzemní parkoviště pod náměstím.
+
+46:13 **Tomáš Janecký** — Ano, na 220 aut. Přesně tolik jich tam dneska stojí.
+
+46:16 **Tomáš Havránek** — Šlo by to podle tebe udělat?
+
+46:18 **Tomáš Janecký** — Na sto procent. Takzvaný projektový úkol mi zpracoval Vašek Štika, můj spolužák, který už bohužel zemřel. Věděl přesně, kde je hladina spodní vody. Všechno to udělat šlo. Na městském úřadě tomu tehdy bohužel nechtěli naslouchat. Považovali to za zbytečné. Takže se to neudělalo a pro mě už to dneska zůstane neudělané.
+
+46:42 **Tomáš Havránek** — To byl tehdy i projekt od architekta Štiky, máš pravdu. Když se někde zmíním, že se mi ta myšlenka líbila, lidi mi na to vždycky řeknou, že to nejde kvůli spodní vodě, protože ty domy jsou velmi staré. A já to chápu. Některé z nich mají dneska cenu třeba sto nebo dvě stě milionů a majitelé mají strach, že kdybys tam něco takového postavil, narušíš tok spodní vody a postihne to základy těch domů.
+
+46:54 **Tomáš Janecký** — To není pravda. Bylo to přesně vymyšlené. Devadesát procent rozvodů na náměstí je starých, kanalizace, vodovody, kabely i plyn, a to určitě opravují.
+
+47:21 **Tomáš Janecký** — Vymyšlené to bylo i tak, že se po obou stranách udělají takzvané kolektory bez beranění. To se pouze zasadí, jako v České Třebové u zdravotního střediska. Nic nespadlo, všechno vydrželo. Je to takzvaná příložná opěra, ale technologii teď řešit nebudu.
+
+47:40 **Tomáš Janecký** — V těch kolektorech by po obou stranách šly kanalizace, vodovody a kabely. Znáš kolektor, to je železobetonová bedna do hloubky pěti a půl metru. A hned pod ním tekla voda, teče vlastně od vás.
+
+47:56 **Tomáš Havránek** — To je vlastně Loučná, spodní voda.
+
+48:00 **Tomáš Janecký** — Na výšku garáží bylo potřeba asi 4,80 metru, včetně konstrukce stropu a základové desky, aby tam mohla jezdit auta. Vaškovi to vycházelo asi o čtyřicet cenťáků výš, než je hladina spodní vody. Ta voda by zkrátka tekla pod garážemi. Tutově, bylo to zpracované.
+
+48:23 **Tomáš Havránek** — Kudy by se tam vyjíždělo?
+
+48:24 **Tomáš Janecký** — Vjezd měl být u Zlaté hvězdy a výjezd u bývalé radnice.
+
+48:41 **Tomáš Havránek** — Já jsem tohle řešení viděl třeba v řadě německých měst.
+
+48:45 **Tomáš Janecký** — Já taky, já nejsem génius.
+
+48:47 **Tomáš Havránek** — U Bodamského jezera. Je to krásné a je to pod hladinou vody. Takže rozumím tomu, že se to dá vyřešit milánskými stěnami. Viděl jsem to v zahraničí tolikrát, v krásných historických městech. A kdyby se to jednou povedlo, mohl bys ta auta schovat v garáži. Vyřešil bys tím problém s parkováním?
+
+49:06 **Tomáš Janecký** — No jistě. V rozích by byly výtahy.
+
+49:09 **Tomáš Havránek** — Protože parkování na náměstí pravděpodobně úplně nevyřeší ani dokončení dálnice a to, že bude možné použít ten hlavní tah jako parkoviště.
+
+49:18 **Tomáš Janecký** — Ale to je největší zvrácenost, to víš moc dobře, zastavit průtah auty. Kravina, nesmysl. Už jen proto, že je to pro lidi daleko.
+
+49:29 **Tomáš Havránek** — Když to zúžíš na dva pruhy, asi to pomůže. A když pracuješ na náměstí, těch pár minut dojdeš. Já si myslím, že to je dobrý nápad.
+
+49:43 **Tomáš Janecký** — Já si myslím, že čas ukáže, že to není dobrý nápad. To už tady nebudu, ale čas to ukáže.
+
+49:48 **Tomáš Havránek** — Uvidíme. Snad se to vůbec zrealizuje. Doufejme, že se to všechno povede otevřít.
+
+## 49:54 — Proč je Litomyšl nejlepší
+
+49:54 **Tomáš Havránek** — Tome, my bychom mohli mluvit velmi dlouho. Hrozně se mi líbí, co jsi mi jednou říkal. Procestoval jsi celý svět. V Americe jsi byl několikrát, byl jsi na Havaji, v Austrálii, všude po světě. A vždycky říkáš, že je to hezké, ale nejlepší je to tady, v Litomyšli.
+
+50:02 **Tomáš Janecký** — Celý ne, ale viděl jsem toho hodně.
+
+50:15 **Tomáš Janecký** — Nikdo mi to nevyvrátí, Litomyšl je atypické město. Když se podíváš do Svitav, to je pořád to německé město. Češi jsou tam desítky let, a furt to tam takové je. Jsou tam baráky, které nejsou pořádně obydlené.
+
+50:41 **Tomáš Janecký** — V Mýtě je jedna kavárna, tady je jich na náměstí 22. Litomyšl zkrátka žije. Je tady draho, to si můžeme povídat, ale žije jako město, kulturou a tak dále. Na každou Smetanku jsem dával po milionu. Za to jsem měl dvacet pět míst pro svoje investory a potom raut, to vždycky bylo.
+
+51:07 **Tomáš Havránek** — Je to skvělé. Litomyšl v červnu a v červenci, když je festival, můžu ukázat komukoliv ze zahraničí, i tomu, kdo má nejvyšší nároky, a nebude zklamaný. Fakt to má světovou úroveň.
+
+51:20 **Tomáš Janecký** — Náměstí se teďka upravuje, všechny fasády už jsou pěkné, už to není vyloupané a špinavé. Dneska už si myslím, že se za Litomyšl nemusíme stydět, v žádném případě.
+
+51:31 **Tomáš Havránek** — Vždycky se dá něco zlepšit, ale je to tady dobré. A já ti chci poděkovat za všechno, co jsi tady za těch mnoho desítek let postavil a udělal.
+
+51:37 **Tomáš Janecký** — Dělal jsem toho moc. Čtyřicet let života.
+
+51:43 **Tomáš Havránek** — A i za to, že jsi dával peníze na festival, jak říkáš, ale i na sport. Na tenis, na jezdectví, na všechno možné.
+
+51:49 **Tomáš Janecký** — Dával jsem. Na všecko.
+
+51:57 **Tomáš Havránek** — A to je, myslím, skvělé.
+
+## 51:58 — Dům, který si postavil sám
+
+51:58 **Tomáš Janecký** — A ještě jsem vlastně nedořekl, že jsem tady postavil barák. Sám.
+
+52:03 **Tomáš Havránek** — Postavil jsi mi dům a je to…
+
+52:04 **Tomáš Janecký** — Ne, sobě.
+
+52:05 **Tomáš Havránek** — Sobě taky.
+
+52:06 **Tomáš Janecký** — Přestěhovali jsme se z Cerekvice a postavili si domeček. A mě jako ředitele Pozemních staveb samozřejmě hned třikrát udali, když tam přijel domíchávač. Lidi míchali míchačkou, kdežto já jsem tam měl domíchávač. Zaplatil jsem ho. Zabetonovalo se to rychle, ale taky jsem byl asi třikrát nebo čtyřikrát na kriminálce.
+
+52:31 **Tomáš Havránek** — Vidíš, to říká něco o lidech. Já tady v Česku žiju rád, ale tohle k tomu samozřejmě patří, ta závist.
+
+52:39 **Tomáš Janecký** — To je lidská závist, které je v Čechách poměrně hodně. Dokonce to dneska vidíme na politické scéně.
+
+52:45 **Tomáš Havránek** — Řekl bych, že je jí tu bohužel víc než jinde. Ale postupně se to zlepšuje.
+
+52:50 **Tomáš Janecký** — Lidi si všímají víc, než je potřeba.
+
+52:52 **Tomáš Havránek** — A ještě možná úplně na závěr: tvůj dům je původně okál, že? Moji rodiče mají taky okál, já jsem se v tom domě narodil.
+
+52:57 **Tomáš Janecký** — Ano. Já ho mám celý přebudovaný a jsem v něm spokojený, nechtěl bych jiný.
+
+## 53:14 — Rodina a děti
+
+53:07 **Tomáš Havránek** — A kolik máš pravnoučat, Tome?
+
+53:16 **Tomáš Janecký** — Pět.
+
+53:16 **Tomáš Havránek** — Nejstaršímu je dvanáct, třináct?
+
+53:18 **Tomáš Janecký** — Třináct, dvanáct, pět, šest a tři. A mám čtyři vnuky.
+
+53:28 **Tomáš Havránek** — A všechna pravnoučata bydlí v Litomyšli?
+
+53:29 **Tomáš Janecký** — Ano, všichni mají barák.
+
+53:30 **Tomáš Havránek** — A vnoučatům, která už mají děti, jsi samozřejmě postavil dům.
+
+53:33 **Tomáš Janecký** — Ano, všechny moje děti mají baráky.
+
+53:42 **Tomáš Janecký** — Tomáš si postavil barák a ten se mi moc líbí. Pak se dal na výstavbu. Přestavuje staré průmyslové objekty na bytové domy.
+
+53:56 **Tomáš Havránek** — A přitom zase začínal u té lopaty, to chci říct. Pracoval ručně.
+
+53:59 **Tomáš Janecký** — Ano, taky tak. Pak přišla na řadu Avia. On je na auta a na motory takový zatížený. Dělá pěkné věci. Dělá developera a ty domy opravdu postaví. A to má po mně.
+
+54:14 **Tomáš Havránek** — Takže ty jsi toho pro město tolik udělal a pět tvých pravnoučat tady pořád vyrůstá. Doufejme, že tady někdo z nich zůstane.
+
+54:23 **Tomáš Janecký** — Ano, a to je moje krédo, jak já říkám: lidi mají mít děti.
+
+54:27 **Tomáš Janecký** — Jak je možné, že se zavírají porodnice? Když tam mají jeden porod týdně, tak je to logické. Všichni nadávají, ale jak může stát táhnout porodnici, která nic nerodí?
+
+54:39 **Tomáš Havránek** — To nemůže, to je pravda. Ale je to složitá otázka. Nemůžeš ženy nutit mít děti.
+
+54:42 **Tomáš Janecký** — Jo, samozřejmě. Ale kdo se o ně postará?
+
+54:51 **Tomáš Havránek** — Ale ony musí samy chtít, rozumíš?
+
+54:53 **Tomáš Janecký** — To já uznávám. Ale mladá generace o tom vůbec nepřemýšlí. Až jim bude 65 a půl a půjdou do důchodu, kdo jim takzvaně utře zadek? Kdo se o ně postará? No nikdo. Budou snad ležet na ulici?
+
+55:05 **Tomáš Havránek** — To by bylo na další povídání. Ale v jednom máš pravdu. Mám čtyři děti a tomu, co s nimi zažívám, se pro mě osobně nic nevyrovná.
+
+55:19 **Tomáš Janecký** — Přesně, děti jsou nejvíc.
+
+55:19 **Tomáš Havránek** — Taková ta radost, když je vidíš. I když někdy je to samozřejmě velmi těžké, když jsou nemocné nebo tě neposlouchají a máš s nimi různé problémy. Život máš komplikovaný, ale přece jenom…
+
+55:31 **Tomáš Janecký** — Děti jsou nejvíc, pokračují v tobě. Tak to je.
+
+55:33 **Tomáš Havránek** — A můžeš něco předat. Můžeš zkoušet dělat ty věci líp, než jak to dopadlo s tebou samotným.
+
+55:38 **Tomáš Janecký** — Jasně, můžeš to vylepšit.
+
+55:41 **Tomáš Havránek** — Já myslím, že v životě není nic většího než mít děti, se vším tím složitým, co k tomu patří.
+
+55:46 **Tomáš Janecký** — Ale to patří k životu.
+
+55:47 **Tomáš Havránek** — Přesně. Evoluce po miliardách let dospěla až k tobě a je hrozná škoda to potom zastavit. Ale nemůžeš k tomu ženy nutit.
+
+55:58 **Tomáš Janecký** — Já je nenutím. Já jenom říkám, kdo se o člověka postará, až mu bude 65. Na to nikdo nemyslí. A k té emancipaci: já nejsem proti emancipaci, vůbec ne. Já jsem proti přeemancipaci. Emancipace bude stoprocentní, až bude ženská s krumpáčem a lopatou kopat výkop. To nikdy nebude.
+
+56:18 **Tomáš Havránek** — Lidi nejsou stejní.
+
+56:20 **Tomáš Janecký** — Víš, ženy jsou od přírody jemnější. Chlap, to je takový makač.
+
+56:30 **Tomáš Havránek** — Někdy to může být naopak. Ale každý by měl mít možnost dělat to, co považuje za nejlepší.
+
+56:35 **Tomáš Janecký** — Jasně. Výjimka potvrzuje pravidlo.
+
+## 56:40 — Veřejný zájem a poděkování
+
+56:40 **Tomáš Havránek** — Svoji přípravu na papíře jsem nakonec vůbec nepoužil, ale mám tady jeden tvůj citát, který přečtu. Řekl jsi to někdy asi před 25 lety: „Každý, kdo v tomto městě podniká a má výsledky, měl by nějaké peníze věnovat sportující mládeži.“ To se mi zdá skvělé a pořád vidím firmy, které to dělají. Já dělám s dětmi třeba florbal, ale těch sportů tady v Litomyšli funguje velmi dobře několik. A je skvělé, že celý tvůj život je o tom, že něco buduješ. Děláš to vlastníma rukama, potom to řídíš a přispíváš sobě a svojí rodině, ale i celému okolí.
+
+57:20 **Tomáš Janecký** — Vždycky to bylo, řekl bych, pro veřejný zájem, naše generace byla tak vychovaná. My jsme ještě nebyli tak strašně sešněrovaní dnešním myšlením, že má člověk klapky na očích. Podle mě jsme tehdy tak úzký pohled neměli. Takže když je někdo o berli, tak mu pomůžu, a nevidím jen to, co mám před sebou.
+
+57:42 **Tomáš Havránek** — Díky, Tome. Myslím, že tenhle přístup k životu je nakonec dobrý pro okolí, ale hlavně pro toho, kdo se takhle chová, pro tebe. V řadě věcí jsi pro mě velký vzor a děkuju ti za ty roky, co jsme si spolu takhle mohli povídat. Bavíme se deset let úplně stejně jako dneska, o různých věcech, a mohli bychom tady mluvit až do večera.
+
+## 58:10 — Rozloučení
+
+58:10 **Tomáš Havránek** — Tome, díky moc. Mluvili jsme trochu déle, než jsem čekal, je to skvělé. A já už musím s manželkou na oběd.
+
+58:15 **Tomáš Janecký** — To je hodina, já už musím jet.
+
+58:20 **Tomáš Janecký** — Mně nemusíš děkovat, já děkuju tobě. A já k tobě nejdu kvůli natáčení. Jdu k tobě, protože si rád popovídám.
+
+# Místa, o kterých se mluví
+
+Stejné místo, různé hlasy.
+
+## Botana, továrna na boty
+
+> „Proto táta musel nastoupit do té Botany.“
+>
+> — [Jiří Havránek, soustružník, o svém tátovi Richardovi, který je na snímku · 46:52](https://domavlitomysli.cz/havranek/#p-192)
+
+## Dolní ulice
+
+> „Byla pekárna, viď, tam na Dolní ulici, a tam jsme běhali pro chleba.“
+>
+> — [Jiří Havránek, soustružník, o pekárně · 1:12:11](https://domavlitomysli.cz/havranek/#p-313)
+
+## Kde stála kaplička
+
+> „No a děda, jelikož uměl dobře německy, tak se s ním dal do hovoru.“
+>
+> — [Jiří Havránek, soustružník, o květnu 1945 na Dolní ulici, u odbočky do Vognerovy · 36:03](https://domavlitomysli.cz/havranek/#p-137)
+
+## Kde stála synagoga
+
+> „Tam, co dneska stojí prodejna zahrádkářská, neboli, jak se jmenuje, Mountfield, tak tam stála synagoga.“
+>
+> — [Tomáš Janecký, stavař · 23:33](https://domavlitomysli.cz/janecky/#p-123)
+
+## Klášterní zahrady
+
+> „Mirkův nápad, to byl jeho nápad.“
+>
+> — [Tomáš Janecký, stavař, o Mirku Brýdlovi · 36:46](https://domavlitomysli.cz/janecky/#p-188)
+
+## Pedagogická škola
+
+> „První patro bylo jedna až pět, druhý patro bylo šest až devět a nahoře byl pajdák.“
+>
+> — [Jiří Havránek, soustružník, o základní škole v budově dnešní pedagogické školy · 1:16:25](https://domavlitomysli.cz/havranek/#p-332)
+
+## Pošta
+
+> „Tam jsem viděl, jak je pošta založená na dřevěných pilotách, dubových, starých, dneska už sto let určitě, furt ten barák tam stojí.“
+>
+> — [Tomáš Janecký, stavař · 22:28](https://domavlitomysli.cz/janecky/#p-117)
+
+> „Tady dost je lidí, kteří už jsou dneska v důchodě, ale vždycky mně řeknou: My si pamatujeme maminku.“
+>
+> — [Jiří Havránek, soustružník, o mamince · 49:30](https://domavlitomysli.cz/havranek/#p-206)
+
+## Rasovna
+
+> „Ten bydlel tam, jak se říká, u rasovny, to víš, kde je, že jo, pod tím kopcem.“
+>
+> — [Jiří Havránek, soustružník, o rasovi, který chytal toulavé psy · 52:58](https://domavlitomysli.cz/havranek/#p-222)
+
+## Sídliště na Komenského náměstí
+
+> „Osmdesátimetrový byt tři plus jedna, a bylo na to 570 normohodin. To jsou vlastně dva chlapi měsíc.“
+>
+> — [Tomáš Janecký, stavař · 27:46](https://domavlitomysli.cz/janecky/#p-142)
+
+## Smetanovo náměstí
+
+> „Ten hrb, jak tam je, jak každý nadává, ale je tam dobrý.“
+>
+> — [Tomáš Janecký, stavař · 45:42](https://domavlitomysli.cz/janecky/#p-222)
+
+> „Tam stál u podloubí, tam stál motocykl, byl to motocykl německý, jmenoval se Standard.“
+>
+> — [Jiří Havránek, soustružník, o motorce na rozvážení čepic · 15:17](https://domavlitomysli.cz/havranek/#p-59)
+
+## Smetanův dům
+
+> „To byli z fabrik navežený lidi, víš, do toho Smetáku.“
+>
+> — [Jiří Havránek, soustružník, o procesu s rektorem Stříteským v říjnu 1950 · 1:47:05](https://domavlitomysli.cz/havranek/#p-480)
+
+## Stadion Černá hora
+
+> „Nakonec jsem tady dělal i na stadionu ty stany, plastové, na tribuně.“
+>
+> — [Tomáš Janecký, stavař · 22:44](https://domavlitomysli.cz/janecky/#p-117)
+
+## Vognerova ulice
+
+> „My chceme tu vaši čepici, my kolik let to nosíme, neušil byste nám čepici?“
+>
+> — [Jiří Havránek, soustružník, o lidech, kteří chodili za jeho tátou · 45:12](https://domavlitomysli.cz/havranek/#p-180)
+
+# Litomyšl ve 3D – tisíc let za 9 minut
+
+[Film Daniela Havránka](https://domavlitomysli.cz/dejiny/)
+
+Nejdřív se u řeky objeví pár stavení. Přibude tržiště, nad ním vyroste hrad a později renesanční zámek. Na náměstí se po požárech znovu staví domy.
+
+V rohu obrazu běží letopočet a počet obyvatel: z patnácti set lidí v roce 1421 na dnešních deset tisíc čtyři sta. V pozadí zní Smetanova Vltava. Jak vypadalo nejstarší osídlení, si můžeme jen představovat.
+
+Další videa od autora jsou na jeho kanálu [Školní Speedrun](https://www.youtube.com/@SkolniSpeedrun).
+
+## Tisíc let ve dvanácti zastaveních
+
+### 981 · [0:28](https://domavlitomysli.cz/dejiny/?t=28)
+
+K roku 981 se o Litomyšli zmiňuje Kosmova kronika
+
+### 1304 · [0:58](https://domavlitomysli.cz/dejiny/?t=58)
+
+Na náměstí se obchoduje
+
+### 1421 · asi 1 500 obyvatel · [1:30](https://domavlitomysli.cz/dejiny/?t=90)
+
+Město se vzdává husitům bez boje
+
+### 1460 · asi 1 300 obyvatel · [2:02](https://domavlitomysli.cz/dejiny/?t=122)
+
+Dřevěné město zachvátí požár
+
+### 1581 · asi 3 200 obyvatel · [2:56](https://domavlitomysli.cz/dejiny/?t=176)
+
+Zámek je hotový
+
+### 1824 · asi 8 100 obyvatel · [4:10](https://domavlitomysli.cz/dejiny/?t=250)
+
+V pivovaru se rodí Bedřich Smetana. Právě zní jeho Vltava.
+
+### 1889 · asi 9 600 obyvatel · [4:44](https://domavlitomysli.cz/dejiny/?t=284)
+
+Císaře Františka Josefa vítají elektrické lampy
+
+### 1945 · asi 7 800 obyvatel · [5:54](https://domavlitomysli.cz/dejiny/?t=354)
+
+Konec války. Přijíždějí sovětské tanky.
+
+[O květnu 1945 na Dolní ulici vypráví Jiří Havránek](https://domavlitomysli.cz/havranek/?t=2008)
+
+### 1969 · asi 8 850 obyvatel · [6:30](https://domavlitomysli.cz/dejiny/?t=390)
+
+Bourají synagogu. Roku 1942 před ní shromáždili Židy k deportaci.
+
+[O bourání synagogy vypráví Tomáš Janecký](https://domavlitomysli.cz/janecky/?t=1413)
+
+### 1989 · asi 10 250 obyvatel · [7:06](https://domavlitomysli.cz/dejiny/?t=426)
+
+Sametová revoluce
+
+### 2000 · asi 10 450 obyvatel · [7:32](https://domavlitomysli.cz/dejiny/?t=452)
+
+Klášterní zahrady se otevírají veřejnosti
+
+[Zahrady stavěl Profistav Tomáše Janeckého](https://domavlitomysli.cz/janecky/?t=2176)
+
+### 2027 · asi 10 400 obyvatel · [7:54](https://domavlitomysli.cz/dejiny/?t=474)
+
+Litomyšl dnes
+
+## Kapitoly filmu
+
+- [0:00](https://domavlitomysli.cz/dejiny/?t=0) První chalupy u Loučné
+- [0:32](https://domavlitomysli.cz/dejiny/?t=32) Klášter a tržiště
+- [1:05](https://domavlitomysli.cz/dejiny/?t=65) Biskupství a radnice
+- [1:26](https://domavlitomysli.cz/dejiny/?t=86) Město se vzdává bez boje (1421)
+- [1:39](https://domavlitomysli.cz/dejiny/?t=99) Obléhání hradu (1425)
+- [1:55](https://domavlitomysli.cz/dejiny/?t=115) Velký požár (1460)
+- [2:15](https://domavlitomysli.cz/dejiny/?t=135) Vyhnání českých bratří
+- [2:37](https://domavlitomysli.cz/dejiny/?t=157) Stavba renesančního zámku
+- [3:00](https://domavlitomysli.cz/dejiny/?t=180) Švédové v Litomyšli
+- [3:18](https://domavlitomysli.cz/dejiny/?t=198) Hrozba moru
+- [3:42](https://domavlitomysli.cz/dejiny/?t=222) Ústup Prusů
+- [4:08](https://domavlitomysli.cz/dejiny/?t=248) Narození Bedřicha Smetany
+- [4:43](https://domavlitomysli.cz/dejiny/?t=283) Císař pod elektrickými lampami
+- [5:01](https://domavlitomysli.cz/dejiny/?t=301) Vznik Československa
+- [5:20](https://domavlitomysli.cz/dejiny/?t=320) Okupace a deportace Židů
+- [5:38](https://domavlitomysli.cz/dejiny/?t=338) Konec války a únor 1948
+- [6:08](https://domavlitomysli.cz/dejiny/?t=368) Festival a proces se Stříteským
+- [6:23](https://domavlitomysli.cz/dejiny/?t=383) Invaze v srpnu 1968
+- [6:38](https://domavlitomysli.cz/dejiny/?t=398) Průtah a povodeň
+- [7:05](https://domavlitomysli.cz/dejiny/?t=425) Sametová revoluce
+- [7:18](https://domavlitomysli.cz/dejiny/?t=438) Zámek na seznamu UNESCO
+- [7:52](https://domavlitomysli.cz/dejiny/?t=472) Litomyšl v roce 2027
+- [8:22](https://domavlitomysli.cz/dejiny/?t=502) D35 a noční Litomyšl
+
+[Zdroje filmu](https://domavlitomysli.cz/zdroje.html#film)
+
+# Zdroje obrázků
+
+## Zámecké návrší
+
+Tadeáš Bednarz, [Zámecké návrší, Litomyšl 2019](https://commons.wikimedia.org/wiki/File:Z%C3%A1meck%C3%A9_n%C3%A1vr%C5%A1%C3%AD,_Litomy%C5%A1l_2019.jpg), Wikimedia Commons. Úprava: zmenšení a ořez. Originál i úprava jsou pod licencí [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.cs).
+
+## Klášterní zahrady
+
+Txllxt TxllxT, [Litomyšl – Klášterní zahrady – Statues by Olbram Zoubek](https://commons.wikimedia.org/wiki/File:Litomy%C5%A1l_-_Kl%C3%A1%C5%A1tern%C3%AD_zahrady_-_Statues_by_Olbram_Zoubek.jpg), Wikimedia Commons. Úprava: čtvercový výřez a zmenšení. Originál i úprava jsou pod licencí [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.cs).
+
+## Kde stála synagoga
+
+Tadeáš Bednarz, [Obchodní středisko s mozaikou Řeka květů (2)](https://commons.wikimedia.org/wiki/File:Obchodn%C3%AD_st%C5%99edisko_s_mozaikou_%C5%98eka_kv%C4%9Bt%C5%AF_%282%29.jpg), Wikimedia Commons. Úprava: čtvercový výřez a zmenšení. Originál i úprava jsou pod licencí [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.cs).
+
+## Synagoga na pohlednici
+
+Neznámý autor, kolem roku 1925, [Synagoga (Litomysl), 1925](https://commons.wikimedia.org/wiki/File:Synagoga_%28Litomysl%29,_1925.jpg), Wikimedia Commons. Úprava: zmenšení, natočení a spojení se snímkem z filmu. Volné dílo.
+
+## Sídliště na Komenského náměstí
+
+Tadeáš Bednarz, [Sídliště Komenského náměstí, Litomyšl 2019 (2)](https://commons.wikimedia.org/wiki/File:S%C3%ADdli%C5%A1t%C4%9B_Komensk%C3%A9ho_n%C3%A1m%C4%9Bst%C3%AD,_Litomy%C5%A1l_2019_%282%29.jpg), Wikimedia Commons. Úprava: výřezy, zmenšení a barevné sladění, v náhledu ukázky spojení s čísly. Originál i úprava jsou pod licencí [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.cs).
+
+## Pošta
+
+Aktron, [Litomyšl, budova pošty](https://commons.wikimedia.org/wiki/File:Litomy%C5%A1l,_budova_po%C5%A1ty.jpg), Wikimedia Commons. Úprava: čtvercový výřez a zmenšení. Originál i úprava jsou pod licencí [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.cs).
+
+## Stadion Černá hora
+
+Richtr Jan, [Fotbalový stadion a sportovní areál TJ Jiskra Litomyšl](https://commons.wikimedia.org/wiki/File:Fotbalov%C3%BD_stadion_a_sportovn%C3%AD_are%C3%A1l_TJ_Jiskra_Litomy%C5%A1l.jpg), Wikimedia Commons. Úprava: čtvercový výřez a zmenšení. Originál i úprava jsou pod licencí [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.cs).
+
+## Smetanovo náměstí
+
+Pudelek (Marcin Szala), [Litomyšl (Leitomischl) – Smetanovo náměstí (pano)](https://commons.wikimedia.org/wiki/File:Litomy%C5%A1l_%28Leitomischl%29_-_Smetanovo_n%C3%A1m%C4%9Bst%C3%AD_%28pano%29.JPG), Wikimedia Commons. Úprava: čtvercový výřez a zmenšení. Originál i úprava jsou pod licencí [CC BY-SA 3.0 CZ](https://creativecommons.org/licenses/by-sa/3.0/cz/).
+
+## Dolní ulice na staré pohlednici
+
+Neznámý autor, před rokem 1945, [pohlednice „Litomyšl. Dolní ulice.“](https://www.znicenekostely.cz/objekt/detail/12355), pofila.cz / Zničené kostely. Úprava: výřezy a zmenšení.
+
+## Kaplička v roce 1954
+
+Neznámý autor, [Litomyšl, Havlíčkova ulice, 1954](https://www.klickesbirkam.cz/?id=31451891), ze sbírky Regionálního muzea v Litomyšli (ve vlastnictví Pardubického kraje), inv. č. 22P-X25-0050, portál Klíč ke sbírkám. [Pod licencí CC BY-NC-ND 4.0. Celý snímek, změněna jen velikost.](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.cs)
+
+## Škola a Smetanův dům na staré pohlednici
+
+Neznámý autor, [kolorovaná pohlednice](https://www.rml.cz/), reprodukce Regionální muzeum v Litomyšli. Úprava: výřezy a zmenšení.
+
+## Dnešní Vognerova ulice, 1911
+
+Karel Veselík st. (1873–1936), [Z uličky pod Betlémem, 15. října 1911, inv. č. 22N-A-461](https://sbirky.rml.cz/fotoarchiv.php?text=22N-A-461&akce=detail&filtr=global&id=1790&poradi=1), fotoarchiv Regionálního muzea v Litomyšli. Úprava: čtvercový výřez a zmenšení; celý snímek je s vodoznakem muzea. Původní fotografie je podle inventáře volné dílo.
+
+## Richard Havránek v Botaně
+
+Autor snímku neznámý, [Lilie 11/2013, s. 10](https://www.litomysl.cz/soubor/1451836133651_lilie_2013_11.pdf#page=10), rubriku připravil Miroslav Škrdla. Úprava: výřezy.
+
+## Úřední list města Vídně, 1910
+
+Amtsblatt der Stadt Wien, č. 36 z 6. května 1910, s. 1011, [strana v digitální knihovně](https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/1624152), Wienbibliothek im Rathaus. Úprava: výřez (záhlaví a čtyři řádky). Volné dílo.
+
+## Vídeň, Mariahilfer Straße kolem roku 1908
+
+Neznámý autor, [15., Mariahilfer Straße – vom Gürtel aus gesehen, Ansichtskarte](https://sammlung.wienmuseum.at/objekt/130252), Wien Museum. Úprava: ořez okrajů a zmenšení. Originál i úprava jsou pod licencí [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.cs).
+
+## Kostel Maria vom Siege, 1911
+
+Pohlednici vydal Paul Ledermann, [15., Mariahilfer Gürtel – Kirche Maria vom Siege, Ansichtskarte](https://sammlung.wienmuseum.at/objekt/42059), Wien Museum. Úprava: ořez okrajů a zmenšení. Originál i úprava jsou pod licencí [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.cs).
+
+## Motocykl Standard BS 500
+
+Joachim Köhler, [ZweiRadMuseumNSU Standard BS500](https://commons.wikimedia.org/wiki/File:ZweiRadMuseumNSU_Standard_BS500.JPG), Wikimedia Commons. Úprava: zmenšení. Originál i úprava jsou pod licencí [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.cs).
+
+## Zimní stadion na Štvanici, 1932
+
+CEPS, fotograf neznámý, Pestrý týden 12. 11. 1932, s. 6, [Zimní stadion Praha 1932](https://commons.wikimedia.org/wiki/File:Zimn%C3%AD_stadion_Praha_1932.jpg), Wikimedia Commons. Úprava: zmenšení. Volné dílo.
+
+## Tuzexový bon
+
+Lukáš Řezník, [Odběrní poukaz do Tuzexu](https://commons.wikimedia.org/wiki/File:Odb%C4%9Brn%C3%AD_poukaz_do_Tuzexu.jpg), Wikimedia Commons. Úprava: zmenšení. Originál i úprava jsou pod licencí [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.cs).
+
+## Jméno v kostelní lavici
+
+Vlastní snímek, piaristický kostel v Litomyšli, 2026. © Doma v Litomyšli.
+
+## Litomyšlská rasovna
+
+Autor snímku neznámý, Lilie 6/2012, s. 14, Po stopách let minulých, rubriku připravil Miroslav Škrdla. Úprava: výřez fotografie ze stránky.
+
+## Film o Litomyšli
+
+Daniel Havránek, [Litomyšl ve 3D – tisíc let za 9 minut](https://domavlitomysli.cz/dejiny/). Snímky na webu, včetně nočních Klášterních zahrad u [rozhovoru s Tomášem Janeckým](https://domavlitomysli.cz/janecky/), jsou výřezy z filmu. © Daniel Havránek, všechna práva vyhrazena.
+
+Data © ČÚZK, upravena pro 3D model ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.cs)). Textury Poly Haven (CC0), postavy Rocketbox © Microsoft (MIT). Trasa D35 © [přispěvatelé OpenStreetMap](https://www.openstreetmap.org/copyright) (ODbL). Hudba: Bedřich Smetana, Vltava, nahrávka Musopen (volné dílo). Zvuky Freesound (CC0).
+
+## Rozhovory
+
+Snímky hostů pocházejí z vlastních záznamů pořadu. © Doma v Litomyšli, všechna práva vyhrazena.
+
+## Obrázky ve videu s Jiřím Havránkem
+
+Další obrazové zdroje rozhovoru. Fotografie použité i na webu jsou uvedeny výše, mapová data níže.
+
+- Zetor 15: Addvisor, [Zetor 15 in Krajinka](https://commons.wikimedia.org/wiki/File:Zetor_15_in_Krajinka.jpg), Wikimedia Commons. Úprava: celý snímek v rámečku a výřez ve vstupu o spojce. Originál i úprava jsou pod licencí [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.cs).
+
+- Fiat 600 (ilustrační snímek): Rutger van der Maar, [1965 Fiat 600 front](https://commons.wikimedia.org/wiki/File:1965_Fiat_600_front.jpg), Wikimedia Commons. Úprava: ořez. Originál i úprava jsou pod licencí [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.cs).
+
+- Zbořeniště kapličky, červen 1967: Miroslav Škrdla, [negativ inv. č. 22X-01450](https://www.klickesbirkam.cz/?id=53404087), ze sbírky Regionálního muzea v Litomyšli (ve vlastnictví Pardubického kraje), portál Klíč ke sbírkám.
+
+- Průčelí kapličky: Autor neznámý, [Lilie 3/2012, s. 12](https://www.litomysl.cz/soubor/1451836133079_lilie_2012_3.pdf#page=12), rubriku připravil Miroslav Škrdla, reprodukce Zničené kostely. Úprava: výřez.
+
+- Dolní ulice v roce 1945, kresba: Vladimír Vích, [Havlíčkova ulice s kapličkou v roce 1945](https://www.litomysl.cz/soubor/1490944868043_lilie_2017_4.pdf#page=9), Lilie 4/2017, s. 9. Úprava: výřez a barevná úprava.
+
+- Soustružník v NDR, 1978: Eugen Nosko, [Deutsche Fotothek](https://commons.wikimedia.org/wiki/File:Fotothek_df_n-20_0000022_Dreher.jpg), Wikimedia Commons. Úprava: výřez v kruhu. Originál i úprava jsou pod licencí [CC BY-SA 3.0 DE](https://creativecommons.org/licenses/by-sa/3.0/de/).
+
+- Leningrad, 1975: Thomas T. Hammond, [Petropavlovská pevnost](https://commons.wikimedia.org/wiki/File:Peter_and_Paul_Fortress_1975.jpg), Wikimedia Commons. Originál i úprava jsou pod licencí [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+- Rodinné snímky a rodokmen: Rodinný archiv Havránkových, fotografie a rodinné matriční údaje, rodokmen zpracoval pořad Doma v Litomyšli.
+
+- Náhled 1. dílu: Doma v Litomyšli, [Tomáš Janecký](https://domavlitomysli.cz/janecky/).
+
+## Mapy
+
+Mapová data © [přispěvatelé OpenStreetMap](https://www.openstreetmap.org/copyright), licence ODbL. Platí pro mapu na stránce rozhovoru i pro mapy ve videu. Řeky a obrysy zemí jsou zjednodušené, polohy měst jsou podle české Wikipedie.
+
+## Písma
+
+[Literata](https://domavlitomysli.cz/pisma/literata-OFL.txt) a [DM Sans](https://domavlitomysli.cz/pisma/dmsans-OFL.txt) pod licencí SIL Open Font License 1.1.
