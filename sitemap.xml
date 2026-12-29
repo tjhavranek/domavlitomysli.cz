@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://domavlitomysli.cz/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <image:image>
       <image:loc>https://domavlitomysli.cz/img/navrsi-1280.jpg</image:loc>
     </image:image>
@@ -72,7 +72,7 @@
   </url>
   <url>
     <loc>https://domavlitomysli.cz/havranek/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <image:image>
       <image:loc>https://domavlitomysli.cz/img/havranek-800.jpg</image:loc>
     </image:image>
@@ -186,6 +186,22 @@
       <video:player_loc>https://www.youtube-nocookie.com/embed/TNj5jxqVPtQ</video:player_loc>
       <video:duration>59</video:duration>
       <video:publication_date>2026-12-28T14:52:00+01:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://domavlitomysli.cz/img/ukazka-maturita-1080.jpg</video:thumbnail_loc>
+      <video:title>Jiří Havránek – Maturita z ruštiny</video:title>
+      <video:description>Jiří Havránek si u maturity z ruštiny vytáhl volný čas a odpovídal zčásti slovensky.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/Y_Mal5cH_6E</video:player_loc>
+      <video:duration>40</video:duration>
+      <video:publication_date>2026-12-29T11:00:00+01:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://domavlitomysli.cz/img/ukazka-schorner-1080.jpg</video:thumbnail_loc>
+      <video:title>Jiří Havránek – Děda a maršál</video:title>
+      <video:description>Jiří Havránek vypráví, jak se jeho děda dal německy do řeči s maršálem Schörnerem, zatímco voják sháněl vodu do chladiče.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/VXrN1B8txMQ</video:player_loc>
+      <video:duration>55</video:duration>
+      <video:publication_date>2026-12-29T15:57:00+01:00</video:publication_date>
     </video:video>
   </url>
   <url>
