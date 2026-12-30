@@ -72,7 +72,7 @@
   </url>
   <url>
     <loc>https://domavlitomysli.cz/havranek/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image>
       <image:loc>https://domavlitomysli.cz/img/havranek-800.jpg</image:loc>
     </image:image>
@@ -202,6 +202,14 @@
       <video:player_loc>https://www.youtube-nocookie.com/embed/VXrN1B8txMQ</video:player_loc>
       <video:duration>55</video:duration>
       <video:publication_date>2026-12-29T15:57:00+01:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://domavlitomysli.cz/img/ukazka-dojeni-1080.jpg</video:thumbnail_loc>
+      <video:title>Jiří Havránek – To jsi mi nikdy neřekl</video:title>
+      <video:description>Jiří Havránek vzpomíná, jak s Ríšou chodili dojit krávy, když byl strýc v nemocnici.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/U61gIHvojmo</video:player_loc>
+      <video:duration>27</video:duration>
+      <video:publication_date>2026-12-30T12:00:00+01:00</video:publication_date>
     </video:video>
   </url>
   <url>
