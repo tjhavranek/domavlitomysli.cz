@@ -605,3 +605,11 @@ footer a {display: inline-block; padding: 8px 0; text-decoration: underline; tex
 @media (min-width: 1120px) and (max-width: 1240px) {
   .dilci .klip + ul div.ukazka-spustit .ukazka-znak {font-size: 14px; padding-inline: 7px; right: 8px}
 }
+
+/* ohlas diváka: cizí hlas, proto stojaté písmo; kurzivou mluví jen hosté */
+.ohlas figure {max-width: 36rem; padding-left: 20px; border-left: 4px solid var(--mech)}
+.ohlas figure + figure {margin-top: 32px}
+.ohlas blockquote {font: 400 21px/31px var(--serif); text-wrap: pretty}
+.ohlas figcaption {margin-top: 5px; font-size: 15px; line-height: 22px; color: var(--text); overflow-wrap: anywhere}
+.ohlas figcaption a {display: inline-block; padding-block: 11px; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px}
+@media (min-width: 900px) {.ohlas figure {padding-left: 28px} .ohlas blockquote {font-size: 25px; line-height: 37px}}

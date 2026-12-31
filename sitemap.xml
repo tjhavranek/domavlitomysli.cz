@@ -72,7 +72,7 @@
   </url>
   <url>
     <loc>https://domavlitomysli.cz/havranek/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <image:image>
       <image:loc>https://domavlitomysli.cz/img/havranek-800.jpg</image:loc>
     </image:image>
@@ -211,10 +211,18 @@
       <video:duration>27</video:duration>
       <video:publication_date>2026-12-30T12:00:00+01:00</video:publication_date>
     </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://domavlitomysli.cz/img/ukazka-stritesky-1080.jpg</video:thumbnail_loc>
+      <video:title>Jiří Havránek – Rektor Stříteský</video:title>
+      <video:description>Jak se rektor Stříteský po návratu z vězení dostal na sobotní obědy k Lorencům.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/9q215aEqYk8</video:player_loc>
+      <video:duration>51</video:duration>
+      <video:publication_date>2026-12-30T16:00:00+01:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://domavlitomysli.cz/janecky/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <image:image>
       <image:loc>https://domavlitomysli.cz/img/janecky-1280.jpg</image:loc>
     </image:image>
